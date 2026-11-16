@@ -1,0 +1,31 @@
+{
+ "id": "SW-0946",
+ "original_url": "https://vt.tiktok.com/ZSPjrr5L3",
+ "fetched_at": "2026-11-16T15:50:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@/video/7451380319137139998?_r=1&_d=secCgYIASAHKAESPgo81s0yRwy3R9AeGjQH7VeMC16PUI30lyyapkjqsguGmovJQVRoE2aQjkySM0wMGro%2BIuz8Oh%2FJLAtkdM%2FwGgA%3D&u_code=eic17g3h9cj7ga&share_item_id=7451380319137139998&timestamp=1765431106&utm_campaign=client_share&utm_source=short_fallback&share_app_id=1233",
+ "content_type": "text/html; charset=utf-8",
+ "title": "My Mom has given me the world growing up, she was both a mother and f...",
+ "uploader": "amberleonard22",
+ "uploader_id": "8988578",
+ "channel": "Amber White",
+ "duration": 59,
+ "upload_date": "20241222",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@/video/7451380319137139998?_r=1&_d=secCgYIASAHKAESPgo84VvtyetIwdxn0GNC1%2F%2BMxfF%2FfY5jNDui0HXPZSiu%2FcGY4ebE4bPg92UAEkjkhPbEX60IizbrBMUYAaMwGgA%3D&u_code=eic17g3h9cj7ga&share_item_id=7451380319137139998&timestamp=1765431106&utm_campaign=client_share&utm_source=short_fallback&share_app_id=1233",
+ "view_count": 605400,
+ "like_count": 35000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9934911,
+  "sha1": "e24c3f230921986d9ec1a514161dd5c5fef4c14f"
+ },
+ "drive_file": {
+  "id": "1tOqplxUAO0SNGFxZlpHZpPpbCgw_GweM",
+  "name": "SW-0946.mp4",
+  "bytes": 9934911,
+  "link": "https://drive.google.com/file/d/1tOqplxUAO0SNGFxZlpHZpPpbCgw_GweM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

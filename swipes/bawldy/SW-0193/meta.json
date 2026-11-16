@@ -1,0 +1,29 @@
+{
+ "id": "SW-0193",
+ "original_url": "https://instagram.com/reel/DS-1-zJEgpY",
+ "fetched_at": "2026-11-16T15:47:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DS-1-zJEgpY",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by whoisbrandonlewis",
+ "uploader": "Brandon Lewis",
+ "uploader_id": "572920348",
+ "channel": "whoisbrandonlewis",
+ "upload_date": "20260101",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DS-1-zJEgpY",
+ "like_count": 96587,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 660364,
+  "sha1": "96332a5a69787ae5263d0858c397270e4f2579bd"
+ },
+ "drive_file": {
+  "id": "1URyvKp_c5NQxbL_N40X058J2BI1T_rt4",
+  "name": "SW-0193.mp4",
+  "bytes": 660364,
+  "link": "https://drive.google.com/file/d/1URyvKp_c5NQxbL_N40X058J2BI1T_rt4/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

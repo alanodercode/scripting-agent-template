@@ -1,0 +1,20 @@
+{
+ "id": "SW-2386",
+ "original_url": "https://youtube.com/watch?v=tSIXQL0iMgk",
+ "fetched_at": "2026-11-16T15:55:10+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=tSIXQL0iMgk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "15 MILLIONEN Strafe! Neue KI-Pflicht ab 2. August – das trifft JEDEN.",
+ "uploader": "WBS LEGAL",
+ "uploader_id": "@wbs_legal",
+ "channel": "WBS LEGAL",
+ "duration": 1171,
+ "upload_date": "20260730",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=tSIXQL0iMgk",
+ "view_count": 245103,
+ "like_count": 7662,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] tSIXQL0iMgk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

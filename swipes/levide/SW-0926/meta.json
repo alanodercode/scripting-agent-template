@@ -1,0 +1,31 @@
+{
+ "id": "SW-0926",
+ "original_url": "https://tiktok.com/@maxs_travels/video/7574920293693590798",
+ "fetched_at": "2026-11-16T15:50:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@maxs_travels/video/7574920293693590798",
+ "content_type": "text/html; charset=utf-8",
+ "title": "My dads had knee pain for years and this brings him much needed relie...",
+ "uploader": "maxs_travels",
+ "uploader_id": "6776815992317608965",
+ "channel": "Max",
+ "duration": 8,
+ "upload_date": "20251120",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@maxs_travels/video/7574920293693590798",
+ "view_count": 30200000,
+ "like_count": 228100,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 916280,
+  "sha1": "0e0f1152ad68a71c718a93170ba40036ad1fc53d"
+ },
+ "drive_file": {
+  "id": "1iKcYiQQogLLzoPujU-huZP8WeDsbSZMb",
+  "name": "SW-0926.mp4",
+  "bytes": 916280,
+  "link": "https://drive.google.com/file/d/1iKcYiQQogLLzoPujU-huZP8WeDsbSZMb/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

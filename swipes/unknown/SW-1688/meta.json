@@ -1,0 +1,11 @@
+{
+ "id": "SW-1688",
+ "original_url": "https://vm.tiktok.com/ZGduF97CR",
+ "fetched_at": "2026-11-16T15:53:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/?_r=1",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: Unsupported URL: https://www.tiktok.com/?_r=1",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: Unsupported URL: https://www.tiktok.com/?_r=1"
+}

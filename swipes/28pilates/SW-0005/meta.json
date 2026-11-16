@@ -1,0 +1,29 @@
+{
+ "id": "SW-0005",
+ "original_url": "https://instagram.com/reel/DPtda9cjGP1",
+ "fetched_at": "2026-11-16T15:47:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DPtda9cjGP1",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by awkwardflyer",
+ "uploader": "Awkward Flyer",
+ "uploader_id": "30983464740",
+ "channel": "awkwardflyer",
+ "upload_date": "20251012",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DPtda9cjGP1",
+ "like_count": 49128,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2688549,
+  "sha1": "1a424ac4ae83ab99389d84210451963841c82020"
+ },
+ "drive_file": {
+  "id": "1AikTg069jgdZJKAPngXqOnP-nFCKwccR",
+  "name": "SW-0005.mp4",
+  "bytes": 2688549,
+  "link": "https://drive.google.com/file/d/1AikTg069jgdZJKAPngXqOnP-nFCKwccR/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0909",
+ "original_url": "https://instagram.com/reel/DbEbKD-JEnp",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbEbKD-JEnp",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by thegrvtyboots",
+ "uploader": "TheGravityBoots",
+ "uploader_id": "46576831080",
+ "channel": "thegrvtyboots",
+ "upload_date": "20260721",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbEbKD-JEnp",
+ "like_count": 104903,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2249636,
+  "sha1": "f635522778146c8b383cd5a192dddce45296b48c"
+ },
+ "drive_file": {
+  "id": "1ur-JZI-JOYm8MfldLZJf4Yrds2V3oM2Y",
+  "name": "SW-0909.mp4",
+  "bytes": 2249636,
+  "link": "https://drive.google.com/file/d/1ur-JZI-JOYm8MfldLZJf4Yrds2V3oM2Y/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

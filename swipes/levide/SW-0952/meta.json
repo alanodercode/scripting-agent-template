@@ -1,0 +1,31 @@
+{
+ "id": "SW-0952",
+ "original_url": "https://youtube.com/shorts/cl_HfuR2L_k",
+ "fetched_at": "2026-11-16T15:50:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/cl_HfuR2L_k",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Visco-gel injections for knee arthritis pain",
+ "uploader": "Modern Anatomy",
+ "uploader_id": "@modernanatomy",
+ "channel": "Modern Anatomy",
+ "duration": 21,
+ "upload_date": "20230111",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=cl_HfuR2L_k",
+ "view_count": 14757186,
+ "like_count": 205715,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 382303,
+  "sha1": "2ee3ec0c3bf6e639a39c1c93a75497802414d941"
+ },
+ "drive_file": {
+  "id": "1N_7G0WJZDjlC5JsfgPjPsmoImXUGsaV4",
+  "name": "SW-0952.mp4",
+  "bytes": 382303,
+  "link": "https://drive.google.com/file/d/1N_7G0WJZDjlC5JsfgPjPsmoImXUGsaV4/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

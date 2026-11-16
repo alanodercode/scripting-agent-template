@@ -1,0 +1,31 @@
+{
+ "id": "SW-1708",
+ "original_url": "https://youtube.com/watch?v=_5LuBKXSV5k",
+ "fetched_at": "2026-11-16T15:53:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=_5LuBKXSV5k",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How To Put Yourself Into Google VEO 3 (Image-To-Video Tutorial) July 2025",
+ "uploader": "Rourke",
+ "uploader_id": "@RourkeHeath",
+ "channel": "Rourke",
+ "duration": 1800,
+ "upload_date": "20250711",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=_5LuBKXSV5k",
+ "view_count": 209197,
+ "like_count": 5923,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 74867229,
+  "sha1": "0b7d2765ea03904173fec52d53ccc8a594d081d8"
+ },
+ "drive_file": {
+  "id": "1E7SmAEHe8bBZxaj1FikPgn446pBBI2pO",
+  "name": "SW-1708.mp4",
+  "bytes": 74867229,
+  "link": "https://drive.google.com/file/d/1E7SmAEHe8bBZxaj1FikPgn446pBBI2pO/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

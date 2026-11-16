@@ -1,0 +1,29 @@
+{
+ "id": "SW-2154",
+ "original_url": "https://instagram.com/reel/DXK7zlljwDM",
+ "fetched_at": "2026-11-16T15:53:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DXK7zlljwDM",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by liv.pearsall",
+ "uploader": "Liv Pearsall",
+ "uploader_id": "3621277220",
+ "channel": "liv.pearsall",
+ "upload_date": "20260415",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DXK7zlljwDM",
+ "like_count": 318768,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 185703,
+  "sha1": "9e84976fdfcef2f106a5cd7f24737b5254540922"
+ },
+ "drive_file": {
+  "id": "1feoH_NpKsJsJ6J_RCqEX8li5yJGQlwWu",
+  "name": "SW-2154.mp4",
+  "bytes": 185703,
+  "link": "https://drive.google.com/file/d/1feoH_NpKsJsJ6J_RCqEX8li5yJGQlwWu/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

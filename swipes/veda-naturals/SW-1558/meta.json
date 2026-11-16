@@ -1,0 +1,29 @@
+{
+ "id": "SW-1558",
+ "original_url": "https://instagram.com/p/DQj7418gJbH",
+ "fetched_at": "2026-11-16T15:52:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQj7418gJbH",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by loewenanteil",
+ "uploader": "Löwenanteil®",
+ "uploader_id": "6232785519",
+ "channel": "loewenanteil",
+ "upload_date": "20251102",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQj7418gJbH",
+ "like_count": 1,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2333677,
+  "sha1": "1ba454f337f4a071cf5b6867128889c71799b7fe"
+ },
+ "drive_file": {
+  "id": "1Xcuc9dy05-J0s6GXptcGTreA_hHTSaVh",
+  "name": "SW-1558.mp4",
+  "bytes": 2333677,
+  "link": "https://drive.google.com/file/d/1Xcuc9dy05-J0s6GXptcGTreA_hHTSaVh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0958",
+ "original_url": "https://youtube.com/watch?v=-wo-4SS2SzI",
+ "fetched_at": "2026-11-16T15:50:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=-wo-4SS2SzI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Sad Background Music by Infraction [No Copyright Music] / Drama",
+ "uploader": "Infraction - No Copyright Music",
+ "uploader_id": "@Infraction",
+ "channel": "Infraction - No Copyright Music",
+ "duration": 155,
+ "upload_date": "20210929",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=-wo-4SS2SzI",
+ "view_count": 371402,
+ "like_count": 3738,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10947718,
+  "sha1": "4d8e6f59b99eef71bede959eb6642f880342d70e"
+ },
+ "drive_file": {
+  "id": "1L3VZ6oVVjWNSBO7WxMeCL4WyAl-jW4jh",
+  "name": "SW-0958.mp4",
+  "bytes": 10947718,
+  "link": "https://drive.google.com/file/d/1L3VZ6oVVjWNSBO7WxMeCL4WyAl-jW4jh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

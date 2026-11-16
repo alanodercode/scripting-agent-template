@@ -1,0 +1,31 @@
+{
+ "id": "SW-0933",
+ "original_url": "https://tiktok.com/@reliefjack/video/7577471309593038110",
+ "fetched_at": "2026-11-16T15:50:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@reliefjack/video/7577471309593038110",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Everyone with kneepain needs this🥹 #kneepain #reliefpain ",
+ "uploader": "reliefjack",
+ "uploader_id": "7510605438234264606",
+ "channel": "reliefjack",
+ "duration": 10,
+ "upload_date": "20251127",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@reliefjack/video/7577471309593038110",
+ "view_count": 64100,
+ "like_count": 218,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1830082,
+  "sha1": "92f3ec8b70c0283752425b50007f7e95a3d933ea"
+ },
+ "drive_file": {
+  "id": "1Ls1iuDHkWmV0ZRNBQzOkjJfLTPxSUDLy",
+  "name": "SW-0933.mp4",
+  "bytes": 1830082,
+  "link": "https://drive.google.com/file/d/1Ls1iuDHkWmV0ZRNBQzOkjJfLTPxSUDLy/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

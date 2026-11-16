@@ -1,0 +1,30 @@
+{
+ "id": "SW-0069",
+ "original_url": "https://youtube.com/watch?v=WMNNe__KcCY",
+ "fetched_at": "2026-11-16T15:47:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=WMNNe__KcCY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ad Absentiam Hominis",
+ "uploader": "Andrew Lok",
+ "uploader_id": "@lokyewming",
+ "channel": "Andrew Lok",
+ "duration": 300,
+ "upload_date": "20260305",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=WMNNe__KcCY",
+ "view_count": 94,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 34061260,
+  "sha1": "a0c69e5d856b96ee8db957be0172d32d46561ab4"
+ },
+ "drive_file": {
+  "id": "1PH10J0v8tAWN6PlLxZxaJqErd7K5K9vV",
+  "name": "SW-0069.mp4",
+  "bytes": 34061260,
+  "link": "https://drive.google.com/file/d/1PH10J0v8tAWN6PlLxZxaJqErd7K5K9vV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

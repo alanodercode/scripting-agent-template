@@ -1,0 +1,20 @@
+{
+ "id": "SW-0445",
+ "original_url": "https://youtube.com/watch?v=Ntt1q8XxAj4",
+ "fetched_at": "2026-11-16T15:48:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Ntt1q8XxAj4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "ARFID Documentary: Food Phobias & Eating Disorders | The Truth About Fussy Eaters | Only Human",
+ "uploader": "Only Human",
+ "uploader_id": "@OnlyHumanDocs",
+ "channel": "Only Human",
+ "duration": 2657,
+ "upload_date": "20221107",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Ntt1q8XxAj4",
+ "view_count": 70476,
+ "like_count": 1078,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: unable to download video data: HTTP Error 403: Forbidden"
+}

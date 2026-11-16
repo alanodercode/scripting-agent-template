@@ -1,0 +1,29 @@
+{
+ "id": "SW-0874",
+ "original_url": "https://instagram.com/p/DKfq2eRMoNK",
+ "fetched_at": "2026-11-16T15:50:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DKfq2eRMoNK",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by thevibit",
+ "uploader": "Vibit",
+ "uploader_id": "40358694702",
+ "channel": "thevibit",
+ "upload_date": "20250604",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DKfq2eRMoNK",
+ "like_count": 2493,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2758412,
+  "sha1": "d6c75ac4c39ef5360fc8485cdd9c1e76d52b5b75"
+ },
+ "drive_file": {
+  "id": "1BVr1SH4FjUijy_2c0xUw2MeQ_qc1YuUF",
+  "name": "SW-0874.mp4",
+  "bytes": 2758412,
+  "link": "https://drive.google.com/file/d/1BVr1SH4FjUijy_2c0xUw2MeQ_qc1YuUF/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

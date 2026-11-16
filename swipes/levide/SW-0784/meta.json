@@ -1,0 +1,29 @@
+{
+ "id": "SW-0784",
+ "original_url": "https://instagram.com/p/DGQuIXUgumd",
+ "fetched_at": "2026-11-16T15:50:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DGQuIXUgumd",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by purediffuserco",
+ "uploader": "Pure",
+ "uploader_id": "55571346247",
+ "channel": "purediffuserco",
+ "upload_date": "20250219",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DGQuIXUgumd",
+ "like_count": 6817,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 623040,
+  "sha1": "0e504a2c71ef13b29a88613b66a06742e4d46f3d"
+ },
+ "drive_file": {
+  "id": "16UGOWNhTPtAnLaWtIRSCZufU8z0DhL5d",
+  "name": "SW-0784.mp4",
+  "bytes": 623040,
+  "link": "https://drive.google.com/file/d/16UGOWNhTPtAnLaWtIRSCZufU8z0DhL5d/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

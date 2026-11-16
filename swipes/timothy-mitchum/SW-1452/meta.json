@@ -1,0 +1,31 @@
+{
+ "id": "SW-1452",
+ "original_url": "https://youtube.com/watch?v=EDj7Z5zROCs",
+ "fetched_at": "2026-11-16T15:52:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=EDj7Z5zROCs",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Toasty's Allergy Transformation with WINPRO's Plasma-Powered Supplements",
+ "uploader": "WINPRO",
+ "uploader_id": "@winpropet",
+ "channel": "WINPRO",
+ "duration": 780,
+ "upload_date": "20240725",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=EDj7Z5zROCs",
+ "view_count": 295,
+ "like_count": 4,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 26881959,
+  "sha1": "1176577e8ad7a78b40a554df73d3ed641c702c89"
+ },
+ "drive_file": {
+  "id": "1MaBK7tlhApzq3ErxtW_pc99yQxWlFdCv",
+  "name": "SW-1452.mp4",
+  "bytes": 26881959,
+  "link": "https://drive.google.com/file/d/1MaBK7tlhApzq3ErxtW_pc99yQxWlFdCv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

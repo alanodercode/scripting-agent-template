@@ -1,0 +1,31 @@
+{
+ "id": "SW-0295",
+ "original_url": "https://youtube.com/watch?v=xeawa3sclJM",
+ "fetched_at": "2026-11-16T15:48:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=xeawa3sclJM",
+ "content_type": "text/html; charset=utf-8",
+ "title": "MY ENTIRE BALDING JOURNEY AGE 18 - 23",
+ "uploader": "Baldcafe",
+ "uploader_id": "@Baldcafe",
+ "channel": "Baldcafe",
+ "duration": 774,
+ "upload_date": "20251115",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=xeawa3sclJM",
+ "view_count": 741986,
+ "like_count": 9448,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 52962826,
+  "sha1": "b68856baef9a96390fb67818868f663ee8404744"
+ },
+ "drive_file": {
+  "id": "1I-5zQgJaF3XJuVxwV3kjgWShX2RtoH7x",
+  "name": "SW-0295.mp4",
+  "bytes": 52962826,
+  "link": "https://drive.google.com/file/d/1I-5zQgJaF3XJuVxwV3kjgWShX2RtoH7x/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "SW-0739",
+ "original_url": "file:///workspace/gracen-week/inspo-95.mp4",
+ "fetched_at": "2026-11-16T15:50:03+09:00",
+ "http_status": null,
+ "final_url": null,
+ "content_type": null,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 50854378,
+  "sha1": "26ff49c16ce8b9992f91db97321d4f45d504af28"
+ },
+ "drive_file": {
+  "id": "1R4vhWGwz5_N8IXP7A6LTjbg3ts3Q9G92",
+  "name": "SW-0739.mp4",
+  "bytes": 50854378,
+  "link": "https://drive.google.com/file/d/1R4vhWGwz5_N8IXP7A6LTjbg3ts3Q9G92/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

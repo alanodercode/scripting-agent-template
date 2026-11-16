@@ -1,0 +1,31 @@
+{
+ "id": "SW-0042",
+ "original_url": "https://youtube.com/watch?v=N7nJh-OyJV4",
+ "fetched_at": "2026-11-16T15:47:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=N7nJh-OyJV4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Apprentice (2024) - Martin Dirkov - Three Rules (Extended)",
+ "uploader": "JustInstinct.",
+ "uploader_id": "@justinstinct.3887",
+ "channel": "JustInstinct.",
+ "duration": 811,
+ "upload_date": "20250521",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=N7nJh-OyJV4",
+ "view_count": 7929,
+ "like_count": 103,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 62221691,
+  "sha1": "3cb64d0a3ffafd4637cd6c00e30561e83de90244"
+ },
+ "drive_file": {
+  "id": "1L3wVHweY91WPTY244PDyZd64mLWcoX7r",
+  "name": "SW-0042.mp4",
+  "bytes": 62221691,
+  "link": "https://drive.google.com/file/d/1L3wVHweY91WPTY244PDyZd64mLWcoX7r/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

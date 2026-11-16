@@ -1,0 +1,29 @@
+{
+ "id": "SW-1385",
+ "original_url": "https://facebook.com/61567764765153/videos/1456565319089820?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/61567764765153/videos/1456565319089820?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Up to 65% OFF + FREE GIFT",
+ "uploader": "Vollati",
+ "uploader_id": "61567764765153",
+ "duration": 48.297,
+ "upload_date": "20250605",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/61567764765153/videos/1456565319089820?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "view_count": 163934,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 17080708,
+  "sha1": "df2a3b362fb5825d29835d186304f24ce62f6893"
+ },
+ "drive_file": {
+  "id": "1ykV9NbgnIvLn0IUvO9jwXELAXp_mXGac",
+  "name": "SW-1385.mp4",
+  "bytes": 17080708,
+  "link": "https://drive.google.com/file/d/1ykV9NbgnIvLn0IUvO9jwXELAXp_mXGac/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

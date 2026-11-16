@@ -1,0 +1,29 @@
+{
+ "id": "SW-1687",
+ "original_url": "https://instagram.com/reel/DPSAMDmiFMy",
+ "fetched_at": "2026-11-16T15:53:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DPSAMDmiFMy",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by isntfiction",
+ "uploader": "Isn’t Fiction",
+ "uploader_id": "67522110724",
+ "channel": "isntfiction",
+ "upload_date": "20251001",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DPSAMDmiFMy",
+ "like_count": 1356548,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4921151,
+  "sha1": "21c04b874e0659908bb90a0dae70cbdd4f0e009b"
+ },
+ "drive_file": {
+  "id": "1-cEQbylOtqPlk2m4qf1V5ArGk0y5LAsr",
+  "name": "SW-1687.mp4",
+  "bytes": 4921151,
+  "link": "https://drive.google.com/file/d/1-cEQbylOtqPlk2m4qf1V5ArGk0y5LAsr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

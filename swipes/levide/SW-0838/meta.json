@@ -1,0 +1,30 @@
+{
+ "id": "SW-0838",
+ "original_url": "https://youtube.com/watch?v=eV1kmG2a6RM",
+ "fetched_at": "2026-11-16T15:50:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=eV1kmG2a6RM",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Con el corazón roto otra vez",
+ "uploader": "Musica Triste - Topic",
+ "channel": "Musica Triste - Topic",
+ "duration": 225,
+ "upload_date": "20250119",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=eV1kmG2a6RM",
+ "view_count": 84003,
+ "like_count": 565,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6291839,
+  "sha1": "749722a5f3fdad245e949ea0edc02c562a039946"
+ },
+ "drive_file": {
+  "id": "1iDGNYue_or5NbqXUaktf5Wi1e5uoFfm0",
+  "name": "SW-0838.mp4",
+  "bytes": 6291839,
+  "link": "https://drive.google.com/file/d/1iDGNYue_or5NbqXUaktf5Wi1e5uoFfm0/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

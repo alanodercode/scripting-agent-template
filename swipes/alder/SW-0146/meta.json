@@ -1,0 +1,31 @@
+{
+ "id": "SW-0146",
+ "original_url": "https://tiktok.com/@rapreactz/video/7492461188014509334",
+ "fetched_at": "2026-11-16T15:47:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@rapreactz/video/7492461188014509334",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Streamers React To The \"DIAMONDS\" Beat Switch Of Ken Carson!🦇 NEW BEA...",
+ "uploader": "rapreactz",
+ "uploader_id": "7294231698748163104",
+ "channel": "RapReactz",
+ "duration": 61,
+ "upload_date": "20250412",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@rapreactz/video/7492461188014509334",
+ "view_count": 777800,
+ "like_count": 87400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1960372,
+  "sha1": "658bb2138cbbf54fd60e6ba369392be4608d4619"
+ },
+ "drive_file": {
+  "id": "18f56xo3V1B9IIHrFQdpH4XfHJxDZh7PN",
+  "name": "SW-0146.mp4",
+  "bytes": 1960372,
+  "link": "https://drive.google.com/file/d/18f56xo3V1B9IIHrFQdpH4XfHJxDZh7PN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

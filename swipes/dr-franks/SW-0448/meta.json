@@ -1,0 +1,31 @@
+{
+ "id": "SW-0448",
+ "original_url": "https://youtube.com/watch?v=keBZfGAmq2Q",
+ "fetched_at": "2026-11-16T15:49:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=keBZfGAmq2Q",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Is Being Fat A Choice? (My Response)",
+ "uploader": "Jeff Nippard",
+ "uploader_id": "@JeffNippard",
+ "channel": "Jeff Nippard",
+ "duration": 683,
+ "upload_date": "20220614",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=keBZfGAmq2Q",
+ "view_count": 1883164,
+ "like_count": 88824,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 27742528,
+  "sha1": "7d8cbf0ba04b90ae068cea2c8d2b82d648478eba"
+ },
+ "drive_file": {
+  "id": "1ZwQnSlxzWLgPcyP9dg5wtJinkhpnR39q",
+  "name": "SW-0448.mp4",
+  "bytes": 27742528,
+  "link": "https://drive.google.com/file/d/1ZwQnSlxzWLgPcyP9dg5wtJinkhpnR39q/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

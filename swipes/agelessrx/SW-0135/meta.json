@@ -1,0 +1,29 @@
+{
+ "id": "SW-0135",
+ "original_url": "https://instagram.com/reel/DaOEqrbDTIP",
+ "fetched_at": "2026-11-16T15:47:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DaOEqrbDTIP",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by theglowmama1",
+ "uploader": "Gemma Healy",
+ "uploader_id": "7501199841",
+ "channel": "theglowmama1",
+ "upload_date": "20260630",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DaOEqrbDTIP",
+ "like_count": 2384,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6410017,
+  "sha1": "2507361314d9f73958d33da4fdc174aefa976115"
+ },
+ "drive_file": {
+  "id": "1oK0d01a8NyVv0BoNiFR6W_Uw4KnW6ujM",
+  "name": "SW-0135.mp4",
+  "bytes": 6410017,
+  "link": "https://drive.google.com/file/d/1oK0d01a8NyVv0BoNiFR6W_Uw4KnW6ujM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

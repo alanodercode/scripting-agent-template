@@ -1,0 +1,31 @@
+{
+ "id": "SW-0279",
+ "original_url": "https://youtube.com/shorts/kieKFGnPugc",
+ "fetched_at": "2026-11-16T15:48:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/kieKFGnPugc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "A New Way to Shave Your Head",
+ "uploader": "Tech Today",
+ "uploader_id": "@Tech--Today",
+ "channel": "Tech Today",
+ "duration": 12,
+ "upload_date": "20250617",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=kieKFGnPugc",
+ "view_count": 23823765,
+ "like_count": 128779,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3099196,
+  "sha1": "e6d0444a2df6bec2b20bb4c704486337ae46582c"
+ },
+ "drive_file": {
+  "id": "10aZLQ3XGcUXAkCPNsqt4P9EO_sLQhcEm",
+  "name": "SW-0279.mp4",
+  "bytes": 3099196,
+  "link": "https://drive.google.com/file/d/10aZLQ3XGcUXAkCPNsqt4P9EO_sLQhcEm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

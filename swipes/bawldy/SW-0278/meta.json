@@ -1,0 +1,31 @@
+{
+ "id": "SW-0278",
+ "original_url": "https://youtube.com/shorts/kTh7_kRBoDU",
+ "fetched_at": "2026-11-16T15:48:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/kTh7_kRBoDU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Revolutionary Head Shaver! Double-Sided Blade for Fast & Effortless Shaving! 🙄🤯😲",
+ "uploader": "Nures Universe ",
+ "uploader_id": "@NuresUniverse",
+ "channel": "Nures Universe ",
+ "duration": 15,
+ "upload_date": "20250704",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=kTh7_kRBoDU",
+ "view_count": 139554,
+ "like_count": 408,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 26457507,
+  "sha1": "7f6adde2438b090a55a191c2afc061967680b0cb"
+ },
+ "drive_file": {
+  "id": "1pcY0eqTX-JO-_SlShE971fm4vYraTWlQ",
+  "name": "SW-0278.mp4",
+  "bytes": 26457507,
+  "link": "https://drive.google.com/file/d/1pcY0eqTX-JO-_SlShE971fm4vYraTWlQ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

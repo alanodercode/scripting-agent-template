@@ -1,0 +1,31 @@
+{
+ "id": "SW-0446",
+ "original_url": "https://youtube.com/watch?v=e5n7z5uUAvk",
+ "fetched_at": "2026-11-16T15:48:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=e5n7z5uUAvk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ozempic shakes up weight loss industry",
+ "uploader": "TODAY",
+ "uploader_id": "@TODAY",
+ "channel": "TODAY",
+ "duration": 308,
+ "upload_date": "20230618",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=e5n7z5uUAvk",
+ "view_count": 36774,
+ "like_count": 165,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 20167411,
+  "sha1": "1852fd18d53459c11214056528cbc101b9aeab1f"
+ },
+ "drive_file": {
+  "id": "176eREUOWn_A5KbQhHN0VkYbm1n21UecM",
+  "name": "SW-0446.mp4",
+  "bytes": 20167411,
+  "link": "https://drive.google.com/file/d/176eREUOWn_A5KbQhHN0VkYbm1n21UecM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

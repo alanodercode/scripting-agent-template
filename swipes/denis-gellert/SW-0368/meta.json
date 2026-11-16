@@ -1,0 +1,29 @@
+{
+ "id": "SW-0368",
+ "original_url": "https://instagram.com/reel/DWfBYHrgXOU",
+ "fetched_at": "2026-11-16T15:48:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWfBYHrgXOU",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by husk.irl",
+ "uploader": "Husk",
+ "uploader_id": "78546155991",
+ "channel": "husk.irl",
+ "upload_date": "20260329",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWfBYHrgXOU",
+ "like_count": 269294,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 15120208,
+  "sha1": "af3c0819ee5572b1c33b628f20b81dd202119cce"
+ },
+ "drive_file": {
+  "id": "1a8C7LrSye0qrGED4pUywcT_Z9LNA5Qa8",
+  "name": "SW-0368.mp4",
+  "bytes": 15120208,
+  "link": "https://drive.google.com/file/d/1a8C7LrSye0qrGED4pUywcT_Z9LNA5Qa8/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0799",
+ "original_url": "https://instagram.com/reel/DU1RRE_lEeK",
+ "fetched_at": "2026-11-16T15:50:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DU1RRE_lEeK",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drbraceofficial",
+ "uploader": "Dr-Brace",
+ "uploader_id": "52584613379",
+ "channel": "drbraceofficial",
+ "upload_date": "20260216",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DU1RRE_lEeK",
+ "like_count": 5930,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1611115,
+  "sha1": "7071a5445916493e1f48c893473b33189f733eee"
+ },
+ "drive_file": {
+  "id": "1ku12tPJ0SgTu9Xs1fiTv2mTHClTWqkqh",
+  "name": "SW-0799.mp4",
+  "bytes": 1611115,
+  "link": "https://drive.google.com/file/d/1ku12tPJ0SgTu9Xs1fiTv2mTHClTWqkqh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0220",
+ "original_url": "https://instagram.com/p/DGESyVpMVe5",
+ "fetched_at": "2026-11-16T15:47:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DGESyVpMVe5",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by feno.co",
+ "uploader": "Feno | smart u-shaped toothbrush",
+ "uploader_id": "63499213952",
+ "channel": "feno.co",
+ "upload_date": "20250214",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DGESyVpMVe5",
+ "like_count": 16680,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3242070,
+  "sha1": "0dc86a4102e85fae91e5d1c7b761ca2bb08c19bd"
+ },
+ "drive_file": {
+  "id": "1XlTjDOaR9X5pp8xVzleDrqLh75zkahWw",
+  "name": "SW-0220.mp4",
+  "bytes": 3242070,
+  "link": "https://drive.google.com/file/d/1XlTjDOaR9X5pp8xVzleDrqLh75zkahWw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

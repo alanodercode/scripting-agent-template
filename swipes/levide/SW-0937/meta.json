@@ -1,0 +1,31 @@
+{
+ "id": "SW-0937",
+ "original_url": "https://tiktok.com/@scars.sexret/video/7502950701463555358",
+ "fetched_at": "2026-11-16T15:50:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@scars.sexret/video/7502950701463555358",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I have a brace but all it does is keep my knee from moving practicall...",
+ "uploader": "random.hibly.jibly",
+ "uploader_id": "7444716187265287211",
+ "channel": "Rufus",
+ "duration": 20,
+ "upload_date": "20250510",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@scars.sexret/video/7502950701463555358",
+ "view_count": 326800,
+ "like_count": 8734,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3040314,
+  "sha1": "54c8bfb7c9a21dd66ae034a0f796995caf7e1e65"
+ },
+ "drive_file": {
+  "id": "12g8Un4kBskauMEngXJDXcYVg6hN7CSUN",
+  "name": "SW-0937.mp4",
+  "bytes": 3040314,
+  "link": "https://drive.google.com/file/d/12g8Un4kBskauMEngXJDXcYVg6hN7CSUN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

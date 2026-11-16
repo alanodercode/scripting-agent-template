@@ -1,0 +1,29 @@
+{
+ "id": "SW-1086",
+ "original_url": "https://facebook.com/reel/4398086150459300",
+ "fetched_at": "2026-11-16T15:51:10+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/reel/4398086150459300",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "3 Denkfehler, die die Zeckensaison für deinen Hund schlimmer machen.",
+ "uploader": "Hundegesundheit Online",
+ "uploader_id": "100071039213443",
+ "duration": 220.915,
+ "upload_date": "20260529",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=4398086150459300&_rdr",
+ "view_count": 26141,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 39719278,
+  "sha1": "c3617ba91016d821d2289bcd6661c5df1155850a"
+ },
+ "drive_file": {
+  "id": "1jUOzTDljmM4EPto-fbiis4tDuYBKSS8n",
+  "name": "SW-1086.mp4",
+  "bytes": 39719278,
+  "link": "https://drive.google.com/file/d/1jUOzTDljmM4EPto-fbiis4tDuYBKSS8n/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

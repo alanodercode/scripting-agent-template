@@ -1,0 +1,20 @@
+{
+ "id": "SW-2448",
+ "original_url": "https://youtube.com/watch?v=SS4orsrhhwE",
+ "fetched_at": "2026-11-16T15:55:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=SS4orsrhhwE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Connor Roy speech at Funeral | SUCCESSION HBO #HBO #SuccessionHBO",
+ "uploader": "sick puppy",
+ "uploader_id": "@sickpuppy1062",
+ "channel": "sick puppy",
+ "duration": 51,
+ "upload_date": "20201122",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=SS4orsrhhwE",
+ "view_count": 28713,
+ "like_count": 357,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] SS4orsrhhwE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-1128",
+ "original_url": "https://tiktok.com/@carly_unfiltered/video/7615482389581597982",
+ "fetched_at": "2026-11-16T15:51:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@carly_unfiltered/video/7615482389581597982",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Stressed? Exhausted? Can't sleep? Taking daily Magnesium could change...",
+ "uploader": "carly_unfiltered",
+ "uploader_id": "7368497238543254571",
+ "channel": "Carly",
+ "duration": 109,
+ "upload_date": "20260310",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@carly_unfiltered/video/7615482389581597982",
+ "view_count": 15000000,
+ "like_count": 201600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 25176856,
+  "sha1": "b412adf665a7f9800cad8cd21c7174922e99a47c"
+ },
+ "drive_file": {
+  "id": "1PwmA3vXuEsETYv2_SyX-VUIugVvDkCe3",
+  "name": "SW-1128.mp4",
+  "bytes": 25176856,
+  "link": "https://drive.google.com/file/d/1PwmA3vXuEsETYv2_SyX-VUIugVvDkCe3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

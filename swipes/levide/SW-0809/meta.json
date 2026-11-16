@@ -1,0 +1,31 @@
+{
+ "id": "SW-0809",
+ "original_url": "https://tiktok.com/@thermaflexx/video/7539306676957007118",
+ "fetched_at": "2026-11-16T15:50:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@thermaflexx/video/7539306676957007118",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Do you know someone who has knee pain too? 👀 #kneepain #injury #knema...",
+ "uploader": "thermaflexx",
+ "uploader_id": "7538107372775408695",
+ "channel": "🔥 ThermaFlex 🔥",
+ "duration": 18,
+ "upload_date": "20250816",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@thermaflexx/video/7539306676957007118",
+ "view_count": 17400,
+ "like_count": 90,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1183855,
+  "sha1": "6ba61258c57c8de2210300571f563b24ed07aba9"
+ },
+ "drive_file": {
+  "id": "1NdWyxDv8Z42figOVLXuMQOIVJMS0NDNK",
+  "name": "SW-0809.mp4",
+  "bytes": 1183855,
+  "link": "https://drive.google.com/file/d/1NdWyxDv8Z42figOVLXuMQOIVJMS0NDNK/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

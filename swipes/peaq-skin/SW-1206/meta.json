@@ -1,0 +1,31 @@
+{
+ "id": "SW-1206",
+ "original_url": "https://vt.tiktok.com/ZSpPVgGcE",
+ "fetched_at": "2026-11-16T15:51:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@itswalterhops/video/7440174718545710378?_r=1&_t=ZS-9BIRLolx9Ll",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Aging gracefully with my BFF @Peter Thomas Roth Labs Temporary Eye Ti...",
+ "uploader": "itswalterhops",
+ "uploader_id": "6748873931177985029",
+ "channel": "Marni",
+ "duration": 44,
+ "upload_date": "20241122",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@itswalterhops/video/7440174718545710378?_r=1&_t=ZS-9BIRLolx9Ll",
+ "view_count": 263500,
+ "like_count": 1574,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7248626,
+  "sha1": "51e64b040917a8d57a1fa37136233b957ddd8fdc"
+ },
+ "drive_file": {
+  "id": "1b6c9ZGaOkGzcJawHKalGZ9xSKW1mAiyH",
+  "name": "SW-1206.mp4",
+  "bytes": 7248626,
+  "link": "https://drive.google.com/file/d/1b6c9ZGaOkGzcJawHKalGZ9xSKW1mAiyH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

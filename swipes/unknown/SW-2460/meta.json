@@ -1,0 +1,20 @@
+{
+ "id": "SW-2460",
+ "original_url": "https://youtube.com/watch?v=ZTSI3DDP_4A",
+ "fetched_at": "2026-11-16T15:55:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=ZTSI3DDP_4A",
+ "content_type": "text/html; charset=utf-8",
+ "title": "My Actual Social Media Strategy For 2027 - The Algorithm",
+ "uploader": "Alex Hormozi",
+ "uploader_id": "@AlexHormozi",
+ "channel": "Alex Hormozi",
+ "duration": 962,
+ "upload_date": "20260815",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ZTSI3DDP_4A",
+ "view_count": 236917,
+ "like_count": 6528,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ZTSI3DDP_4A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

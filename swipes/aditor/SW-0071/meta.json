@@ -1,0 +1,31 @@
+{
+ "id": "SW-0071",
+ "original_url": "https://youtube.com/watch?v=tB5zXwHPOGo",
+ "fetched_at": "2026-11-16T15:47:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=tB5zXwHPOGo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "farmer's dilemma",
+ "uploader": "Luka Big Pants",
+ "uploader_id": "@LukaBigPants",
+ "channel": "Luka Big Pants",
+ "duration": 50,
+ "upload_date": "20240217",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=tB5zXwHPOGo",
+ "view_count": 1760995,
+ "like_count": 130585,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6785368,
+  "sha1": "01fb2fb769541a3c2cce86a03a4dd35db30cce37"
+ },
+ "drive_file": {
+  "id": "1g-9TyrSWSf61RcL0oQh-xHvy5GNUV9UH",
+  "name": "SW-0071.mp4",
+  "bytes": 6785368,
+  "link": "https://drive.google.com/file/d/1g-9TyrSWSf61RcL0oQh-xHvy5GNUV9UH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

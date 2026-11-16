@@ -1,0 +1,31 @@
+{
+ "id": "SW-1256",
+ "original_url": "https://tiktok.com/@bellekissu/video/7209349031942753578",
+ "fetched_at": "2026-11-16T15:51:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@bellekissu/video/7209349031942753578",
+ "content_type": "text/html; charset=utf-8",
+ "title": "TikTok video #7209349031942753578",
+ "uploader": "bellekissu",
+ "uploader_id": "7040190506731684870",
+ "channel": "Bellekiss",
+ "duration": 19,
+ "upload_date": "20230311",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@bellekissu/video/7209349031942753578",
+ "view_count": 1600000,
+ "like_count": 260400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1510069,
+  "sha1": "fd00aa55e85f128d0b258d367c3b388f84519cf3"
+ },
+ "drive_file": {
+  "id": "1KX5YLgjPhcDD6CBnWuzyj_rfHkTrPxep",
+  "name": "SW-1256.mp4",
+  "bytes": 1510069,
+  "link": "https://drive.google.com/file/d/1KX5YLgjPhcDD6CBnWuzyj_rfHkTrPxep/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2271",
+ "original_url": "https://youtube.com/shorts/Iyr0GSvWj2c",
+ "fetched_at": "2026-11-16T15:54:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/Iyr0GSvWj2c",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Didn't expect that first answer 💀",
+ "uploader": "Binance",
+ "uploader_id": "@BinanceYoutube",
+ "channel": "Binance",
+ "duration": 55,
+ "upload_date": "20240727",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Iyr0GSvWj2c",
+ "view_count": 6181,
+ "like_count": 196,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] Iyr0GSvWj2c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

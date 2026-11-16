@@ -1,0 +1,31 @@
+{
+ "id": "SW-0241",
+ "original_url": "https://tiktok.com/@cinnamontoastcrunchreal/video/7522863062479555870",
+ "fetched_at": "2026-11-16T15:47:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@cinnamontoastcrunchreal/video/7522863062479555870",
+ "content_type": "text/html; charset=utf-8",
+ "title": "i hope this reaches my kind of people ",
+ "uploader": "cinnamontoastcrunchreal",
+ "uploader_id": "6772576956640412677",
+ "channel": "Cinnamon Toast Crunch",
+ "duration": 30,
+ "upload_date": "20250703",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@cinnamontoastcrunchreal/video/7522863062479555870",
+ "view_count": 1400000,
+ "like_count": 104900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2035368,
+  "sha1": "f2683a2071e063400d512377e4f754f148f47515"
+ },
+ "drive_file": {
+  "id": "1AR5Rok6p6cfyczaKNb_XzohkniRu8nK4",
+  "name": "SW-0241.mp4",
+  "bytes": 2035368,
+  "link": "https://drive.google.com/file/d/1AR5Rok6p6cfyczaKNb_XzohkniRu8nK4/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

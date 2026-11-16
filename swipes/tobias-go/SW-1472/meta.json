@@ -1,0 +1,29 @@
+{
+ "id": "SW-1472",
+ "original_url": "https://instagram.com/reel/Da4AheKJCk8",
+ "fetched_at": "2026-11-16T15:52:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Da4AheKJCk8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by miss.excel",
+ "uploader": "Kat: Chief Excel Officer",
+ "uploader_id": "38949380103",
+ "channel": "miss.excel",
+ "upload_date": "20260717",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Da4AheKJCk8",
+ "like_count": 134,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 744702,
+  "sha1": "fa7ee1956e524cb83ee0d4e24313b1c5eff5ff0c"
+ },
+ "drive_file": {
+  "id": "1-H6OUf2nw7VR10oC-GjM2ZR9_0nDbFaa",
+  "name": "SW-1472.mp4",
+  "bytes": 744702,
+  "link": "https://drive.google.com/file/d/1-H6OUf2nw7VR10oC-GjM2ZR9_0nDbFaa/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

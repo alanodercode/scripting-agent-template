@@ -1,0 +1,31 @@
+{
+ "id": "SW-0916",
+ "original_url": "https://tiktok.com/@drbraceofficial/video/7582601698431110455",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@drbraceofficial/video/7582601698431110455",
+ "content_type": "text/html; charset=utf-8",
+ "title": "What Actually Happens When You Tear Your Meniscus #fyp #kneepain #men...",
+ "uploader": "drbraceofficial",
+ "uploader_id": "7379256593027220523",
+ "channel": "DR. BRACE",
+ "duration": 41,
+ "upload_date": "20251212",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@drbraceofficial/video/7582601698431110455",
+ "view_count": 4300000,
+ "like_count": 87900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3543646,
+  "sha1": "887ad7acab9334abf60fa3948dfe13a203134511"
+ },
+ "drive_file": {
+  "id": "1EJYyEcV5Sr2K8JqW1QthZFrgj6beIs16",
+  "name": "SW-0916.mp4",
+  "bytes": 3543646,
+  "link": "https://drive.google.com/file/d/1EJYyEcV5Sr2K8JqW1QthZFrgj6beIs16/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

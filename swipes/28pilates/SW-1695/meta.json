@@ -1,0 +1,29 @@
+{
+ "id": "SW-1695",
+ "original_url": "https://instagram.com/p/DE8d85uSBB8",
+ "fetched_at": "2026-11-16T15:53:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DE8d85uSBB8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by 28pilates",
+ "uploader": "28Pilates",
+ "uploader_id": "67604330166",
+ "channel": "28pilates",
+ "upload_date": "20250117",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DE8d85uSBB8",
+ "like_count": 593,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2076977,
+  "sha1": "60eccc8cf978ce3d69bb8d4f1824a528afaa7430"
+ },
+ "drive_file": {
+  "id": "1DQt0WLXzyxCBOQJ67zYlQDMVVZM-0jf_",
+  "name": "SW-1695.mp4",
+  "bytes": 2076977,
+  "link": "https://drive.google.com/file/d/1DQt0WLXzyxCBOQJ67zYlQDMVVZM-0jf_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

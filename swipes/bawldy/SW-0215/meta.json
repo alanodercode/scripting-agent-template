@@ -1,0 +1,29 @@
+{
+ "id": "SW-0215",
+ "original_url": "https://facebook.com/61554326741354/videos/1140273357547124?vh=e&fs=e&mibextid=wwXIfr&rdid=V4amixsXGl9EqNTQ",
+ "fetched_at": "2026-11-16T15:47:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/61554326741354/videos/1140273357547124?vh=e&fs=e&mibextid=wwXIfr&rdid=V4amixsXGl9EqNTQ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "160K views · 3.1K reactions | Weird? Yes. But weird gets you a complete clean in 20 seconds. | Feno",
+ "uploader": "Feno",
+ "uploader_id": "61554326741354",
+ "duration": 39.966,
+ "upload_date": "20250218",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/61554326741354/videos/1140273357547124?vh=e&fs=e&mibextid=wwXIfr&rdid=V4amixsXGl9EqNTQ",
+ "view_count": 635837,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 762048,
+  "sha1": "62bdcda2d73a650e6de0e75ab803fc889b006464"
+ },
+ "drive_file": {
+  "id": "1zuE-9Vw43_BuYsQiVWc-_CRvSaejPdKB",
+  "name": "SW-0215.mp4",
+  "bytes": 762048,
+  "link": "https://drive.google.com/file/d/1zuE-9Vw43_BuYsQiVWc-_CRvSaejPdKB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

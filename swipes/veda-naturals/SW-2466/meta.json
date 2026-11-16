@@ -1,0 +1,11 @@
+{
+ "id": "SW-2466",
+ "original_url": "https://instagram.com/stories/frauengesundheit_magazin/3855799644617457875",
+ "fetched_at": "2026-11-16T15:55:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/stories/frauengesundheit_magazin/3855799644617457875",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [instagram:story] 3855799644617457875: You need to log in to access this content. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [instagram:story] 3855799644617457875: You need to log in to access this content. Use --cookies-from-browser or --cookies for the aut"
+}

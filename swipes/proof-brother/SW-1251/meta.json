@@ -1,0 +1,31 @@
+{
+ "id": "SW-1251",
+ "original_url": "https://youtube.com/watch?v=8qnNrQp0RdQ",
+ "fetched_at": "2026-11-16T15:51:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=8qnNrQp0RdQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "South Park:Best of Towelie Deutsch",
+ "uploader": "Tschorsch",
+ "uploader_id": "@tschorsch6713",
+ "channel": "Tschorsch",
+ "duration": 92,
+ "upload_date": "20180603",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=8qnNrQp0RdQ",
+ "view_count": 203802,
+ "like_count": 2827,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2851633,
+  "sha1": "5b0c892f9fa17d736c5845afd70463de2af1e8c5"
+ },
+ "drive_file": {
+  "id": "1lDfZb7gFk7dFC-eLhSoNeEy7-Fd7TVLA",
+  "name": "SW-1251.mp4",
+  "bytes": 2851633,
+  "link": "https://drive.google.com/file/d/1lDfZb7gFk7dFC-eLhSoNeEy7-Fd7TVLA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

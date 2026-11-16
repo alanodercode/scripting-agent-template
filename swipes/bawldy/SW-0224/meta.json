@@ -1,0 +1,29 @@
+{
+ "id": "SW-0224",
+ "original_url": "https://instagram.com/p/DJxOTZmg5ev",
+ "fetched_at": "2026-11-16T15:47:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DJxOTZmg5ev",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by gumofgods",
+ "uploader": "Gum of Gods",
+ "uploader_id": "50471992817",
+ "channel": "gumofgods",
+ "upload_date": "20250517",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DJxOTZmg5ev",
+ "like_count": 486,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1933515,
+  "sha1": "809eb965c6aeaacd84f6d54e7842d96bfc219fce"
+ },
+ "drive_file": {
+  "id": "1XMqEv8sXUklRBbgu2FwhpRVeSaHzNIyJ",
+  "name": "SW-0224.mp4",
+  "bytes": 1933515,
+  "link": "https://drive.google.com/file/d/1XMqEv8sXUklRBbgu2FwhpRVeSaHzNIyJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

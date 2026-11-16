@@ -1,0 +1,20 @@
+{
+ "id": "SW-1755",
+ "original_url": "https://youtube.com/watch?v=RJ2eqkk_JxI",
+ "fetched_at": "2026-11-16T15:53:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=RJ2eqkk_JxI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Nano Banana Officially in Photoshop: 50+ EPIC Uses!",
+ "uploader": "PiXimperfect",
+ "uploader_id": "@PiXimperfect",
+ "channel": "PiXimperfect",
+ "duration": 2000,
+ "upload_date": "20251002",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=RJ2eqkk_JxI",
+ "view_count": 733803,
+ "like_count": 25374,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] RJ2eqkk_JxI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

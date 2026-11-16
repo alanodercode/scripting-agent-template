@@ -1,0 +1,29 @@
+{
+ "id": "SW-0817",
+ "original_url": "https://instagram.com/reel/DVYXIagj3V8",
+ "fetched_at": "2026-11-16T15:50:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DVYXIagj3V8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by david_ernestine",
+ "uploader": "David Ernestine Sirait",
+ "uploader_id": "3038149327",
+ "channel": "david_ernestine",
+ "upload_date": "20260302",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DVYXIagj3V8",
+ "like_count": 135443,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1310856,
+  "sha1": "d62b9463860ac1b2f9f318afb5731e3443a837dd"
+ },
+ "drive_file": {
+  "id": "1TCX4BZ9TJ6wRxUisKiYsb_bbidcUO7Ha",
+  "name": "SW-0817.mp4",
+  "bytes": 1310856,
+  "link": "https://drive.google.com/file/d/1TCX4BZ9TJ6wRxUisKiYsb_bbidcUO7Ha/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

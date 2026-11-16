@@ -1,0 +1,31 @@
+{
+ "id": "SW-0256",
+ "original_url": "https://tiktok.com/@nativepov/video/7578023992368450838",
+ "fetched_at": "2026-11-16T15:47:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@nativepov/video/7578023992368450838",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Man Shaves On Plane 💀 (oh no..) #travel",
+ "uploader": "nativepov",
+ "uploader_id": "7484320245534475286",
+ "channel": "NativeTyPOV",
+ "duration": 61,
+ "upload_date": "20251129",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@nativepov/video/7578023992368450838",
+ "view_count": 60400,
+ "like_count": 941,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2335065,
+  "sha1": "3dde09673b6fa6c63736213395c4afb252a38eee"
+ },
+ "drive_file": {
+  "id": "1mYWS6mZ4p7jubz67aORuo4HWdlKZmFnN",
+  "name": "SW-0256.mp4",
+  "bytes": 2335065,
+  "link": "https://drive.google.com/file/d/1mYWS6mZ4p7jubz67aORuo4HWdlKZmFnN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

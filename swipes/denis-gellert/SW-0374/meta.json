@@ -1,0 +1,29 @@
+{
+ "id": "SW-0374",
+ "original_url": "https://instagram.com/reel/DWChDEmEqhW",
+ "fetched_at": "2026-11-16T15:48:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWChDEmEqhW",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by curiousrefuge",
+ "uploader": "Curious Refuge",
+ "uploader_id": "11121887556",
+ "channel": "curiousrefuge",
+ "upload_date": "20260318",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWChDEmEqhW",
+ "like_count": 391,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3829528,
+  "sha1": "ab6c7e768edcb162505b27de49a721c13942557d"
+ },
+ "drive_file": {
+  "id": "1rCiVp9vqlsXdf3cgzGTse7Pwosi2g25f",
+  "name": "SW-0374.mp4",
+  "bytes": 3829528,
+  "link": "https://drive.google.com/file/d/1rCiVp9vqlsXdf3cgzGTse7Pwosi2g25f/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

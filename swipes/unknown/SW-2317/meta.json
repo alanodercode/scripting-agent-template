@@ -1,0 +1,19 @@
+{
+ "id": "SW-2317",
+ "original_url": "https://youtube.com/@alandenkt",
+ "fetched_at": "2026-11-16T15:54:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/@alandenkt",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Napoleon oder Alexander? eigentlich beide",
+ "uploader": "Alan",
+ "uploader_id": "@alandenkt",
+ "channel": "Alan",
+ "duration": 530,
+ "upload_date": "20261012",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=FtN84328_2M",
+ "view_count": 15,
+ "library_status": "LINK_ONLY",
+ "library_note": "YouTube channel URL, not a single ad (download would not be the referenced ad)"
+}

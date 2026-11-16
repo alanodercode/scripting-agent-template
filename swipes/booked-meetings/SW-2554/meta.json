@@ -1,0 +1,29 @@
+{
+ "id": "SW-2554",
+ "original_url": "https://instagram.com/reel/Ctpd7cSAapi",
+ "fetched_at": "2026-11-16T15:55:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Ctpd7cSAapi",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by gabemartinelli",
+ "uploader": "Gabriele Martinelli",
+ "uploader_id": "258371904",
+ "channel": "gabemartinelli",
+ "upload_date": "20230618",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Ctpd7cSAapi",
+ "like_count": 2861,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13989411,
+  "sha1": "49bfbeb9e298b2f5f388fefb18e022d835cda4ed"
+ },
+ "drive_file": {
+  "id": "18SQ2LaDBxpYtjkLam-bDFiRWRqBiTPbV",
+  "name": "SW-2554.mp4",
+  "bytes": 13989411,
+  "link": "https://drive.google.com/file/d/18SQ2LaDBxpYtjkLam-bDFiRWRqBiTPbV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

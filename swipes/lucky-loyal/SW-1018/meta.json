@@ -1,0 +1,31 @@
+{
+ "id": "SW-1018",
+ "original_url": "https://youtube.com/watch?v=hId6swMn1no",
+ "fetched_at": "2026-11-16T15:51:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=hId6swMn1no",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The number one reason dogs are put down...",
+ "uploader": "LuckyandLoyal",
+ "uploader_id": "@LuckyandLoyalcom",
+ "channel": "LuckyandLoyal",
+ "duration": 63,
+ "upload_date": "20240725",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=hId6swMn1no",
+ "view_count": 872,
+ "like_count": 31,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3964965,
+  "sha1": "65a53c213e0d4584a8e0dcbd4f3afc5bec8ca1c4"
+ },
+ "drive_file": {
+  "id": "1j5Ch3iMzbvxFdu5E7V1NQzUkxsOILAFm",
+  "name": "SW-1018.mp4",
+  "bytes": 3964965,
+  "link": "https://drive.google.com/file/d/1j5Ch3iMzbvxFdu5E7V1NQzUkxsOILAFm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

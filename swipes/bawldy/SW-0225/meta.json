@@ -1,0 +1,29 @@
+{
+ "id": "SW-0225",
+ "original_url": "https://instagram.com/p/DMYK3ltg4LW",
+ "fetched_at": "2026-11-16T15:47:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMYK3ltg4LW",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by brettthelorax",
+ "uploader": "Brett Dodenhoff",
+ "uploader_id": "182711839",
+ "channel": "brettthelorax",
+ "upload_date": "20250721",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMYK3ltg4LW",
+ "like_count": 27147,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3006311,
+  "sha1": "5cd5aac37a096f4733a0c6ae791125a219978d1a"
+ },
+ "drive_file": {
+  "id": "1fwOWLEr9pJg4q--TTLgeQDJQYGxgdYWv",
+  "name": "SW-0225.mp4",
+  "bytes": 3006311,
+  "link": "https://drive.google.com/file/d/1fwOWLEr9pJg4q--TTLgeQDJQYGxgdYWv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

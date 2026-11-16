@@ -1,0 +1,31 @@
+{
+ "id": "SW-1109",
+ "original_url": "https://youtube.com/shorts/NObkahH9oNY",
+ "fetched_at": "2026-11-16T15:51:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/NObkahH9oNY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Miracle Molecule That Fuels Everything",
+ "uploader": "Open Residency",
+ "uploader_id": "@openresidency",
+ "channel": "Open Residency",
+ "duration": 44,
+ "upload_date": "20251105",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=NObkahH9oNY",
+ "view_count": 4702,
+ "like_count": 34,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1505577,
+  "sha1": "2a97e4705f40b2eebbc96dbaeeb2c10c3681b25b"
+ },
+ "drive_file": {
+  "id": "1vls37ZUwOPiYNGDqyelSdUHnf9JBVybw",
+  "name": "SW-1109.mp4",
+  "bytes": 1505577,
+  "link": "https://drive.google.com/file/d/1vls37ZUwOPiYNGDqyelSdUHnf9JBVybw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

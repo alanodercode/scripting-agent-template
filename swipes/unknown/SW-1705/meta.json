@@ -1,0 +1,31 @@
+{
+ "id": "SW-1705",
+ "original_url": "https://youtube.com/watch?v=XPvf61nKlY8",
+ "fetched_at": "2026-11-16T15:53:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=XPvf61nKlY8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How To Fix YouTube Description Link Not Clickable",
+ "uploader": "Your Fix Guide",
+ "uploader_id": "@YourFixGuide",
+ "channel": "Your Fix Guide",
+ "duration": 114,
+ "upload_date": "20250313",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=XPvf61nKlY8",
+ "view_count": 20660,
+ "like_count": 181,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11248769,
+  "sha1": "2449f6fb5176472ab79b9d93af306ce082f34033"
+ },
+ "drive_file": {
+  "id": "1IaBd_05pVaEvqPz-HAIN4KLP91eTvCXo",
+  "name": "SW-1705.mp4",
+  "bytes": 11248769,
+  "link": "https://drive.google.com/file/d/1IaBd_05pVaEvqPz-HAIN4KLP91eTvCXo/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

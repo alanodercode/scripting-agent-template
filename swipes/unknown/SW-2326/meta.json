@@ -1,0 +1,19 @@
+{
+ "id": "SW-2326",
+ "original_url": "https://youtube.com/shorts/SfiKXW_rbKU",
+ "fetched_at": "2026-11-16T15:54:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/SfiKXW_rbKU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Video Ambassador Industry BodyPod H3 adsplash 16102025 916",
+ "uploader": "Hume Health",
+ "uploader_id": "@humehealthglobal",
+ "channel": "Hume Health",
+ "duration": 137,
+ "upload_date": "20251120",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=SfiKXW_rbKU",
+ "view_count": 51810835,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] SfiKXW_rbKU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

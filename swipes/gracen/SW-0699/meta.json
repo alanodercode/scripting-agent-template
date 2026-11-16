@@ -1,0 +1,29 @@
+{
+ "id": "SW-0699",
+ "original_url": "https://instagram.com/reel/DU32Y2QEtFu",
+ "fetched_at": "2026-11-16T15:49:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DU32Y2QEtFu",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by byelizabethchoi",
+ "uploader": "elizabeth",
+ "uploader_id": "76536863593",
+ "channel": "byelizabethchoi",
+ "upload_date": "20260217",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DU32Y2QEtFu",
+ "like_count": 207422,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2842244,
+  "sha1": "8191b6a5d41e2dbb35d567b32d0d5ff54c7a7de6"
+ },
+ "drive_file": {
+  "id": "1ivblVXXb-Hb2DvMAhBcEw0440WmdpwTf",
+  "name": "SW-0699.mp4",
+  "bytes": 2842244,
+  "link": "https://drive.google.com/file/d/1ivblVXXb-Hb2DvMAhBcEw0440WmdpwTf/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

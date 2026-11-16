@@ -1,0 +1,29 @@
+{
+ "id": "SW-0552",
+ "original_url": "https://instagram.com/reel/C7uuoi2Pbih",
+ "fetched_at": "2026-11-16T15:49:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C7uuoi2Pbih",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by katiekeever",
+ "uploader": "Katie Keever",
+ "uploader_id": "24916709",
+ "channel": "katiekeever",
+ "upload_date": "20240602",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C7uuoi2Pbih",
+ "like_count": 1986,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1354788,
+  "sha1": "4b22d2e9aabb677b11408547add294e80422130c"
+ },
+ "drive_file": {
+  "id": "1a4mY6Zw3DjD1AmeszxxNHk8in0XnsJki",
+  "name": "SW-0552.mp4",
+  "bytes": 1354788,
+  "link": "https://drive.google.com/file/d/1a4mY6Zw3DjD1AmeszxxNHk8in0XnsJki/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

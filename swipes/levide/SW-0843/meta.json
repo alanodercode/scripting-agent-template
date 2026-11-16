@@ -1,0 +1,31 @@
+{
+ "id": "SW-0843",
+ "original_url": "https://youtube.com/shorts/iyhmJI3ljfE",
+ "fetched_at": "2026-11-16T15:50:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/iyhmJI3ljfE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Nails on the  Chalkboard #shorts #asmr  #scratch Lets just drag our little nails down this",
+ "uploader": "ASMR Fun",
+ "uploader_id": "@ASMR_Fun",
+ "channel": "ASMR Fun",
+ "duration": 8,
+ "upload_date": "20230110",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=iyhmJI3ljfE",
+ "view_count": 716154,
+ "like_count": 4245,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 359421,
+  "sha1": "72aed2c58ee9ed6b85765329dfecbc3c0d0696a7"
+ },
+ "drive_file": {
+  "id": "1JvpK-02m1zdoZYhaRVPkZY6BqyY5IuLH",
+  "name": "SW-0843.mp4",
+  "bytes": 359421,
+  "link": "https://drive.google.com/file/d/1JvpK-02m1zdoZYhaRVPkZY6BqyY5IuLH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

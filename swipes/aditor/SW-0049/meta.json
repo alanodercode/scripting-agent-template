@@ -1,0 +1,29 @@
+{
+ "id": "SW-0049",
+ "original_url": "https://instagram.com/p/DGvxqlhg9Kk",
+ "fetched_at": "2026-11-16T15:47:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DGvxqlhg9Kk",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by rise.science",
+ "uploader": "RISE - #1 Sleep & Energy App",
+ "uploader_id": "3904059909",
+ "channel": "rise.science",
+ "upload_date": "20250303",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DGvxqlhg9Kk",
+ "like_count": 48744,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3040978,
+  "sha1": "4328fc1ca205fe82d7910bbacd0b1669e3d520db"
+ },
+ "drive_file": {
+  "id": "1ukI2k4iOrBjdYz8EHWqj7HqZw6Ob4WWE",
+  "name": "SW-0049.mp4",
+  "bytes": 3040978,
+  "link": "https://drive.google.com/file/d/1ukI2k4iOrBjdYz8EHWqj7HqZw6Ob4WWE/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

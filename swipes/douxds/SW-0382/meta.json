@@ -1,0 +1,20 @@
+{
+ "id": "SW-0382",
+ "original_url": "https://youtube.com/watch?v=7TKLqLvv5sc",
+ "fetched_at": "2026-11-16T15:48:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=7TKLqLvv5sc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "MANSCAPED Perfect Package 3.0 Influencer Montage Commercial",
+ "uploader": "MANSCAPED® ",
+ "uploader_id": "@Manscaped",
+ "channel": "MANSCAPED® ",
+ "duration": 60,
+ "upload_date": "20201109",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=7TKLqLvv5sc",
+ "view_count": 13771183,
+ "like_count": 3741,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 7TKLqLvv5sc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authe"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "SW-0915",
+ "original_url": "https://tiktok.com/@andyfff3487/video/7585513630989405495",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@andyfff3487/video/7585513630989405495",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [TikTok] 7585513630989405495: Your IP address is blocked from accessing this post",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7585513630989405495: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

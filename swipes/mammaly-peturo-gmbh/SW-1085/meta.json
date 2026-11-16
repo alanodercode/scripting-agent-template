@@ -1,0 +1,29 @@
+{
+ "id": "SW-1085",
+ "original_url": "https://facebook.com/reel/719104531265168",
+ "fetched_at": "2026-11-16T15:51:10+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/reel/719104531265168",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Ist dein Hund ein Zeckenmagnet?",
+ "uploader": "Hundegesundheit Online",
+ "uploader_id": "100071039213443",
+ "duration": 182.5,
+ "upload_date": "20260426",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=719104531265168&_rdr",
+ "view_count": 108409,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 75438093,
+  "sha1": "0e6a5fc107b10917b14ffc99c1a0300484115310"
+ },
+ "drive_file": {
+  "id": "16nmekTd57WgnpqoNUo2NoQ1PiJBG5_kv",
+  "name": "SW-1085.mp4",
+  "bytes": 75438093,
+  "link": "https://drive.google.com/file/d/16nmekTd57WgnpqoNUo2NoQ1PiJBG5_kv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

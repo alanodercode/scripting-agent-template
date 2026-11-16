@@ -1,0 +1,10 @@
+{
+ "id": "SW-1528",
+ "original_url": "https://drive.google.com/drive/folders/1ZDAlhEMTCnJwcDWpkkHOy1Hjkijw8Cvc",
+ "fetched_at": "2026-11-16T15:52:37+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/drive/folders/1ZDAlhEMTCnJwcDWpkkHOy1Hjkijw8Cvc",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "Drive inspo folder listed; contents not fully enumerated this pass (folder readable=false or not listed)"
+}

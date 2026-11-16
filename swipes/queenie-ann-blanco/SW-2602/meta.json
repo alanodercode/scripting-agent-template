@@ -1,0 +1,29 @@
+{
+ "id": "SW-2602",
+ "original_url": "https://instagram.com/reel/Csfk-vDI2Uk",
+ "fetched_at": "2026-11-16T15:56:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Csfk-vDI2Uk",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by warreninspireofficial",
+ "uploader": "Warren inspire",
+ "uploader_id": "223896555",
+ "channel": "warreninspireofficial",
+ "upload_date": "20230521",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Csfk-vDI2Uk",
+ "like_count": 12,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6148563,
+  "sha1": "4eb28205ead545ff8432815d67d9deda20c4434e"
+ },
+ "drive_file": {
+  "id": "1kllJdEH_mlIrAImz_VIm27gvdMWLQyNt",
+  "name": "SW-2602.mp4",
+  "bytes": 6148563,
+  "link": "https://drive.google.com/file/d/1kllJdEH_mlIrAImz_VIm27gvdMWLQyNt/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0830",
+ "original_url": "https://instagram.com/reel/DbYy9TcthEY",
+ "fetched_at": "2026-11-16T15:50:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbYy9TcthEY",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by livi_wild",
+ "uploader": "Livi Wild",
+ "uploader_id": "229532405",
+ "channel": "livi_wild",
+ "upload_date": "20260729",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbYy9TcthEY",
+ "like_count": 7591,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7497758,
+  "sha1": "80342de2f0b5c23ee708d8453cda1d92541df7fa"
+ },
+ "drive_file": {
+  "id": "1Hfh7tmA4mhGM7o2iPxwRqK4tG06wa26J",
+  "name": "SW-0830.mp4",
+  "bytes": 7497758,
+  "link": "https://drive.google.com/file/d/1Hfh7tmA4mhGM7o2iPxwRqK4tG06wa26J/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

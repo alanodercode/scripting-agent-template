@@ -1,0 +1,20 @@
+{
+ "id": "SW-2439",
+ "original_url": "https://youtube.com/watch?v=Y1l6Xj4PLEk",
+ "fetched_at": "2026-11-16T15:55:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Y1l6Xj4PLEk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Why Majora's Mask's Blue Dog Took 25 Years to Win the Race",
+ "uploader": "Vidya James",
+ "uploader_id": "@Vidya_James",
+ "channel": "Vidya James",
+ "duration": 1264,
+ "upload_date": "20241227",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Y1l6Xj4PLEk",
+ "view_count": 5486524,
+ "like_count": 216316,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] Y1l6Xj4PLEk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2250",
+ "original_url": "https://youtube.com/watch?v=gDS6wurCh48",
+ "fetched_at": "2026-11-16T15:54:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=gDS6wurCh48",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Die 6 ELEGANTESTEN Schuhe, die du als Mann KENNEN MUSST",
+ "uploader": "Der Stilberater | Justus Hansen",
+ "uploader_id": "@derstilberater",
+ "channel": "Der Stilberater | Justus Hansen",
+ "duration": 826,
+ "upload_date": "20250608",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=gDS6wurCh48",
+ "view_count": 93893,
+ "like_count": 2843,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] gDS6wurCh48: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

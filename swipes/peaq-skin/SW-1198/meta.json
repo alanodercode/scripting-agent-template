@@ -1,0 +1,29 @@
+{
+ "id": "SW-1198",
+ "original_url": "https://instagram.com/reel/DWUjS15kllS",
+ "fetched_at": "2026-11-16T15:51:36+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWUjS15kllS",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by alignfortunes",
+ "uploader": "Wealth | Entrepreneur | Mindset",
+ "uploader_id": "76392534548",
+ "channel": "alignfortunes",
+ "upload_date": "20260325",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWUjS15kllS",
+ "like_count": 562588,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3327244,
+  "sha1": "f46e4716945b68d16b778cc2f06ac4995f697c53"
+ },
+ "drive_file": {
+  "id": "1Gn0GZmsdVEZM9MK_vAcbYjOm5zTq-J9s",
+  "name": "SW-1198.mp4",
+  "bytes": 3327244,
+  "link": "https://drive.google.com/file/d/1Gn0GZmsdVEZM9MK_vAcbYjOm5zTq-J9s/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2308",
+ "original_url": "https://youtube.com/shorts/VEnwW6q40dw",
+ "fetched_at": "2026-11-16T15:54:42+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/VEnwW6q40dw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "These are the perfect affordable diamond alternatives!",
+ "uploader": "GLAZD JEWELS",
+ "uploader_id": "@Glazdjewels",
+ "channel": "GLAZD JEWELS",
+ "duration": 9,
+ "upload_date": "20230927",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=VEnwW6q40dw",
+ "view_count": 7838,
+ "like_count": 192,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] VEnwW6q40dw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

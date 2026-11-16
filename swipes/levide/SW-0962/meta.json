@@ -1,0 +1,31 @@
+{
+ "id": "SW-0962",
+ "original_url": "https://youtube.com/watch?v=BrWbcM75yQ0",
+ "fetched_at": "2026-11-16T15:50:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=BrWbcM75yQ0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "PEERLESS - Smoothie Vibes",
+ "uploader": "Music Waves Media",
+ "uploader_id": "@MusicWavesMedia1",
+ "channel": "Music Waves Media",
+ "duration": 155,
+ "upload_date": "20230104",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=BrWbcM75yQ0",
+ "view_count": 103,
+ "like_count": 6,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11774686,
+  "sha1": "ff859f9bc85ca2d55fe078a1bdfe397503f9166f"
+ },
+ "drive_file": {
+  "id": "1oxuJjnDhQWErs0MWX4GbTUmf7eCJ_Nn8",
+  "name": "SW-0962.mp4",
+  "bytes": 11774686,
+  "link": "https://drive.google.com/file/d/1oxuJjnDhQWErs0MWX4GbTUmf7eCJ_Nn8/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1460",
+ "original_url": "https://instagram.com/p/Da0wpqFqc41",
+ "fetched_at": "2026-11-16T15:52:27+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/Da0wpqFqc41",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by postprotocolbrand",
+ "uploader": "Thepostprotocol | Viral Content Psychology",
+ "uploader_id": "43498040599",
+ "channel": "postprotocolbrand",
+ "upload_date": "20260715",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/Da0wpqFqc41",
+ "like_count": 2243,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3963353,
+  "sha1": "6a006ad7a3f790bbab55494a425060f0c598870b"
+ },
+ "drive_file": {
+  "id": "1MKD_LrNnQdvcbgfakMrpCs_B-J1yJsra",
+  "name": "SW-1460.mp4",
+  "bytes": 3963353,
+  "link": "https://drive.google.com/file/d/1MKD_LrNnQdvcbgfakMrpCs_B-J1yJsra/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

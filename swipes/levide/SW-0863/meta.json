@@ -1,0 +1,29 @@
+{
+ "id": "SW-0863",
+ "original_url": "https://facebook.com/reel/1977642492812040",
+ "fetched_at": "2026-11-16T15:50:26+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/reel/1977642492812040",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Walk on Clouds—Or It’s FREE.",
+ "uploader": "Stepprs",
+ "uploader_id": "61555853414326",
+ "duration": 41.935,
+ "upload_date": "20251112",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=1977642492812040&_rdr",
+ "view_count": 4623644,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11736314,
+  "sha1": "30aed010f15661d1ec4d4d42450cd61cd4ced441"
+ },
+ "drive_file": {
+  "id": "1TC_30iObEzSs76BlZjtvk-TAp6Zk8wrk",
+  "name": "SW-0863.mp4",
+  "bytes": 11736314,
+  "link": "https://drive.google.com/file/d/1TC_30iObEzSs76BlZjtvk-TAp6Zk8wrk/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

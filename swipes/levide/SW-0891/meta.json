@@ -1,0 +1,29 @@
+{
+ "id": "SW-0891",
+ "original_url": "https://instagram.com/reel/DSghKKWl1qO",
+ "fetched_at": "2026-11-16T15:50:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DSghKKWl1qO",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by thedailybargain",
+ "uploader": "TheDailyBargain",
+ "uploader_id": "72090617722",
+ "channel": "thedailybargain",
+ "upload_date": "20251221",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DSghKKWl1qO",
+ "like_count": 48,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 332114,
+  "sha1": "ae08ed9554526e1c8f0623f5b3f9dee8efcc44d1"
+ },
+ "drive_file": {
+  "id": "12NYZ_cF9oU4gA_GCFAYbMD0-KgrECJLY",
+  "name": "SW-0891.mp4",
+  "bytes": 332114,
+  "link": "https://drive.google.com/file/d/12NYZ_cF9oU4gA_GCFAYbMD0-KgrECJLY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

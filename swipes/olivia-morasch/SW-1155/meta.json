@@ -1,0 +1,11 @@
+{
+ "id": "SW-1155",
+ "original_url": "https://x.com/HenryCrochemore/status/2028063517987709346",
+ "fetched_at": "2026-11-16T15:51:23+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/HenryCrochemore/status/2028063517987709346",
+ "content_type": "text/html; charset=UTF-8",
+ "ytdlp_error": "ERROR: [twitter] 2028063517987709346: No video could be found in this tweet",
+ "library_status": "LOGIN_WALL",
+ "library_note": "x not downloadable without login"
+}

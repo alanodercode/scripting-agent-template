@@ -1,0 +1,20 @@
+{
+ "id": "SW-2287",
+ "original_url": "https://youtube.com/watch?v=lqFfq329-q4",
+ "fetched_at": "2026-11-16T15:54:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=lqFfq329-q4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ich war 3 Monate Fake CEO in Japan",
+ "uploader": "alanoderso",
+ "uploader_id": "@alanoderso",
+ "channel": "alanoderso",
+ "duration": 503,
+ "upload_date": "20250222",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=lqFfq329-q4",
+ "view_count": 2068,
+ "like_count": 449,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] lqFfq329-q4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

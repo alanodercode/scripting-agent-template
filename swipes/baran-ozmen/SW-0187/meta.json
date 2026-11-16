@@ -1,0 +1,29 @@
+{
+ "id": "SW-0187",
+ "original_url": "https://instagram.com/reel/DMGK8F6Niq-",
+ "fetched_at": "2026-11-16T15:47:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DMGK8F6Niq-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by oleki_vfx",
+ "uploader": "Oleki",
+ "uploader_id": "41235074652",
+ "channel": "oleki_vfx",
+ "upload_date": "20250714",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DMGK8F6Niq-",
+ "like_count": 9396,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3222726,
+  "sha1": "f5595cb18e25f760e1d4d6fb3120ee28291ad8aa"
+ },
+ "drive_file": {
+  "id": "1QYMUEqXI0S4d_VRYV02JU7UfTdIJvPgk",
+  "name": "SW-0187.mp4",
+  "bytes": 3222726,
+  "link": "https://drive.google.com/file/d/1QYMUEqXI0S4d_VRYV02JU7UfTdIJvPgk/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-0940",
+ "original_url": "https://tiktok.com/@tenlifyhealthy.com2/video/7583911406366428429",
+ "fetched_at": "2026-11-16T15:50:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@tenlifyhealthy.com2/video/7583911406366428429",
+ "content_type": "text/html; charset=utf-8",
+ "title": "This knee massager has brought so much joy into his life these past f...",
+ "uploader": "tenlifyhealthy.com2",
+ "uploader_id": "7517093248990200862",
+ "channel": "oppmart",
+ "duration": 11,
+ "upload_date": "20251215",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@tenlifyhealthy.com2/video/7583911406366428429",
+ "view_count": 5500000,
+ "like_count": 12000,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7583911406366428429: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-1295",
+ "original_url": "https://youtube.com/watch?v=o1CogAtWdBk",
+ "fetched_at": "2026-11-16T15:52:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=o1CogAtWdBk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "JEV: How It Works and What You Can Build",
+ "uploader": "Riley Brown",
+ "uploader_id": "@rileybrownai",
+ "channel": "Riley Brown",
+ "duration": 1218,
+ "upload_date": "20260918",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=o1CogAtWdBk",
+ "view_count": 200678,
+ "like_count": 2147,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 50361688,
+  "sha1": "26604d206ba7ff1cc569eaba791ae13317604b37"
+ },
+ "drive_file": {
+  "id": "1kvtmeVOBEkRkptRxpeEXw4CAIw34I1MD",
+  "name": "SW-1295.mp4",
+  "bytes": 50361688,
+  "link": "https://drive.google.com/file/d/1kvtmeVOBEkRkptRxpeEXw4CAIw34I1MD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2198",
+ "original_url": "https://youtube.com/watch?v=OUMve8N4mj8",
+ "fetched_at": "2026-11-16T15:53:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=OUMve8N4mj8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to MORPH in After Effects like Michael Jackson",
+ "uploader": "flomotion",
+ "uploader_id": "@flo.motion",
+ "channel": "flomotion",
+ "duration": 1481,
+ "upload_date": "20210303",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=OUMve8N4mj8",
+ "view_count": 337609,
+ "like_count": 8904,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] OUMve8N4mj8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

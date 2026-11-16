@@ -1,0 +1,31 @@
+{
+ "id": "SW-0927",
+ "original_url": "https://tiktok.com/@maxs_travels/video/7579700682534538551",
+ "fetched_at": "2026-11-16T15:50:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@maxs_travels/video/7579700682534538551",
+ "content_type": "text/html; charset=utf-8",
+ "title": "If you have knee pain give this massager a try #knee #kneepain #knees...",
+ "uploader": "maxs_travels",
+ "uploader_id": "6776815992317608965",
+ "channel": "Max",
+ "duration": 23,
+ "upload_date": "20251203",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@maxs_travels/video/7579700682534538551",
+ "view_count": 1000000,
+ "like_count": 1165,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1461325,
+  "sha1": "3694e56b54d9e0f1117e25e6508c723113c98eb0"
+ },
+ "drive_file": {
+  "id": "1mj2gwadfPwaKOhluB94rhAaVH2_xuHAu",
+  "name": "SW-0927.mp4",
+  "bytes": 1461325,
+  "link": "https://drive.google.com/file/d/1mj2gwadfPwaKOhluB94rhAaVH2_xuHAu/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

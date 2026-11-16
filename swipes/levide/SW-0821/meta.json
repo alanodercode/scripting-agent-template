@@ -1,0 +1,22 @@
+{
+ "id": "SW-0821",
+ "original_url": "https://instagram.com/reel/DXufNT-kTsM",
+ "fetched_at": "2026-11-16T15:50:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DXufNT-kTsM",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [Instagram] DXufNT-kTsM: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 12806177,
+  "sha1": "589bffae5ab40afe3dff3f4ddf715b74ea471ac6"
+ },
+ "drive_file": {
+  "id": "1lR9HSQnq2IMTLKExMFqH7eWS9lJkW56M",
+  "name": "SW-0821.mp4",
+  "bytes": 12806177,
+  "link": "https://drive.google.com/file/d/1lR9HSQnq2IMTLKExMFqH7eWS9lJkW56M/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

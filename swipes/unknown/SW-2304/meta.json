@@ -1,0 +1,20 @@
+{
+ "id": "SW-2304",
+ "original_url": "https://youtube.com/watch?v=mi_ubF8_n8A",
+ "fetched_at": "2026-11-16T15:54:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=mi_ubF8_n8A",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How I Create Consistent & Realistic AI Characters (Full Workflow)",
+ "uploader": "Sirio",
+ "uploader_id": "@SirioBerati",
+ "channel": "Sirio",
+ "duration": 3055,
+ "upload_date": "20250514",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=mi_ubF8_n8A",
+ "view_count": 156601,
+ "like_count": 5630,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] mi_ubF8_n8A: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

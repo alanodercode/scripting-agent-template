@@ -1,0 +1,29 @@
+{
+ "id": "SW-0716",
+ "original_url": "https://instagram.com/p/DTYMePjE0g6",
+ "fetched_at": "2026-11-16T15:49:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DTYMePjE0g6",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by j.robbierides",
+ "uploader": "Robbie <3",
+ "uploader_id": "64975704819",
+ "channel": "j.robbierides",
+ "upload_date": "20260111",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DTYMePjE0g6",
+ "like_count": 73584,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 295494,
+  "sha1": "ffe8b35a454006e991796723242bfd185cfcb5a7"
+ },
+ "drive_file": {
+  "id": "1qEZYZlRTd6uoPXBHzoP1a0Xu2pTeubml",
+  "name": "SW-0716.mp4",
+  "bytes": 295494,
+  "link": "https://drive.google.com/file/d/1qEZYZlRTd6uoPXBHzoP1a0Xu2pTeubml/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

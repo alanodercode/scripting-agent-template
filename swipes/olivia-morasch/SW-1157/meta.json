@@ -1,0 +1,30 @@
+{
+ "id": "SW-1157",
+ "original_url": "https://x.com/StefanGeorgi/status/2025958177418715302",
+ "fetched_at": "2026-11-16T15:51:24+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/StefanGeorgi/status/2025958177418715302",
+ "content_type": "text/html; charset=UTF-8",
+ "title": "Stefan Georgi - FYI - I cannot STAND these ads. I think they are so dumb and annoying...",
+ "uploader": "Stefan Georgi",
+ "uploader_id": "StefanGeorgi",
+ "duration": 46.592,
+ "upload_date": "20260223",
+ "extractor": "twitter",
+ "webpage_url": "https://x.com/StefanGeorgi/status/2025958177418715302",
+ "view_count": 91068,
+ "like_count": 606,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6190750,
+  "sha1": "68f3ae4cac30a9fa267b4266f6b9340aadda770a"
+ },
+ "drive_file": {
+  "id": "1OhYBwfxZEozeL_2OR3yTy4MNHwNNzU1U",
+  "name": "SW-1157.mp4",
+  "bytes": 6190750,
+  "link": "https://drive.google.com/file/d/1OhYBwfxZEozeL_2OR3yTy4MNHwNNzU1U/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

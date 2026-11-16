@@ -1,0 +1,29 @@
+{
+ "id": "SW-0794",
+ "original_url": "https://instagram.com/p/DNCz0-qgYgH",
+ "fetched_at": "2026-11-16T15:50:12+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DNCz0-qgYgH",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by newmindstart",
+ "uploader": "Longevity and Wellbeing Programs",
+ "uploader_id": "52560516480",
+ "channel": "newmindstart",
+ "upload_date": "20250807",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DNCz0-qgYgH",
+ "like_count": 1404,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1325382,
+  "sha1": "acffc727643d87809516cd00c08302c149ebb287"
+ },
+ "drive_file": {
+  "id": "1IGE7GI9qlRJ34cbVE85ZaJzROazL3_ab",
+  "name": "SW-0794.mp4",
+  "bytes": 1325382,
+  "link": "https://drive.google.com/file/d/1IGE7GI9qlRJ34cbVE85ZaJzROazL3_ab/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

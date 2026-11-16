@@ -1,0 +1,29 @@
+{
+ "id": "SW-2185",
+ "original_url": "https://instagram.com/p/DNUEP_ZgcD4",
+ "fetched_at": "2026-11-16T15:53:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DNUEP_ZgcD4",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by keysmart",
+ "uploader": "KeySmart",
+ "uploader_id": "1075839834",
+ "channel": "keysmart",
+ "upload_date": "20250813",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DNUEP_ZgcD4",
+ "like_count": 38,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2736182,
+  "sha1": "8b928f68607dea60b39a18484ea9e88999cd8d45"
+ },
+ "drive_file": {
+  "id": "1z8GouZfh40WlNzPwT-qCKGhyisVh-1Q6",
+  "name": "SW-2185.mp4",
+  "bytes": 2736182,
+  "link": "https://drive.google.com/file/d/1z8GouZfh40WlNzPwT-qCKGhyisVh-1Q6/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

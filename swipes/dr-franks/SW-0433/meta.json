@@ -1,0 +1,31 @@
+{
+ "id": "SW-0433",
+ "original_url": "https://youtube.com/shorts/ICSACd22l5M",
+ "fetched_at": "2026-11-16T15:48:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/ICSACd22l5M",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Gorgeous Irresistible Bodycon Dress  | latest Trendy Fashion Styles for Ladies #model #fashion #usa",
+ "uploader": "Fashion trends TV",
+ "uploader_id": "@BestFashionTrendsTV",
+ "channel": "Fashion trends TV",
+ "duration": 7,
+ "upload_date": "20250615",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ICSACd22l5M",
+ "view_count": 620569,
+ "like_count": 7376,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 382904,
+  "sha1": "6961e389537c43b9d7bb998c557245e6a139aac9"
+ },
+ "drive_file": {
+  "id": "15ijbOfK0fxmO86utlQats5DS6j5trpxy",
+  "name": "SW-0433.mp4",
+  "bytes": 382904,
+  "link": "https://drive.google.com/file/d/15ijbOfK0fxmO86utlQats5DS6j5trpxy/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

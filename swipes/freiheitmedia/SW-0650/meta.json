@@ -1,0 +1,31 @@
+{
+ "id": "SW-0650",
+ "original_url": "https://tiktok.com/@sweedflow/video/7628242904703601953",
+ "fetched_at": "2026-11-16T15:49:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@sweedflow/video/7628242904703601953",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Elotrotrans startet direkt mit Rabatten #elotrans #dealsfürdich #Elek...",
+ "uploader": "sweedflow",
+ "uploader_id": "6586681635361570822",
+ "channel": "Nadine💫 Sweedflow💫",
+ "duration": 13,
+ "upload_date": "20260413",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@sweedflow/video/7628242904703601953",
+ "view_count": 1200000,
+ "like_count": 319,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2308814,
+  "sha1": "9723b2197e733ca337f84b41754489671f36fc15"
+ },
+ "drive_file": {
+  "id": "184pt4gb02J8IqvIo0DXVhwXvpsGocofJ",
+  "name": "SW-0650.mp4",
+  "bytes": 2308814,
+  "link": "https://drive.google.com/file/d/184pt4gb02J8IqvIo0DXVhwXvpsGocofJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

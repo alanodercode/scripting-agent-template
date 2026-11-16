@@ -1,0 +1,31 @@
+{
+ "id": "SW-1281",
+ "original_url": "https://tiktok.com/@silvestrihair/video/7224928283958332698",
+ "fetched_at": "2026-11-16T15:51:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@silvestrihair/video/7224928283958332698",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Replying to @Wintersnow234  Dealing with grey hair can seem overwhelm...",
+ "uploader": "michaelvestri",
+ "uploader_id": "6801985107549881350",
+ "channel": "michael silvestri",
+ "duration": 78,
+ "upload_date": "20230422",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@silvestrihair/video/7224928283958332698",
+ "view_count": 3500000,
+ "like_count": 64900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10318642,
+  "sha1": "7e0f9762e7fd365ee3f62e57b537aa4763651091"
+ },
+ "drive_file": {
+  "id": "1mfJTVx7syKbkHV6shq3UZ-SrNDbh42fc",
+  "name": "SW-1281.mp4",
+  "bytes": 10318642,
+  "link": "https://drive.google.com/file/d/1mfJTVx7syKbkHV6shq3UZ-SrNDbh42fc/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

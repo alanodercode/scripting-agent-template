@@ -1,0 +1,11 @@
+{
+ "id": "SW-1606",
+ "original_url": "https://facebook.com/share/v/1E1jhZxXBR?mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:48+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/share/v/1E1jhZxXBR?mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: Unsupported URL: https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D122147538327048188%26id%3D61581445661465%26mibextid%3DwwXIfr%26rdid%3DkaFtdwRbSnFhPRWP%26share_url%3Dhttps%253A%252F%252Fwww.facebook.com%252Fshare%252Fv%252F1E1jhZxXBR%253Fmibextid",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: Unsupported URL: https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fstory.php%3Fstory_fbid%3D122147538327048188%26"
+}

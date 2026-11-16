@@ -1,0 +1,20 @@
+{
+ "id": "SW-2340",
+ "original_url": "https://youtube.com/watch?v=4mHMsnt3TIQ",
+ "fetched_at": "2026-11-16T15:54:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=4mHMsnt3TIQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Find hidden gold mines that make you money",
+ "uploader": "Steph France",
+ "uploader_id": "@steph_france",
+ "channel": "Steph France",
+ "duration": 1682,
+ "upload_date": "20240331",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=4mHMsnt3TIQ",
+ "view_count": 586843,
+ "like_count": 31342,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 4mHMsnt3TIQ: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

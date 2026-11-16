@@ -1,0 +1,31 @@
+{
+ "id": "SW-0924",
+ "original_url": "https://tiktok.com/@lorebefit/video/7572774071088287006",
+ "fetched_at": "2026-11-16T15:50:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@lorebefit/video/7572774071088287006",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Lo que sea para el para que pueda caminar sin ese dolor de rodilla.🙌 ...",
+ "uploader": "lorebefit",
+ "uploader_id": "6776429521090249734",
+ "channel": "lorebefit",
+ "duration": 21,
+ "upload_date": "20251115",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@lorebefit/video/7572774071088287006",
+ "view_count": 2500000,
+ "like_count": 4929,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1677792,
+  "sha1": "3a7dd7d44c12c8a729f21f075b155ae2667b6583"
+ },
+ "drive_file": {
+  "id": "1C5hGAsvKg2qq6i7ckIMhZJ7C86Iw4A2o",
+  "name": "SW-0924.mp4",
+  "bytes": 1677792,
+  "link": "https://drive.google.com/file/d/1C5hGAsvKg2qq6i7ckIMhZJ7C86Iw4A2o/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

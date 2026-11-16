@@ -1,0 +1,29 @@
+{
+ "id": "SW-0064",
+ "original_url": "https://instagram.com/reel/DegOQG6Tydw",
+ "fetched_at": "2026-11-16T15:47:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DegOQG6Tydw",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by aidendjohnston",
+ "uploader": "Aiden Johnston",
+ "uploader_id": "64045858368",
+ "channel": "aidendjohnston",
+ "upload_date": "20261015",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DegOQG6Tydw",
+ "like_count": 8974,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7580888,
+  "sha1": "5f64d3897eaf1b1836a1985985646926a48e461c"
+ },
+ "drive_file": {
+  "id": "1q6LPDIfTRg5vdILrzRHMMRLf7L0F-yZh",
+  "name": "SW-0064.mp4",
+  "bytes": 7580888,
+  "link": "https://drive.google.com/file/d/1q6LPDIfTRg5vdILrzRHMMRLf7L0F-yZh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

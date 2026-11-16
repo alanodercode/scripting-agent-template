@@ -1,0 +1,29 @@
+{
+ "id": "SW-1800",
+ "original_url": "https://instagram.com/reel/C-FHxlRsSup",
+ "fetched_at": "2026-11-16T15:53:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C-FHxlRsSup",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by artemkey_new",
+ "uploader": "Артем Кей / Бизнес насмотренность, маркетинг и Контент завод",
+ "uploader_id": "58850399781",
+ "channel": "artemkey_new",
+ "upload_date": "20240731",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C-FHxlRsSup",
+ "like_count": 7541,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2085741,
+  "sha1": "1880be1ca4b0b2ee89a7395530fee8b6ab8d56cf"
+ },
+ "drive_file": {
+  "id": "1MGchk3e1VkP-UEqkCTd-a4c8damEJNEw",
+  "name": "SW-1800.mp4",
+  "bytes": 2085741,
+  "link": "https://drive.google.com/file/d/1MGchk3e1VkP-UEqkCTd-a4c8damEJNEw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

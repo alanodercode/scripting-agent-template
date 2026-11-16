@@ -1,0 +1,11 @@
+{
+ "id": "SW-1037",
+ "original_url": "https://facebook.com/apothekengesundheitstipps/posts/pfbid0TqcZtbsZ727pqXGNx8jATVpea1ps6aV7BqJqUzAUgFRgcn55rbdRt9Uie5465rfWl",
+ "fetched_at": "2026-11-16T15:51:04+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/apothekengesundheitstipps/posts/pfbid0TqcZtbsZ727pqXGNx8jATVpea1ps6aV7BqJqUzAUgFRgcn55rbdRt9Uie5465rfWl",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [facebook] pfbid0TqcZtbsZ727pqXGNx8jATVpea1ps6aV7BqJqUzAUgFRgcn55rbdRt9Uie5465rfWl: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [facebook] pfbid0TqcZtbsZ727pqXGNx8jATVpea1ps6aV7BqJqUzAUgFRgcn55rbdRt9Uie5465rfWl: This video is only available for registered users"
+}

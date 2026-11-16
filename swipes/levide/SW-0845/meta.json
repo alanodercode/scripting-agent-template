@@ -1,0 +1,29 @@
+{
+ "id": "SW-0845",
+ "original_url": "https://instagram.com/reel/C-MXn5dSVvr",
+ "fetched_at": "2026-11-16T15:50:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C-MXn5dSVvr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by apexfitness",
+ "uploader": "Apex Fitness",
+ "uploader_id": "43035538869",
+ "channel": "apexfitness",
+ "upload_date": "20240803",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C-MXn5dSVvr",
+ "like_count": 244,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1344045,
+  "sha1": "fa521d3554a9277ae1c5e14a692a2d64bc5cca92"
+ },
+ "drive_file": {
+  "id": "1ONCwx_MLpp-CMX_DuXMisVN9K6bJEFOH",
+  "name": "SW-0845.mp4",
+  "bytes": 1344045,
+  "link": "https://drive.google.com/file/d/1ONCwx_MLpp-CMX_DuXMisVN9K6bJEFOH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

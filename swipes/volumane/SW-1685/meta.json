@@ -1,0 +1,29 @@
+{
+ "id": "SW-1685",
+ "original_url": "https://instagram.com/p/DDIAcGIs6t7",
+ "fetched_at": "2026-11-16T15:53:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DDIAcGIs6t7",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by tryspartan_us",
+ "uploader": "Spartan™",
+ "uploader_id": "59489029739",
+ "channel": "tryspartan_us",
+ "upload_date": "20241203",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DDIAcGIs6t7",
+ "like_count": 3264,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 12064576,
+  "sha1": "671557ac17fd899a5fc7428896b0edf085d8a13e"
+ },
+ "drive_file": {
+  "id": "1iUvH2dEPxQQ7XEuGUkk1taImCJ39wYSU",
+  "name": "SW-1685.mp4",
+  "bytes": 12064576,
+  "link": "https://drive.google.com/file/d/1iUvH2dEPxQQ7XEuGUkk1taImCJ39wYSU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

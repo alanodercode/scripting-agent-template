@@ -1,0 +1,31 @@
+{
+ "id": "SW-1176",
+ "original_url": "https://tiktok.com/@comicalpenguin/video/7406426828296047904",
+ "fetched_at": "2026-11-16T15:51:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@comicalpenguin/video/7406426828296047904",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I would have exactly the same reaction 💎 #fyp #diamond ",
+ "uploader": "comicalpenguin",
+ "uploader_id": "6758747843748037638",
+ "channel": "Comical Penguin",
+ "duration": 60,
+ "upload_date": "20240823",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@comicalpenguin/video/7406426828296047904",
+ "view_count": 34100,
+ "like_count": 904,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5393205,
+  "sha1": "dca25f4c14af4ff31b5f2ad67bb1e901c6982a1e"
+ },
+ "drive_file": {
+  "id": "16lgcjoewjllVCnMNOTJr-jCZ9q5mXFgL",
+  "name": "SW-1176.mp4",
+  "bytes": 5393205,
+  "link": "https://drive.google.com/file/d/16lgcjoewjllVCnMNOTJr-jCZ9q5mXFgL/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

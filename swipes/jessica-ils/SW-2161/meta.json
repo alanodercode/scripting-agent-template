@@ -1,0 +1,29 @@
+{
+ "id": "SW-2161",
+ "original_url": "https://instagram.com/p/DKZTr7cs24j",
+ "fetched_at": "2026-11-16T15:53:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DKZTr7cs24j",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by theleaply",
+ "uploader": "Leaply: Level up your life",
+ "uploader_id": "66445192906",
+ "channel": "theleaply",
+ "upload_date": "20250602",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DKZTr7cs24j",
+ "like_count": 29,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3241870,
+  "sha1": "ee14b70efeac99785c3f23c0af23c7c79ab6f6cb"
+ },
+ "drive_file": {
+  "id": "1auem9q3DAhT4TJlMEZi3so52O-Ox8ko8",
+  "name": "SW-2161.mp4",
+  "bytes": 3241870,
+  "link": "https://drive.google.com/file/d/1auem9q3DAhT4TJlMEZi3so52O-Ox8ko8/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

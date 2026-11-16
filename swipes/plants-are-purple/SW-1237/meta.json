@@ -1,0 +1,31 @@
+{
+ "id": "SW-1237",
+ "original_url": "https://youtube.com/watch?v=PJlB0rfX6ZU",
+ "fetched_at": "2026-11-16T15:51:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=PJlB0rfX6ZU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Why Ritual Reinvented The Multivitamin",
+ "uploader": "Ritual",
+ "uploader_id": "@ritualvitamins",
+ "channel": "Ritual",
+ "duration": 120,
+ "upload_date": "20190115",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=PJlB0rfX6ZU",
+ "view_count": 18697569,
+ "like_count": 213,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7283726,
+  "sha1": "8284ba5fcd8d3506d2e0b67ebf1012c181dbf3ea"
+ },
+ "drive_file": {
+  "id": "10KvYUvIX7VRFyS1NrHJ-oFoy5xCP7_Wm",
+  "name": "SW-1237.mp4",
+  "bytes": 7283726,
+  "link": "https://drive.google.com/file/d/10KvYUvIX7VRFyS1NrHJ-oFoy5xCP7_Wm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

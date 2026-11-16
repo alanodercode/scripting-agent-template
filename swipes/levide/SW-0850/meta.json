@@ -1,0 +1,29 @@
+{
+ "id": "SW-0850",
+ "original_url": "https://instagram.com/p/DQDXnDojL7t",
+ "fetched_at": "2026-11-16T15:50:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQDXnDojL7t",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by revomadic",
+ "uploader": "REVO | Wellness + Beauty + Recovery",
+ "uploader_id": "45553913167",
+ "channel": "revomadic",
+ "upload_date": "20251021",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQDXnDojL7t",
+ "like_count": 2815,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3280059,
+  "sha1": "5de798a20588f2e2ece9e8d37808184e01df5ae3"
+ },
+ "drive_file": {
+  "id": "1m_mMhtjqC1YwFpKgP7bcAUKImOQQZ9Wn",
+  "name": "SW-0850.mp4",
+  "bytes": 3280059,
+  "link": "https://drive.google.com/file/d/1m_mMhtjqC1YwFpKgP7bcAUKImOQQZ9Wn/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

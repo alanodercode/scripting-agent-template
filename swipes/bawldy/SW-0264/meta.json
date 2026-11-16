@@ -1,0 +1,31 @@
+{
+ "id": "SW-0264",
+ "original_url": "https://tiktok.com/@sora_with_mister_tiggy/video/7558356298090204471",
+ "fetched_at": "2026-11-16T15:47:56+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@sora_with_mister_tiggy/video/7558356298090204471",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Grandpa sees his younger self in the mirror 🪞 -Created by the new Gro...",
+ "uploader": "sora_with_mister_tiggy",
+ "uploader_id": "6941252792749753349",
+ "channel": "MrTiggy",
+ "duration": 6,
+ "upload_date": "20251007",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@sora_with_mister_tiggy/video/7558356298090204471",
+ "view_count": 8453,
+ "like_count": 25,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 415542,
+  "sha1": "0f1fc15bfc8c5a28767f2c77469d0e689b214a21"
+ },
+ "drive_file": {
+  "id": "1r15Q_2r0xyjVInK1HEeYCOLeR0njIWG8",
+  "name": "SW-0264.mp4",
+  "bytes": 415542,
+  "link": "https://drive.google.com/file/d/1r15Q_2r0xyjVInK1HEeYCOLeR0njIWG8/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

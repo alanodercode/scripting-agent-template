@@ -1,0 +1,31 @@
+{
+ "id": "SW-0922",
+ "original_url": "https://tiktok.com/@jasonsphysique/video/7473890266424806678",
+ "fetched_at": "2026-11-16T15:50:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@jasonsphysique/video/7473890266424806678",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Daily ginger shots 🙂‍↕️ #ginger #gymtok #nutrition #healthylifestyle ...",
+ "uploader": "jasonsphysique",
+ "uploader_id": "6532037590898458625",
+ "channel": "J A S O N S P H Y S I Q U E",
+ "duration": 54,
+ "upload_date": "20250221",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@jasonsphysique/video/7473890266424806678",
+ "view_count": 28500000,
+ "like_count": 1100000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7782093,
+  "sha1": "c95faf56dd4036d3ad209b38c9e2524ec1fc1540"
+ },
+ "drive_file": {
+  "id": "1Egf-EU0Nn3Ik5jwKVUxwR2RsnlMiwl-j",
+  "name": "SW-0922.mp4",
+  "bytes": 7782093,
+  "link": "https://drive.google.com/file/d/1Egf-EU0Nn3Ik5jwKVUxwR2RsnlMiwl-j/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

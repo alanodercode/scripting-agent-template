@@ -1,0 +1,31 @@
+{
+ "id": "SW-0853",
+ "original_url": "https://tiktok.com/@chobeeboy21/video/7397414483112545567",
+ "fetched_at": "2026-11-16T15:50:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@chobeeboy21/video/7397414483112545567",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Replying to @Louisianamoma 🦞🦞🦞🦞⚜️⚜️⚜️⚜️ #fypage #tiktokshop #tiktokde...",
+ "uploader": "chobeeboy21",
+ "uploader_id": "7082549597038461995",
+ "channel": "Chobeeboy 21",
+ "duration": 83,
+ "upload_date": "20240730",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@chobeeboy21/video/7397414483112545567",
+ "view_count": 1800000,
+ "like_count": 2610,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11377683,
+  "sha1": "ae24f8137013f789db436379f89ebc360388cb58"
+ },
+ "drive_file": {
+  "id": "1EA_xYx4L7nxOqhI2jDOQty61KNQF203t",
+  "name": "SW-0853.mp4",
+  "bytes": 11377683,
+  "link": "https://drive.google.com/file/d/1EA_xYx4L7nxOqhI2jDOQty61KNQF203t/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

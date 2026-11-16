@@ -1,0 +1,29 @@
+{
+ "id": "SW-0370",
+ "original_url": "https://instagram.com/reel/DJs__jINvRT",
+ "fetched_at": "2026-11-16T15:48:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DJs__jINvRT",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by rohitreddygoa",
+ "uploader": "Rohit Reddy",
+ "uploader_id": "38105400",
+ "channel": "rohitreddygoa",
+ "upload_date": "20250516",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DJs__jINvRT",
+ "like_count": 20964,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7641331,
+  "sha1": "96bff110cc34d8e8fe434dc3a526df378c1bc4c7"
+ },
+ "drive_file": {
+  "id": "15v_OmBAmWPNJxBAA0iA6PQ0Ad4qNzdxB",
+  "name": "SW-0370.mp4",
+  "bytes": 7641331,
+  "link": "https://drive.google.com/file/d/15v_OmBAmWPNJxBAA0iA6PQ0Ad4qNzdxB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

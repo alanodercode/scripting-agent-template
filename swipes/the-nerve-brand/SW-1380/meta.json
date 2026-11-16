@@ -1,0 +1,29 @@
+{
+ "id": "SW-1380",
+ "original_url": "https://facebook.com/ryzesuperfoods/videos/944547784432149?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/ryzesuperfoods/videos/944547784432149?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Pour Yourself a Better Cup of Coffee ☕️",
+ "uploader": "RYZE Superfoods",
+ "uploader_id": "100063662435276",
+ "duration": 73.233,
+ "upload_date": "20250204",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/ryzesuperfoods/videos/944547784432149?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "view_count": 19943419,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 15874594,
+  "sha1": "3744fb2b7f78bc64ffb31db0e45165f0e40fb72b"
+ },
+ "drive_file": {
+  "id": "1OGRxehIS-SP0Cg90DhtxhNNVgvFaT_gG",
+  "name": "SW-1380.mp4",
+  "bytes": 15874594,
+  "link": "https://drive.google.com/file/d/1OGRxehIS-SP0Cg90DhtxhNNVgvFaT_gG/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

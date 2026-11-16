@@ -1,0 +1,31 @@
+{
+ "id": "SW-0275",
+ "original_url": "https://youtube.com/shorts/ZVxWdBCIgj4",
+ "fetched_at": "2026-11-16T15:47:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/ZVxWdBCIgj4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Hulk 2008 roaring but it’s replaced by kong 2005 roar",
+ "uploader": "PoyrazN16",
+ "uploader_id": "@naz016-t2w",
+ "channel": "PoyrazN16",
+ "duration": 6,
+ "upload_date": "20220607",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ZVxWdBCIgj4",
+ "view_count": 70291,
+ "like_count": 1404,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 276216,
+  "sha1": "c94e2e48914f84501c416e7e084e7a34dc0873f2"
+ },
+ "drive_file": {
+  "id": "13NiXpNngKqPUf9St6-uu60CWZCqZk8vc",
+  "name": "SW-0275.mp4",
+  "bytes": 276216,
+  "link": "https://drive.google.com/file/d/13NiXpNngKqPUf9St6-uu60CWZCqZk8vc/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

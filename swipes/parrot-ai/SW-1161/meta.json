@@ -1,0 +1,31 @@
+{
+ "id": "SW-1161",
+ "original_url": "https://tiktok.com/@onlocklearning/video/7339904677816978720",
+ "fetched_at": "2026-11-16T15:51:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@onlocklearning/video/7339904677816978720",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ice spice is back multiplying exponents with mr.Beast🔥🔥 🦜Celebrity vo...",
+ "uploader": "onlocklearning",
+ "uploader_id": "7295782691525264417",
+ "channel": "onlocklearning",
+ "duration": 32,
+ "upload_date": "20240226",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@onlocklearning/video/7339904677816978720",
+ "view_count": 2300000,
+ "like_count": 227600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1572023,
+  "sha1": "c259d584da6a6ca68befd7ae40e0db1cd4e1f8ff"
+ },
+ "drive_file": {
+  "id": "1vIeeMPO8Mz3A_8xgL3Q89leuMbLJiMTP",
+  "name": "SW-1161.mp4",
+  "bytes": 1572023,
+  "link": "https://drive.google.com/file/d/1vIeeMPO8Mz3A_8xgL3Q89leuMbLJiMTP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

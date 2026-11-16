@@ -1,0 +1,31 @@
+{
+ "id": "SW-0652",
+ "original_url": "https://tiktok.com/@vasoulabeauty/video/7598981432790240534",
+ "fetched_at": "2026-11-16T15:49:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@vasoulabeauty/video/7598981432790240534",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Diese Bodylotion ist nicht wässrig. Nicht fettig. Nicht billig. Die B...",
+ "uploader": "vassosworld",
+ "uploader_id": "7104296687733539845",
+ "channel": "vassosworld",
+ "duration": 70,
+ "upload_date": "20260124",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@vasoulabeauty/video/7598981432790240534",
+ "view_count": 121700,
+ "like_count": 172,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 17328141,
+  "sha1": "84477ed6d9c0a526f72914dec349dd7bb9f4f0af"
+ },
+ "drive_file": {
+  "id": "1ukC8m-30xdYb_tTa7oxwHLWCK8gIbFci",
+  "name": "SW-0652.mp4",
+  "bytes": 17328141,
+  "link": "https://drive.google.com/file/d/1ukC8m-30xdYb_tTa7oxwHLWCK8gIbFci/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

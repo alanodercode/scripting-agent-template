@@ -1,0 +1,31 @@
+{
+ "id": "SW-0653",
+ "original_url": "https://tiktok.com/@yulia_sieben/video/7620861319389990177",
+ "fetched_at": "2026-11-16T15:49:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@yulia_sieben/video/7620861319389990177",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#rossmann @ @Юля о косметике💄 ",
+ "uploader": "yulia_sieben",
+ "uploader_id": "6918790035858293762",
+ "channel": "Юля о косметике💄",
+ "duration": 87,
+ "upload_date": "20260324",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@yulia_sieben/video/7620861319389990177",
+ "view_count": 190200,
+ "like_count": 2565,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13069047,
+  "sha1": "b64b5c46b67fcea24b84b0e77550ccbd09245008"
+ },
+ "drive_file": {
+  "id": "1opId0NvWUN3suPCJPUV-v2mfWxbN7c7Q",
+  "name": "SW-0653.mp4",
+  "bytes": 13069047,
+  "link": "https://drive.google.com/file/d/1opId0NvWUN3suPCJPUV-v2mfWxbN7c7Q/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

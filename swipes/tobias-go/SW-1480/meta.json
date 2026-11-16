@@ -1,0 +1,29 @@
+{
+ "id": "SW-1480",
+ "original_url": "https://instagram.com/reel/DbG5w1eDjDe",
+ "fetched_at": "2026-11-16T15:52:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbG5w1eDjDe",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by its.sammywu",
+ "uploader": "Sammy Wu",
+ "uploader_id": "1056224",
+ "channel": "its.sammywu",
+ "upload_date": "20260722",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbG5w1eDjDe",
+ "like_count": 29734,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3953440,
+  "sha1": "fffbc58f8da7db194c76d9dc95d857a41e6ca721"
+ },
+ "drive_file": {
+  "id": "1vok4orv5n27Gmjx4xDMQRse49ZF1euIV",
+  "name": "SW-1480.mp4",
+  "bytes": 3953440,
+  "link": "https://drive.google.com/file/d/1vok4orv5n27Gmjx4xDMQRse49ZF1euIV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

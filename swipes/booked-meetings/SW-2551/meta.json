@@ -1,0 +1,29 @@
+{
+ "id": "SW-2551",
+ "original_url": "https://instagram.com/reel/CrLk7LNqLDZ",
+ "fetched_at": "2026-11-16T15:55:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CrLk7LNqLDZ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by jasminestar",
+ "uploader": "Jasmine Star",
+ "uploader_id": "536801",
+ "channel": "jasminestar",
+ "upload_date": "20230418",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CrLk7LNqLDZ",
+ "like_count": 699,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 16401223,
+  "sha1": "b1e8f6e13c243b729c872d5cd3350e0455ef4178"
+ },
+ "drive_file": {
+  "id": "1ajbS1w3Ipv57kAoTzMk0WlrTQwKOGVXV",
+  "name": "SW-2551.mp4",
+  "bytes": 16401223,
+  "link": "https://drive.google.com/file/d/1ajbS1w3Ipv57kAoTzMk0WlrTQwKOGVXV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1190",
+ "original_url": "https://facebook.com/share/r/15kUUJuVhUu",
+ "fetched_at": "2026-11-16T15:51:34+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/share/r/15kUUJuVhUu",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Tighten, Smooth, and Lift — Without the Needles",
+ "uploader": "Peaq Skin",
+ "uploader_id": "61555656902526",
+ "duration": 34.876,
+ "upload_date": "20260306",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=890641363738507&_rdr",
+ "view_count": 2612,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9246448,
+  "sha1": "4c94729a0bd121c1298a09fe51395260624a687f"
+ },
+ "drive_file": {
+  "id": "1j5mavcYH_rMmnjdzLixToKipumu6B9FH",
+  "name": "SW-1190.mp4",
+  "bytes": 9246448,
+  "link": "https://drive.google.com/file/d/1j5mavcYH_rMmnjdzLixToKipumu6B9FH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

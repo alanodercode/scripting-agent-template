@@ -1,0 +1,29 @@
+{
+ "id": "SW-0834",
+ "original_url": "https://instagram.com/reel/DbTJomXy3xU",
+ "fetched_at": "2026-11-16T15:50:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbTJomXy3xU",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by leez.skis",
+ "uploader": "Leeza | PNW Skier 🎿💗",
+ "uploader_id": "335618798",
+ "channel": "leez.skis",
+ "upload_date": "20260727",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbTJomXy3xU",
+ "like_count": 41594,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1460760,
+  "sha1": "bb42b0bd5c6e0b2c1a4f8c2ef7ddd39b8d5ab1fc"
+ },
+ "drive_file": {
+  "id": "1A1tZvLHpCEfqo6XzXpbhBADJ876HZjgP",
+  "name": "SW-0834.mp4",
+  "bytes": 1460760,
+  "link": "https://drive.google.com/file/d/1A1tZvLHpCEfqo6XzXpbhBADJ876HZjgP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

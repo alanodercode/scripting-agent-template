@@ -1,0 +1,29 @@
+{
+ "id": "SW-0299",
+ "original_url": "https://facebook.com/100059364005252/videos/1573812737274692",
+ "fetched_at": "2026-11-16T15:48:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/100059364005252/videos/1573812737274692",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Beruhigt dein Kind in Minuten 🧡",
+ "uploader": "Swivy.de",
+ "uploader_id": "100059364005252",
+ "duration": 110.27,
+ "upload_date": "20260912",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/100059364005252/videos/1573812737274692",
+ "view_count": 11002,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13656388,
+  "sha1": "1d7322104fabe23483b553ab68a55c44e440fd0d"
+ },
+ "drive_file": {
+  "id": "1CNLJ8HLhckk6mxbByLeVwPH1IL6lyoa7",
+  "name": "SW-0299.mp4",
+  "bytes": 13656388,
+  "link": "https://drive.google.com/file/d/1CNLJ8HLhckk6mxbByLeVwPH1IL6lyoa7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

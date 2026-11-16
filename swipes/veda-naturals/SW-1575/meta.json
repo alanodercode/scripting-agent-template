@@ -1,0 +1,29 @@
+{
+ "id": "SW-1575",
+ "original_url": "https://instagram.com/reel/DV4aTTdjGIL",
+ "fetched_at": "2026-11-16T15:52:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DV4aTTdjGIL",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by gutskinsolution",
+ "uploader": "Transform your skin from within | Science-backed probiotics",
+ "uploader_id": "69674187466",
+ "channel": "gutskinsolution",
+ "upload_date": "20260314",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DV4aTTdjGIL",
+ "like_count": 5487,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 14049565,
+  "sha1": "e7f23e60c6bc59f56268a53209f6b570d6a066ca"
+ },
+ "drive_file": {
+  "id": "1uTtvPnwn7tZlyxXd7Xh_KTZoXp6qUYA2",
+  "name": "SW-1575.mp4",
+  "bytes": 14049565,
+  "link": "https://drive.google.com/file/d/1uTtvPnwn7tZlyxXd7Xh_KTZoXp6qUYA2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

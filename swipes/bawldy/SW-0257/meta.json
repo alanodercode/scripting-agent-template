@@ -1,0 +1,31 @@
+{
+ "id": "SW-0257",
+ "original_url": "https://tiktok.com/@noeldeyzel_bodybuilder/video/7561096955569442062",
+ "fetched_at": "2026-11-16T15:47:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@noeldeyzel_bodybuilder/video/7561096955569442062",
+ "content_type": "text/html; charset=utf-8",
+ "title": "It’s most present you can ever be, LOCK IN . Ib: @jjorfo 🫡🫡🫡 #motivat...",
+ "uploader": "noeldeyzel_bodybuilder",
+ "uploader_id": "6793827015524910086",
+ "channel": "Noel Deyzel🇿🇦",
+ "duration": 29,
+ "upload_date": "20251014",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@noeldeyzel_bodybuilder/video/7561096955569442062",
+ "view_count": 2500000,
+ "like_count": 230400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1943617,
+  "sha1": "5d83ae4974dd7bc87cd271094ed363bdc847f396"
+ },
+ "drive_file": {
+  "id": "1HmIZ3kq1VW12FgH_QjiQqsJ3PhB3mVpv",
+  "name": "SW-0257.mp4",
+  "bytes": 1943617,
+  "link": "https://drive.google.com/file/d/1HmIZ3kq1VW12FgH_QjiQqsJ3PhB3mVpv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

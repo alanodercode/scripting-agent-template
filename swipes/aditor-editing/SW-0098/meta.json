@@ -1,0 +1,31 @@
+{
+ "id": "SW-0098",
+ "original_url": "https://tiktok.com/@lexingtonscoopco/video/7539000879643462943",
+ "fetched_at": "2026-11-16T15:47:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@lexingtonscoopco/video/7539000879643462943",
+ "content_type": "text/html; charset=utf-8",
+ "title": "We asked dogs what they really think about their humans… and the trut...",
+ "uploader": "lexingtonscoopco",
+ "uploader_id": "6981578970123748357",
+ "channel": "NYCALLEYCATS",
+ "duration": 19,
+ "upload_date": "20250816",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@lexingtonscoopco/video/7539000879643462943",
+ "view_count": 69700,
+ "like_count": 8049,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1325462,
+  "sha1": "a8bc953f8362f2494a31e76a57da18e619fc1020"
+ },
+ "drive_file": {
+  "id": "1T4GC7q7D9WcE26RariXGPtQa68ym_79M",
+  "name": "SW-0098.mp4",
+  "bytes": 1325462,
+  "link": "https://drive.google.com/file/d/1T4GC7q7D9WcE26RariXGPtQa68ym_79M/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

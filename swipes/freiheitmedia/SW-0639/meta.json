@@ -1,0 +1,31 @@
+{
+ "id": "SW-0639",
+ "original_url": "https://tiktok.com/@jennyingermany1/video/7582267296023006467",
+ "fetched_at": "2026-11-16T15:49:42+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@jennyingermany1/video/7582267296023006467",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Long lasting deodorant 48hours#deodorant #48hoursdeodorant #creatorse...",
+ "uploader": "jennyingermany1",
+ "uploader_id": "7277555366786221088",
+ "channel": "Jenny's | Life in Germany 🇩🇪",
+ "duration": 38,
+ "upload_date": "20251210",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@jennyingermany1/video/7582267296023006467",
+ "view_count": 173100,
+ "like_count": 441,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4484474,
+  "sha1": "d884d6174a12e084735b573cfa4c4c3361ede337"
+ },
+ "drive_file": {
+  "id": "14ELQm8qbLxdRvxumdw1MWerTOzcba7e-",
+  "name": "SW-0639.mp4",
+  "bytes": 4484474,
+  "link": "https://drive.google.com/file/d/14ELQm8qbLxdRvxumdw1MWerTOzcba7e-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

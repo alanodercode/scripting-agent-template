@@ -1,0 +1,30 @@
+{
+ "id": "SW-0578",
+ "original_url": "https://x.com/social_savannah/status/1722338634169540997",
+ "fetched_at": "2026-11-16T15:49:35+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/social_savannah/status/1722338634169540997",
+ "content_type": "text/html; charset=UTF-8",
+ "title": "Social Savannah - When you create specific ad variations for each person that the produ...",
+ "uploader": "Social Savannah",
+ "uploader_id": "social_savannah",
+ "duration": 37.303,
+ "upload_date": "20231108",
+ "extractor": "twitter",
+ "webpage_url": "https://x.com/social_savannah/status/1722338634169540997",
+ "view_count": 2491,
+ "like_count": 2,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6072670,
+  "sha1": "94663ba7894d3f6a669da8649f4e8c4a5b184fd9"
+ },
+ "drive_file": {
+  "id": "100eEaVznfaaIPFEwx14EqwfjxCMlqYXr",
+  "name": "SW-0578.mp4",
+  "bytes": 6072670,
+  "link": "https://drive.google.com/file/d/100eEaVznfaaIPFEwx14EqwfjxCMlqYXr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

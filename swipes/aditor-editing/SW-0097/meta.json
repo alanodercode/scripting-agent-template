@@ -1,0 +1,29 @@
+{
+ "id": "SW-0097",
+ "original_url": "https://instagram.com/reel/DRH3m9_AjAn",
+ "fetched_at": "2026-11-16T15:47:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DRH3m9_AjAn",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by higgsfield.ai",
+ "uploader": "Higgsfield AI",
+ "uploader_id": "72822996363",
+ "channel": "higgsfield.ai",
+ "upload_date": "20251116",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DRH3m9_AjAn",
+ "like_count": 3004,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2234341,
+  "sha1": "9d6657fb4372f64037b8769080fa91416eb22019"
+ },
+ "drive_file": {
+  "id": "1H9qOJfpQUMpheV6wyDaJ0k-RdMvjScmi",
+  "name": "SW-0097.mp4",
+  "bytes": 2234341,
+  "link": "https://drive.google.com/file/d/1H9qOJfpQUMpheV6wyDaJ0k-RdMvjScmi/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

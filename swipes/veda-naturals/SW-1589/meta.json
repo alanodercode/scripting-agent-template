@@ -1,0 +1,11 @@
+{
+ "id": "SW-1589",
+ "original_url": "https://instagram.com/stories/frauengesundheit.zentrumder/3882228081947845700",
+ "fetched_at": "2026-11-16T15:52:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/stories/frauengesundheit.zentrumder/3882228081947845700",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [instagram:story] 3882228081947845700: You need to log in to access this content. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [instagram:story] 3882228081947845700: Unable to download webpage: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029"
+}

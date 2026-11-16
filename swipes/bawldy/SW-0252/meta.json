@@ -1,0 +1,20 @@
+{
+ "id": "SW-0252",
+ "original_url": "https://tiktok.com/@marvinbane_/video/7058950084272131333",
+ "fetched_at": "2026-11-16T15:47:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@marvinbane_/video/7058950084272131333",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I think I took it too far... #howbaddidithurt #howbaddidithurtchallen...",
+ "uploader": "marvinbane_",
+ "uploader_id": "6956231231038964742",
+ "channel": "Marvin Bane",
+ "duration": 8,
+ "upload_date": "20220130",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@marvinbane_/video/7058950084272131333",
+ "view_count": 23000000,
+ "like_count": 2700000,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp produced non-video .m4a"
+}

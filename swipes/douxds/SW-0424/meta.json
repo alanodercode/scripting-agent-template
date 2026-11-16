@@ -1,0 +1,20 @@
+{
+ "id": "SW-0424",
+ "original_url": "https://tiktok.com/@liamstudio23/video/7397885598163373345",
+ "fetched_at": "2026-11-16T15:48:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@liamstudio23/video/7397885598163373345",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The power of this haircut is insane! #barbershop #hairtok #hair",
+ "uploader": "liamstudio23",
+ "uploader_id": "7157762290371740677",
+ "channel": "liamstudio23",
+ "duration": 9,
+ "upload_date": "20240731",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@liamstudio23/video/7397885598163373345",
+ "view_count": 17500000,
+ "like_count": 1800000,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7397885598163373345: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

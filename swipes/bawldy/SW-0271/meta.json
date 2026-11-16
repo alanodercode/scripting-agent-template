@@ -1,0 +1,31 @@
+{
+ "id": "SW-0271",
+ "original_url": "https://youtube.com/shorts/1IBRklVX3Ng",
+ "fetched_at": "2026-11-16T15:47:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/1IBRklVX3Ng",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Journey Of Going Bald (in 567.5 Days)",
+ "uploader": "Baldcafe",
+ "uploader_id": "@Baldcafe",
+ "channel": "Baldcafe",
+ "duration": 13,
+ "upload_date": "20221109",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=1IBRklVX3Ng",
+ "view_count": 718415,
+ "like_count": 7029,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2388892,
+  "sha1": "891a5a409f183117fd826b6cc47c80842323e1ae"
+ },
+ "drive_file": {
+  "id": "1Fw3uiG165AHLVqvksEPz_ci2KagHAkw1",
+  "name": "SW-0271.mp4",
+  "bytes": 2388892,
+  "link": "https://drive.google.com/file/d/1Fw3uiG165AHLVqvksEPz_ci2KagHAkw1/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

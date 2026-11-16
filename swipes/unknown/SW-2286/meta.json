@@ -1,0 +1,19 @@
+{
+ "id": "SW-2286",
+ "original_url": "https://youtube.com/watch?v=eXNcHeLylR0",
+ "fetched_at": "2026-11-16T15:54:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=eXNcHeLylR0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Colorful pimples | The worst skin disease",
+ "uploader": "Ance clinic",
+ "uploader_id": "@Anceclinicc",
+ "channel": "Ance clinic",
+ "duration": 31,
+ "upload_date": "20240511",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=eXNcHeLylR0",
+ "view_count": 375,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] eXNcHeLylR0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

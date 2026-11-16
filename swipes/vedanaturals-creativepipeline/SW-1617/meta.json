@@ -1,0 +1,29 @@
+{
+ "id": "SW-1617",
+ "original_url": "https://instagram.com/p/DZro08WDDvc",
+ "fetched_at": "2026-11-16T15:52:50+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZro08WDDvc",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by healthinsights.r",
+ "uploader": "Health Insights Review",
+ "uploader_id": "33922733023",
+ "channel": "healthinsights.r",
+ "upload_date": "20260617",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZro08WDDvc",
+ "like_count": 0,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2842428,
+  "sha1": "c431342ce3e77eb74076999f14a7fa40c8e14a4b"
+ },
+ "drive_file": {
+  "id": "1HR3lbI5bI4G5OkL-6IsW351PbbyOT8ys",
+  "name": "SW-1617.mp4",
+  "bytes": 2842428,
+  "link": "https://drive.google.com/file/d/1HR3lbI5bI4G5OkL-6IsW351PbbyOT8ys/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

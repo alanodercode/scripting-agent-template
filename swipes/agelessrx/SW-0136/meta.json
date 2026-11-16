@@ -1,0 +1,29 @@
+{
+ "id": "SW-0136",
+ "original_url": "https://instagram.com/reel/DafkY84BPSI",
+ "fetched_at": "2026-11-16T15:47:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DafkY84BPSI",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drelanaroumell",
+ "uploader": "Dr. Elana Roumell | Pediatric Naturopathic Doctor",
+ "uploader_id": "8322185",
+ "channel": "drelanaroumell",
+ "upload_date": "20260707",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DafkY84BPSI",
+ "like_count": 9427,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3079209,
+  "sha1": "35438863d65c4555a06595697025be4e83169e5e"
+ },
+ "drive_file": {
+  "id": "172qVWoqvsSFUX7Qmg5YTnawd4BSVxFyI",
+  "name": "SW-0136.mp4",
+  "bytes": 3079209,
+  "link": "https://drive.google.com/file/d/172qVWoqvsSFUX7Qmg5YTnawd4BSVxFyI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

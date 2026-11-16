@@ -1,0 +1,29 @@
+{
+ "id": "SW-0824",
+ "original_url": "https://instagram.com/p/DQshiXPgBpD",
+ "fetched_at": "2026-11-16T15:50:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQshiXPgBpD",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by jjpalmere",
+ "uploader": "John Palmere",
+ "uploader_id": "12696019",
+ "channel": "jjpalmere",
+ "upload_date": "20251106",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQshiXPgBpD",
+ "like_count": 38030,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1445619,
+  "sha1": "38fcf13fbb9a3eab4bc618d7be7db57bf4c350ff"
+ },
+ "drive_file": {
+  "id": "1SaihKSgh4yo4Gt9iDLbXkI44hLn_VhwB",
+  "name": "SW-0824.mp4",
+  "bytes": 1445619,
+  "link": "https://drive.google.com/file/d/1SaihKSgh4yo4Gt9iDLbXkI44hLn_VhwB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-0280",
+ "original_url": "https://youtube.com/shorts/kntnOlW0jKA",
+ "fetched_at": "2026-11-16T15:48:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/kntnOlW0jKA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Correct Way To Shave Your Beard #shorts",
+ "uploader": "Pulp Mania",
+ "uploader_id": "@pulpmania",
+ "channel": "Pulp Mania",
+ "duration": 27,
+ "upload_date": "20241027",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=kntnOlW0jKA",
+ "view_count": 1868491,
+ "like_count": 17593,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] kntnOlW0jKA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authe"
+}

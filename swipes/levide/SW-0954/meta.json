@@ -1,0 +1,31 @@
+{
+ "id": "SW-0954",
+ "original_url": "https://youtube.com/shorts/moz7jMpzBtw",
+ "fetched_at": "2026-11-16T15:50:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/moz7jMpzBtw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "FIX Nighttime Knee Pain FAST",
+ "uploader": "Movement Project PT",
+ "uploader_id": "@MovementProjectPT",
+ "channel": "Movement Project PT",
+ "duration": 53,
+ "upload_date": "20250510",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=moz7jMpzBtw",
+ "view_count": 5246,
+ "like_count": 81,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1538806,
+  "sha1": "a1fa553593fc5b99997478f831d6386b9b5d7dbd"
+ },
+ "drive_file": {
+  "id": "1gdIid94Hq26HgEIZlvrxKU3sgb7A8bZ-",
+  "name": "SW-0954.mp4",
+  "bytes": 1538806,
+  "link": "https://drive.google.com/file/d/1gdIid94Hq26HgEIZlvrxKU3sgb7A8bZ-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-0918",
+ "original_url": "https://tiktok.com/@flarin.co.uk/video/7309800533257243937",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@flarin.co.uk/video/7309800533257243937",
+ "content_type": "text/html; charset=utf-8",
+ "title": "This is a 3D visualisation of knee arthritis! 😮 Flarin 200mg soft cap...",
+ "uploader": "flarin.co.uk",
+ "uploader_id": "7036030166607823877",
+ "channel": "Flarin",
+ "duration": 23,
+ "upload_date": "20231207",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@flarin.co.uk/video/7309800533257243937",
+ "view_count": 5997,
+ "like_count": 33,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [generic] 7309800533257243937: Unable to download webpage: HTTPSConnectionPool(host='www.tiktok.com', port=443): Read timed out. (read timeout=15.0) (cau"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1199",
+ "original_url": "https://instagram.com/reel/DbtBJ1Ehlrt",
+ "fetched_at": "2026-11-16T15:51:36+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbtBJ1Ehlrt",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by longevity2.0",
+ "uploader": "The Longevity Experts",
+ "uploader_id": "58245376626",
+ "channel": "longevity2.0",
+ "upload_date": "20260806",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbtBJ1Ehlrt",
+ "like_count": 11962,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5039072,
+  "sha1": "65b1fd67076ee7f82309306689ed0ec83efcabf4"
+ },
+ "drive_file": {
+  "id": "1vaaJxjXW55y-3V3r4tglBpG2MHd1xG5G",
+  "name": "SW-1199.mp4",
+  "bytes": 5039072,
+  "link": "https://drive.google.com/file/d/1vaaJxjXW55y-3V3r4tglBpG2MHd1xG5G/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

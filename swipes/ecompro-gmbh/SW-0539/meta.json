@@ -1,0 +1,29 @@
+{
+ "id": "SW-0539",
+ "original_url": "https://facebook.com/61556787549557/videos/961620188447277",
+ "fetched_at": "2026-11-16T15:49:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/61556787549557/videos/961620188447277",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "#1 Katzen Kratzschutz 😻",
+ "uploader": "Tierbedarf Pro",
+ "uploader_id": "61556787549557",
+ "duration": 42.817,
+ "upload_date": "20240418",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/61556787549557/videos/961620188447277",
+ "view_count": 1358233,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8509590,
+  "sha1": "555d55c5465a8b58b6d5710064be0e735e765b9e"
+ },
+ "drive_file": {
+  "id": "1Rg635zF3TB8-x6NLKtnl4TvkCFcGA-ib",
+  "name": "SW-0539.mp4",
+  "bytes": 8509590,
+  "link": "https://drive.google.com/file/d/1Rg635zF3TB8-x6NLKtnl4TvkCFcGA-ib/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

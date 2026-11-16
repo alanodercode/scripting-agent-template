@@ -1,0 +1,29 @@
+{
+ "id": "SW-1479",
+ "original_url": "https://instagram.com/reel/Dco8DB2oRRt",
+ "fetched_at": "2026-11-16T15:52:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Dco8DB2oRRt",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by damianappice",
+ "uploader": "Damian Appice",
+ "uploader_id": "2220634644",
+ "channel": "damianappice",
+ "upload_date": "20260829",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Dco8DB2oRRt",
+ "like_count": 30622,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 21664437,
+  "sha1": "75ce643395660fef1e88fadb8364897031ce74e0"
+ },
+ "drive_file": {
+  "id": "14KmQ0q3nYAcp8bIIiBETNF3O6YZsPBYZ",
+  "name": "SW-1479.mp4",
+  "bytes": 21664437,
+  "link": "https://drive.google.com/file/d/14KmQ0q3nYAcp8bIIiBETNF3O6YZsPBYZ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

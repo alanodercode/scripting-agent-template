@@ -1,0 +1,29 @@
+{
+ "id": "SW-1320",
+ "original_url": "https://instagram.com/p/DPMU6hLDWL0",
+ "fetched_at": "2026-11-16T15:52:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DPMU6hLDWL0",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by spaceboycole",
+ "uploader": "COLE POSKA",
+ "uploader_id": "35639964",
+ "channel": "spaceboycole",
+ "upload_date": "20250929",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DPMU6hLDWL0",
+ "like_count": 20642,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2802918,
+  "sha1": "c3c9176ca67190ef24ec7fa54b552f305863f904"
+ },
+ "drive_file": {
+  "id": "1dVCWvDM2p5lqEUMWZf26J_Jnt6sbLDVp",
+  "name": "SW-1320.mp4",
+  "bytes": 2802918,
+  "link": "https://drive.google.com/file/d/1dVCWvDM2p5lqEUMWZf26J_Jnt6sbLDVp/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

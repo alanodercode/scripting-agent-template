@@ -1,0 +1,31 @@
+{
+ "id": "SW-0672",
+ "original_url": "https://youtube.com/watch?v=GMFQpu61cAk",
+ "fetched_at": "2026-11-16T15:49:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=GMFQpu61cAk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Collageenpoeder hét middel tegen rimpels? Dermatoloog licht toe",
+ "uploader": "Radar AVROTROS",
+ "uploader_id": "@AVROTROSRadar",
+ "channel": "Radar AVROTROS",
+ "duration": 490,
+ "upload_date": "20210910",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=GMFQpu61cAk",
+ "view_count": 18332,
+ "like_count": 115,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 71903064,
+  "sha1": "5499d5caba4cfae1fea058397d7c797fb86feba7"
+ },
+ "drive_file": {
+  "id": "1hbOMr_bvvzYhKAbAnqbttkISCDaUXbQx",
+  "name": "SW-0672.mp4",
+  "bytes": 71903064,
+  "link": "https://drive.google.com/file/d/1hbOMr_bvvzYhKAbAnqbttkISCDaUXbQx/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

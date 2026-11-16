@@ -1,0 +1,20 @@
+{
+ "id": "SW-0919",
+ "original_url": "https://tiktok.com/@giannis.productions/video/7490233564521450774",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@giannis.productions/video/7490233564521450774",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ant is built different 😮‍💨 // #nba #basketball #fyp #foryoupage #anth...",
+ "uploader": "giannis.productions",
+ "uploader_id": "7233498583289873413",
+ "channel": "ɢɪᴀɴɴɪꜱ",
+ "duration": 36,
+ "upload_date": "20250406",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@giannis.productions/video/7490233564521450774",
+ "view_count": 84400,
+ "like_count": 10400,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [generic] 7490233564521450774: Unable to download webpage: HTTPSConnectionPool(host='www.tiktok.com', port=443): Read timed out. (read timeout=15.0) (cau"
+}

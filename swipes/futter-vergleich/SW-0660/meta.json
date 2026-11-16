@@ -1,0 +1,31 @@
+{
+ "id": "SW-0660",
+ "original_url": "https://tiktok.com/@globalgesund/video/7469726086524357910",
+ "fetched_at": "2026-11-16T15:49:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@globalgesund/video/7469726086524357910",
+ "content_type": "text/html; charset=utf-8",
+ "title": "@Bori Meinung zu Tierfutter 😱😱 Video von @the.franklin  #gesund #wahr...",
+ "uploader": "globalgesund",
+ "uploader_id": "7368797001389851681",
+ "channel": "Globalgesund",
+ "duration": 16,
+ "upload_date": "20250210",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@globalgesund/video/7469726086524357910",
+ "view_count": 401200,
+ "like_count": 6617,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2272361,
+  "sha1": "c5861c9e213c9f0f7da1e9271165bcfcf4acf3da"
+ },
+ "drive_file": {
+  "id": "1SdCj05IdZ0mOSS1oJAzn84cXZX6FQ1pL",
+  "name": "SW-0660.mp4",
+  "bytes": 2272361,
+  "link": "https://drive.google.com/file/d/1SdCj05IdZ0mOSS1oJAzn84cXZX6FQ1pL/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

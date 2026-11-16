@@ -1,0 +1,29 @@
+{
+ "id": "SW-0882",
+ "original_url": "https://instagram.com/p/DaIW0uzMg-C",
+ "fetched_at": "2026-11-16T15:50:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DaIW0uzMg-C",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by histrips",
+ "uploader": "histrips",
+ "uploader_id": "10826976293",
+ "channel": "histrips",
+ "upload_date": "20260628",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DaIW0uzMg-C",
+ "like_count": 22302,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4068034,
+  "sha1": "308d82d1e8c5b68c3437ff853e54bc05f9cd67b6"
+ },
+ "drive_file": {
+  "id": "1-ilDSa9T1_1hpDtVf8DYbtlldK6c8-wd",
+  "name": "SW-0882.mp4",
+  "bytes": 4068034,
+  "link": "https://drive.google.com/file/d/1-ilDSa9T1_1hpDtVf8DYbtlldK6c8-wd/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

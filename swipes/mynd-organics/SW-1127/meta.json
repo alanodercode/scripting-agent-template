@@ -1,0 +1,31 @@
+{
+ "id": "SW-1127",
+ "original_url": "https://tiktok.com/@shopwithsmitty/video/7586915802914229559",
+ "fetched_at": "2026-11-16T15:51:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@shopwithsmitty/video/7586915802914229559",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I was not expecting them to be out that fast! #lullabites #lullabites...",
+ "uploader": "shopwithsmitty",
+ "uploader_id": "7282356165260887086",
+ "channel": "SMITTY",
+ "duration": 40,
+ "upload_date": "20251223",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@shopwithsmitty/video/7586915802914229559",
+ "view_count": 25500000,
+ "like_count": 482200,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2918847,
+  "sha1": "faa2f7289fcecb035c6b7fed35828dc5011bcb6f"
+ },
+ "drive_file": {
+  "id": "1_yKXZ4sNco48pCZisYtDPe1XG1SPgPQQ",
+  "name": "SW-1127.mp4",
+  "bytes": 2918847,
+  "link": "https://drive.google.com/file/d/1_yKXZ4sNco48pCZisYtDPe1XG1SPgPQQ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

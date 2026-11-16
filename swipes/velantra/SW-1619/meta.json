@@ -1,0 +1,10 @@
+{
+ "id": "SW-1619",
+ "original_url": "https://app.tryatria.com/workspace/brand/m321017311340071/overview",
+ "fetched_at": "2026-11-16T15:52:50+09:00",
+ "http_status": 200,
+ "final_url": "https://app.tryatria.com/workspace/advertisers/m321017311340071/overview?src=legacy_link",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "atria not downloadable without login"
+}

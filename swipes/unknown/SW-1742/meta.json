@@ -1,0 +1,11 @@
+{
+ "id": "SW-1742",
+ "original_url": "http://youtube.com/marcuszanquila",
+ "fetched_at": "2026-11-16T15:53:08+09:00",
+ "http_status": 500,
+ "final_url": "http://youtube.com/marcuszanquila",
+ "content_type": "",
+ "ytdlp_error": "ERROR: [youtube:tab] marcuszanquila: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [youtube:tab] marcuszanquila: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-1250",
+ "original_url": "https://youtube.com/watch?v=N4fLUTOktko",
+ "fetched_at": "2026-11-16T15:51:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=N4fLUTOktko",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Lawyer smoking weed 4K - Ted 2 (2015)",
+ "uploader": "CineSlicesHQ",
+ "uploader_id": "@CineSlicesHQ",
+ "channel": "CineSlicesHQ",
+ "duration": 223,
+ "upload_date": "20240703",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=N4fLUTOktko",
+ "view_count": 5776,
+ "like_count": 72,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 22766611,
+  "sha1": "dae9b9665a13079803663ab54d9ad55b5d00bb9c"
+ },
+ "drive_file": {
+  "id": "102nAoVGHcbpBYL27zp9oOLTuEI79EkxM",
+  "name": "SW-1250.mp4",
+  "bytes": 22766611,
+  "link": "https://drive.google.com/file/d/102nAoVGHcbpBYL27zp9oOLTuEI79EkxM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

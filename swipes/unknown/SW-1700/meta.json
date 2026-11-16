@@ -1,0 +1,31 @@
+{
+ "id": "SW-1700",
+ "original_url": "https://youtube.com/watch?v=_dZoscOdDkg",
+ "fetched_at": "2026-11-16T15:53:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=_dZoscOdDkg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Introducing Icon, The First AI Admaker",
+ "uploader": "Kennan Frost",
+ "uploader_id": "@icon",
+ "channel": "Kennan Frost",
+ "duration": 89,
+ "upload_date": "20250204",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=_dZoscOdDkg",
+ "view_count": 585659,
+ "like_count": 643,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 38233249,
+  "sha1": "2eff558c48101ca221cc432c6c4da1a7af1bfb32"
+ },
+ "drive_file": {
+  "id": "1QxqvN8-f7TGZdehUg6KI9XvBwr6QBgj5",
+  "name": "SW-1700.mp4",
+  "bytes": 38233249,
+  "link": "https://drive.google.com/file/d/1QxqvN8-f7TGZdehUg6KI9XvBwr6QBgj5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

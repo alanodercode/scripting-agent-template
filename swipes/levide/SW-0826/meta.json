@@ -1,0 +1,31 @@
+{
+ "id": "SW-0826",
+ "original_url": "https://youtube.com/watch?v=lt__halXgSY",
+ "fetched_at": "2026-11-16T15:50:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=lt__halXgSY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Jay Putty  - Do It Again",
+ "uploader": "Country Luv'n Music",
+ "uploader_id": "@CountryLuvnMusic",
+ "channel": "Country Luv'n Music",
+ "duration": 194,
+ "upload_date": "20240710",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=lt__halXgSY",
+ "view_count": 157,
+ "like_count": 1,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13206718,
+  "sha1": "90969894ed1133324a3e44e1415fb78c2042ee0f"
+ },
+ "drive_file": {
+  "id": "1d_yfy_3z_kvZIe6MlbqsvJTBtFlKfzLS",
+  "name": "SW-0826.mp4",
+  "bytes": 13206718,
+  "link": "https://drive.google.com/file/d/1d_yfy_3z_kvZIe6MlbqsvJTBtFlKfzLS/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

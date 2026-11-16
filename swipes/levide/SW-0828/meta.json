@@ -1,0 +1,29 @@
+{
+ "id": "SW-0828",
+ "original_url": "https://instagram.com/reel/Da3jnEXExye",
+ "fetched_at": "2026-11-16T15:50:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Da3jnEXExye",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by trufit_customs",
+ "uploader": "TRUFIT Customs®",
+ "uploader_id": "13301343422",
+ "channel": "trufit_customs",
+ "upload_date": "20260716",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Da3jnEXExye",
+ "like_count": 43517,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7440709,
+  "sha1": "7dc8062a9e3b9cd49dde50b1ca396144a570a0f2"
+ },
+ "drive_file": {
+  "id": "1i_iRtGcZo3fmMgeK68TlYrOegJK7E--Q",
+  "name": "SW-0828.mp4",
+  "bytes": 7440709,
+  "link": "https://drive.google.com/file/d/1i_iRtGcZo3fmMgeK68TlYrOegJK7E--Q/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

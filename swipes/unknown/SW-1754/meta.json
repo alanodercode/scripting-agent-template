@@ -1,0 +1,11 @@
+{
+ "id": "SW-1754",
+ "original_url": "https://youtube.com/watch?v=WzodEFracDo",
+ "fetched_at": "2026-11-16T15:53:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=WzodEFracDo",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] WzodEFracDo: This video is unavailable",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [youtube] WzodEFracDo: This video is unavailable"
+}

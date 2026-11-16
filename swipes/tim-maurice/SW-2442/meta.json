@@ -1,0 +1,29 @@
+{
+ "id": "SW-2442",
+ "original_url": "https://instagram.com/p/DG44Wg_MUL3",
+ "fetched_at": "2026-11-16T15:55:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DG44Wg_MUL3",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by yora.organics",
+ "uploader": "Yora Organics | Anti-Aging Skincare",
+ "uploader_id": "64212579871",
+ "channel": "yora.organics",
+ "upload_date": "20250307",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DG44Wg_MUL3",
+ "like_count": 0,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6485814,
+  "sha1": "583e8fe9822da6695f172d60f1866be75e5c1432"
+ },
+ "drive_file": {
+  "id": "1qiHVdGtFn57KJAi73mmRCX_OhGowWO5s",
+  "name": "SW-2442.mp4",
+  "bytes": 6485814,
+  "link": "https://drive.google.com/file/d/1qiHVdGtFn57KJAi73mmRCX_OhGowWO5s/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

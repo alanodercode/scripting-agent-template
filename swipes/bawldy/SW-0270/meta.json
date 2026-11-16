@@ -1,0 +1,31 @@
+{
+ "id": "SW-0270",
+ "original_url": "https://tiktok.com/@winningnmindset3/video/7569651576558701855",
+ "fetched_at": "2026-11-16T15:47:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@winningnmindset3/video/7569651576558701855",
+ "content_type": "text/html; charset=utf-8",
+ "title": "three reasons why Japan is the best place to live?  #japan #foryou #f...",
+ "uploader": "winningnmindset3",
+ "uploader_id": "7482805310055744554",
+ "channel": "winningnmindset",
+ "duration": 77,
+ "upload_date": "20251106",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@winningnmindset3/video/7569651576558701855",
+ "view_count": 2200000,
+ "like_count": 163200,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7190577,
+  "sha1": "7cf8cbb1a4f9992dbfdad2895f1885b728c77f7b"
+ },
+ "drive_file": {
+  "id": "1S_P8BD7IaWUUaj_Bl5JPFnAVTCvn-h5d",
+  "name": "SW-0270.mp4",
+  "bytes": 7190577,
+  "link": "https://drive.google.com/file/d/1S_P8BD7IaWUUaj_Bl5JPFnAVTCvn-h5d/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

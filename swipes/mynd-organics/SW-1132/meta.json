@@ -1,0 +1,31 @@
+{
+ "id": "SW-1132",
+ "original_url": "https://tiktok.com/@emilyleeann000/video/7500396928354585887",
+ "fetched_at": "2026-11-16T15:51:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@emilyleeann000/video/7500396928354585887",
+ "content_type": "text/html; charset=utf-8",
+ "title": "sleep gummies #sleepgummies #deepsleep #lullabites #sleep ",
+ "uploader": "louloupatty000",
+ "uploader_id": "7321920024276141098",
+ "channel": "LouLou & Patty | Affiliate",
+ "duration": 31,
+ "upload_date": "20250504",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@emilyleeann000/video/7500396928354585887",
+ "view_count": 3900000,
+ "like_count": 64600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3474026,
+  "sha1": "f5c49e563d625138be45ebc582c76dfbaad5a67b"
+ },
+ "drive_file": {
+  "id": "1URn98K0ahcnqDZZbxlcKvxLFAnsvczgU",
+  "name": "SW-1132.mp4",
+  "bytes": 3474026,
+  "link": "https://drive.google.com/file/d/1URn98K0ahcnqDZZbxlcKvxLFAnsvczgU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

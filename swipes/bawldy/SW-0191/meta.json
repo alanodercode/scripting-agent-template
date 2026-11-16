@@ -1,0 +1,31 @@
+{
+ "id": "SW-0191",
+ "original_url": "https://tiktok.com/@crazyproductzz/video/7329859669206240517",
+ "fetched_at": "2026-11-16T15:47:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@crazyproductzz/video/7329859669206240517",
+ "content_type": "text/html; charset=utf-8",
+ "title": "6-In-1 Men's Electric Shaver Razor - #cleanshaven #baldmenfashion #ba...",
+ "uploader": "crazyproductzz",
+ "uploader_id": "7041509609291105281",
+ "channel": "Crazy Productz",
+ "duration": 18,
+ "upload_date": "20240130",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@crazyproductzz/video/7329859669206240517",
+ "view_count": 9992,
+ "like_count": 27,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2858823,
+  "sha1": "9561ab7ff162ec68c67f451009e8bbaca56080d6"
+ },
+ "drive_file": {
+  "id": "1oZyQQPZwtFnTs-bneETSMkWJQUvEYGus",
+  "name": "SW-0191.mp4",
+  "bytes": 2858823,
+  "link": "https://drive.google.com/file/d/1oZyQQPZwtFnTs-bneETSMkWJQUvEYGus/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

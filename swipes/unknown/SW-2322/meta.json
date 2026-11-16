@@ -1,0 +1,20 @@
+{
+ "id": "SW-2322",
+ "original_url": "https://youtube.com/watch?v=sDUX0M0IdfY",
+ "fetched_at": "2026-11-16T15:54:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=sDUX0M0IdfY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "AI Scientists Think There’s A Monster Inside ChatGPT",
+ "uploader": "Species | Documenting AGI",
+ "uploader_id": "@AISpecies",
+ "channel": "Species | Documenting AGI",
+ "duration": 674,
+ "upload_date": "20251210",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=sDUX0M0IdfY",
+ "view_count": 1512210,
+ "like_count": 57924,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] sDUX0M0IdfY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

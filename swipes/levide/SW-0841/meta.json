@@ -1,0 +1,29 @@
+{
+ "id": "SW-0841",
+ "original_url": "https://instagram.com/reel/DaHssFwu5aQ",
+ "fetched_at": "2026-11-16T15:50:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DaHssFwu5aQ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by avan_tokyo_hair",
+ "uploader": "AVAN TOKYO｜銀座の再生医療（毛髪・関節）",
+ "uploader_id": "80645859155",
+ "channel": "avan_tokyo_hair",
+ "upload_date": "20260628",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DaHssFwu5aQ",
+ "like_count": 16937,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1121144,
+  "sha1": "a37fcff4825496e47497f2c40ea26b4f6393b0fa"
+ },
+ "drive_file": {
+  "id": "1Ak1jmwRQNrhl1O-r60iNKcmAO9F2D7Qc",
+  "name": "SW-0841.mp4",
+  "bytes": 1121144,
+  "link": "https://drive.google.com/file/d/1Ak1jmwRQNrhl1O-r60iNKcmAO9F2D7Qc/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

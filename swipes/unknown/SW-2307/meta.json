@@ -1,0 +1,20 @@
+{
+ "id": "SW-2307",
+ "original_url": "https://youtube.com/shorts/0BDPG530wek",
+ "fetched_at": "2026-11-16T15:54:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/0BDPG530wek",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How Asian Parents punish their kids",
+ "uploader": "Steven He",
+ "uploader_id": "@StevenHe",
+ "channel": "Steven He",
+ "duration": 59,
+ "upload_date": "20230219",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=0BDPG530wek",
+ "view_count": 6963965,
+ "like_count": 594338,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 0BDPG530wek: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

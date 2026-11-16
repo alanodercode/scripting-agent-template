@@ -1,0 +1,31 @@
+{
+ "id": "SW-0443",
+ "original_url": "https://youtube.com/shorts/UgU3LOozVL4",
+ "fetched_at": "2026-11-16T15:48:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/UgU3LOozVL4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Why aren’t you LOSING WEIGHT 😞 (THE REASON)",
+ "uploader": "MyHealthBuddy",
+ "uploader_id": "@MyHealthBuddy",
+ "channel": "MyHealthBuddy",
+ "duration": 11,
+ "upload_date": "20240811",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=UgU3LOozVL4",
+ "view_count": 5433715,
+ "like_count": 68210,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 432650,
+  "sha1": "99dd42c60c927fcf34cde0d266716a210d795a0f"
+ },
+ "drive_file": {
+  "id": "1y2hdXDw6321AAYXeM_aQoq2vC3XzJF-n",
+  "name": "SW-0443.mp4",
+  "bytes": 432650,
+  "link": "https://drive.google.com/file/d/1y2hdXDw6321AAYXeM_aQoq2vC3XzJF-n/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

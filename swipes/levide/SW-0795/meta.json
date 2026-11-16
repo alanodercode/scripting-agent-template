@@ -1,0 +1,29 @@
+{
+ "id": "SW-0795",
+ "original_url": "https://instagram.com/p/DCnoEa8gC90",
+ "fetched_at": "2026-11-16T15:50:12+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DCnoEa8gC90",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by oatsovernight",
+ "uploader": "Oats Overnight",
+ "uploader_id": "3132684843",
+ "channel": "oatsovernight",
+ "upload_date": "20241121",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DCnoEa8gC90",
+ "like_count": 41080,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 890265,
+  "sha1": "80b80b8e23576f9f5dd1a9abfe3d080b4fec532e"
+ },
+ "drive_file": {
+  "id": "1681UwOdM_-sS9DPf5srPQ5SuKPfFCXmt",
+  "name": "SW-0795.mp4",
+  "bytes": 890265,
+  "link": "https://drive.google.com/file/d/1681UwOdM_-sS9DPf5srPQ5SuKPfFCXmt/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

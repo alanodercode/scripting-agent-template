@@ -1,0 +1,30 @@
+{
+ "id": "SW-1156",
+ "original_url": "https://x.com/Camicees/status/2023812033209159988",
+ "fetched_at": "2026-11-16T15:51:23+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/adswithcami/status/2023812033209159988",
+ "content_type": "text/html; charset=UTF-8",
+ "title": "Camilo Castañeda | Ad Creatives for Ecom - I just reverse-engineered Zach D Films-style ads using only AI.   No ...",
+ "uploader": "Camilo Castañeda | Ad Creatives for Ecom",
+ "uploader_id": "adswithcami",
+ "duration": 10.966,
+ "upload_date": "20260217",
+ "extractor": "twitter",
+ "webpage_url": "https://x.com/Camicees/status/2023812033209159988",
+ "view_count": 152806,
+ "like_count": 1149,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2297733,
+  "sha1": "6a11a2797dc0bc1700c39a56d17316b2caadd3c6"
+ },
+ "drive_file": {
+  "id": "16SO-b2yxush7nbaWWezgMKH6C5qX7Pma",
+  "name": "SW-1156.mp4",
+  "bytes": 2297733,
+  "link": "https://drive.google.com/file/d/16SO-b2yxush7nbaWWezgMKH6C5qX7Pma/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

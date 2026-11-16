@@ -1,0 +1,31 @@
+{
+ "id": "SW-0265",
+ "original_url": "https://tiktok.com/@sydwingold/video/7366736019187584262",
+ "fetched_at": "2026-11-16T15:47:56+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@sydwingold/video/7366736019187584262",
+ "content_type": "text/html; charset=utf-8",
+ "title": "ruined my sink AND stole my disposable dermaplane razor 😭 @meetflamin...",
+ "uploader": "sydwingold",
+ "uploader_id": "6809087539090572293",
+ "channel": "sydwingold",
+ "duration": 14,
+ "upload_date": "20240508",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@sydwingold/video/7366736019187584262",
+ "view_count": 77400,
+ "like_count": 3607,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2377192,
+  "sha1": "4b94dd8dbe1e4abf1aa367d96e1e4708150296b8"
+ },
+ "drive_file": {
+  "id": "1PIE_wgWGdvf8Yw0m83RISpUMF1n96To3",
+  "name": "SW-0265.mp4",
+  "bytes": 2377192,
+  "link": "https://drive.google.com/file/d/1PIE_wgWGdvf8Yw0m83RISpUMF1n96To3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

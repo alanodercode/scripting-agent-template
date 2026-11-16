@@ -1,0 +1,10 @@
+{
+ "id": "SW-0039",
+ "original_url": "https://instagram.com/kensokarei",
+ "fetched_at": "2026-11-16T15:47:12+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/kensokarei",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "library_status": "LINK_ONLY",
+ "library_note": "Instagram profile URL, not a single ad (no login to expand)"
+}

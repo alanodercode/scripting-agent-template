@@ -1,0 +1,31 @@
+{
+ "id": "SW-1121",
+ "original_url": "https://tiktok.com/@tapewarp/video/7525825410454654230",
+ "fetched_at": "2026-11-16T15:51:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@tapewarp/video/7525825410454654230",
+ "content_type": "text/html; charset=utf-8",
+ "title": "🧠 I tested 100+ AI tools so you don’t have to. (Spoiler: 90% suck.) H...",
+ "uploader": "tapewarp",
+ "uploader_id": "7490662897075258391",
+ "channel": "tapewarp.ai",
+ "duration": 54,
+ "upload_date": "20250711",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@tapewarp/video/7525825410454654230",
+ "view_count": 381600,
+ "like_count": 21100,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4385442,
+  "sha1": "609d83054051f269a6dfc32c2f21c57e40dd4aa9"
+ },
+ "drive_file": {
+  "id": "1tGQYGH_wI70m9Y8DYxAuW81N3QrCiRrU",
+  "name": "SW-1121.mp4",
+  "bytes": 4385442,
+  "link": "https://drive.google.com/file/d/1tGQYGH_wI70m9Y8DYxAuW81N3QrCiRrU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

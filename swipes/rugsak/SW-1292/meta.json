@@ -1,0 +1,29 @@
+{
+ "id": "SW-1292",
+ "original_url": "https://instagram.com/p/DJ3oIA8AmYD",
+ "fetched_at": "2026-11-16T15:52:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DJ3oIA8AmYD",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by conceptglobalco",
+ "uploader": "Concept Global",
+ "uploader_id": "35128177436",
+ "channel": "conceptglobalco",
+ "upload_date": "20250520",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DJ3oIA8AmYD",
+ "like_count": 16079,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2716546,
+  "sha1": "c6f7cc6b59477b5ad93fb35d6d9ed53adc266390"
+ },
+ "drive_file": {
+  "id": "1VFyxy8BV1boACRLzfOsgxgsRlcBCxWer",
+  "name": "SW-1292.mp4",
+  "bytes": 2716546,
+  "link": "https://drive.google.com/file/d/1VFyxy8BV1boACRLzfOsgxgsRlcBCxWer/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

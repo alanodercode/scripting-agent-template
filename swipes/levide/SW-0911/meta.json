@@ -1,0 +1,29 @@
+{
+ "id": "SW-0911",
+ "original_url": "https://instagram.com/reel/DcO7JdpCWd-",
+ "fetched_at": "2026-11-16T15:50:36+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DcO7JdpCWd-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by one_man_and_his_dog_adventure",
+ "uploader": "Rick",
+ "uploader_id": "76380646681",
+ "channel": "one_man_and_his_dog_adventure",
+ "upload_date": "20260819",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DcO7JdpCWd-",
+ "like_count": 88054,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2387717,
+  "sha1": "2f865dab674a29ffb6e8dfa0764487f66f741b10"
+ },
+ "drive_file": {
+  "id": "1_CHGlE2gocBaC6AkHo5VfmzGuoYCGH1x",
+  "name": "SW-0911.mp4",
+  "bytes": 2387717,
+  "link": "https://drive.google.com/file/d/1_CHGlE2gocBaC6AkHo5VfmzGuoYCGH1x/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

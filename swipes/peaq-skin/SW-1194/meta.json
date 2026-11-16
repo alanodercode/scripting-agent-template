@@ -1,0 +1,20 @@
+{
+ "id": "SW-1194",
+ "original_url": "https://tiktok.com/@melissagcampbell/video/7589126211423522062",
+ "fetched_at": "2026-11-16T15:51:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@melissagcampbell/video/7589126211423522062",
+ "content_type": "text/html; charset=utf-8",
+ "title": "best gift he ever gave me 💖",
+ "uploader": "melissagcampbell",
+ "uploader_id": "6738123257675023365",
+ "channel": "melissagcampbell",
+ "duration": 34,
+ "upload_date": "20251229",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@melissagcampbell/video/7589126211423522062",
+ "view_count": 43300000,
+ "like_count": 8100000,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7589126211423522062: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

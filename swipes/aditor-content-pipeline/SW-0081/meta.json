@@ -1,0 +1,29 @@
+{
+ "id": "SW-0081",
+ "original_url": "https://instagram.com/p/Db89nBjJfB6",
+ "fetched_at": "2026-11-16T15:47:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/Db89nBjJfB6",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bitterbuilds",
+ "uploader": "Matt Bitter",
+ "uploader_id": "76165104874",
+ "channel": "bitterbuilds",
+ "upload_date": "20260812",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/Db89nBjJfB6",
+ "like_count": 15682,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6115214,
+  "sha1": "115f0832c0aefef44223aeceda8f4785bc23d1c3"
+ },
+ "drive_file": {
+  "id": "1P_QZr4NR-Jr2YvITBWYpVJoKKzz6PcmD",
+  "name": "SW-0081.mp4",
+  "bytes": 6115214,
+  "link": "https://drive.google.com/file/d/1P_QZr4NR-Jr2YvITBWYpVJoKKzz6PcmD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

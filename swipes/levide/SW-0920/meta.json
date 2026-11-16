@@ -1,0 +1,31 @@
+{
+ "id": "SW-0920",
+ "original_url": "https://tiktok.com/@goutandyou/video/7549262434725285128",
+ "fetched_at": "2026-11-16T15:50:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@goutandyou/video/7549262434725285128",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Got a sudden gout flare-up? 😣  Many people reach for ibuprofen to eas...",
+ "uploader": "goutandyou",
+ "uploader_id": "7334807494005670917",
+ "channel": "Gout and You",
+ "duration": 58,
+ "upload_date": "20250912",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@goutandyou/video/7549262434725285128",
+ "view_count": 7579,
+ "like_count": 54,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3200473,
+  "sha1": "ea0c15d50b5f5fbbccf955f2a515ac37e81e43d6"
+ },
+ "drive_file": {
+  "id": "12OL3oAJSmmmRpI-dWUcIjrYJXQJFIJY_",
+  "name": "SW-0920.mp4",
+  "bytes": 3200473,
+  "link": "https://drive.google.com/file/d/12OL3oAJSmmmRpI-dWUcIjrYJXQJFIJY_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

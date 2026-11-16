@@ -1,0 +1,20 @@
+{
+ "id": "SW-2367",
+ "original_url": "https://youtube.com/watch?v=v1rlj2TSS3c",
+ "fetched_at": "2026-11-16T15:55:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=v1rlj2TSS3c",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How I Made an Ikea Ad With AI in Minutes!",
+ "uploader": "Nari Media",
+ "uploader_id": "@narimediaio",
+ "channel": "Nari Media",
+ "duration": 198,
+ "upload_date": "20250722",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=v1rlj2TSS3c",
+ "view_count": 13042,
+ "like_count": 131,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] v1rlj2TSS3c: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

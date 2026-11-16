@@ -1,0 +1,10 @@
+{
+ "id": "SW-2081",
+ "original_url": "https://drive.google.com/file/d/1zJ4JozD5UDY3GfyaIISYTO9Wx1n5cZex",
+ "fetched_at": "2026-11-16T15:53:44+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/file/d/1zJ4JozD5UDY3GfyaIISYTO9Wx1n5cZex/edit",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "file larger than 80MB cap (3059MB)"
+}

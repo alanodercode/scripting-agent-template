@@ -1,0 +1,31 @@
+{
+ "id": "SW-1204",
+ "original_url": "https://vt.tiktok.com/ZSpPVKhFM",
+ "fetched_at": "2026-11-16T15:51:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@vanshan5/video/7612364863146347798?_r=1&_t=ZS-9BIRItsfpbC",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#undereye #eyebags #eyebag ",
+ "uploader": "vanshan5",
+ "uploader_id": "6629010069873049605",
+ "channel": "Vanessa",
+ "duration": 82,
+ "upload_date": "20260301",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@vanshan5/video/7612364863146347798?_r=1&_t=ZS-9BIRItsfpbC",
+ "view_count": 8300000,
+ "like_count": 25800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 20170069,
+  "sha1": "b2996ead97b295f6efff1a6d7e08817e539c4403"
+ },
+ "drive_file": {
+  "id": "1HodZYM0v6g2XDFfSHxz2vYt7ztgypwsn",
+  "name": "SW-1204.mp4",
+  "bytes": 20170069,
+  "link": "https://drive.google.com/file/d/1HodZYM0v6g2XDFfSHxz2vYt7ztgypwsn/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

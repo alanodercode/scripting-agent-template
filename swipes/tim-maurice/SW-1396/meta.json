@@ -1,0 +1,29 @@
+{
+ "id": "SW-1396",
+ "original_url": "https://instagram.com/reel/DR_d7S3kUab",
+ "fetched_at": "2026-11-16T15:52:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DR_d7S3kUab",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by brainshow.ai",
+ "uploader": "Artificial intelligence ( brainshow.ai)",
+ "uploader_id": "78255586698",
+ "channel": "brainshow.ai",
+ "upload_date": "20251208",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DR_d7S3kUab",
+ "like_count": 21938,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2086700,
+  "sha1": "9d9c43c55d2db20777c7abb08b96ebf85cbb520c"
+ },
+ "drive_file": {
+  "id": "1cz1l4T2c5bdCR1syLSgZfzX6Vw9mwid5",
+  "name": "SW-1396.mp4",
+  "bytes": 2086700,
+  "link": "https://drive.google.com/file/d/1cz1l4T2c5bdCR1syLSgZfzX6Vw9mwid5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

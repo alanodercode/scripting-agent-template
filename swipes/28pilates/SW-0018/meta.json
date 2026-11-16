@@ -1,0 +1,11 @@
+{
+ "id": "SW-0018",
+ "original_url": "https://instagram.com/stories/barredefinition/3803759173708023039",
+ "fetched_at": "2026-11-16T15:47:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/stories/barredefinition/3803759173708023039",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [instagram:story] 3803759173708023039: You need to log in to access this content. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
+ "library_status": "LINK_ONLY",
+ "library_note": "IG story likely expired; not downloaded"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-2138",
+ "original_url": "https://instagram.com/p/DUDC6c2gPCC",
+ "fetched_at": "2026-11-16T15:53:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DUDC6c2gPCC",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by spotr_fitness",
+ "uploader": "SPOTR",
+ "uploader_id": "72906585922",
+ "channel": "spotr_fitness",
+ "upload_date": "20260128",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DUDC6c2gPCC",
+ "like_count": 623,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 860711,
+  "sha1": "8525ef2829c81146f52892a2b4c2e9aeb9b8c1c4"
+ },
+ "drive_file": {
+  "id": "1URRmc0EaT3TlO6Hw68C80uDGd_UoddmC",
+  "name": "SW-2138.mp4",
+  "bytes": 860711,
+  "link": "https://drive.google.com/file/d/1URRmc0EaT3TlO6Hw68C80uDGd_UoddmC/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

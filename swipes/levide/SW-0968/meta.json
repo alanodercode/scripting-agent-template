@@ -1,0 +1,31 @@
+{
+ "id": "SW-0968",
+ "original_url": "https://youtube.com/watch?v=W3gvZYDPVdo",
+ "fetched_at": "2026-11-16T15:50:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=W3gvZYDPVdo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Beach Fossils - Down the Line (Karaoke)",
+ "uploader": "Peareoke",
+ "uploader_id": "@Peareoke",
+ "channel": "Peareoke",
+ "duration": 159,
+ "upload_date": "20220928",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=W3gvZYDPVdo",
+ "view_count": 1351,
+ "like_count": 39,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6653860,
+  "sha1": "f59c1f03c4bbf168308ece82b1ec36ae49c78579"
+ },
+ "drive_file": {
+  "id": "1LDoYs5f1u6yVP9oZH0r0CJ6L4y-t4sF1",
+  "name": "SW-0968.mp4",
+  "bytes": 6653860,
+  "link": "https://drive.google.com/file/d/1LDoYs5f1u6yVP9oZH0r0CJ6L4y-t4sF1/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

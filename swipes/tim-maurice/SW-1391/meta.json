@@ -1,0 +1,29 @@
+{
+ "id": "SW-1391",
+ "original_url": "https://instagram.com/reel/DLadq5EvZRZ",
+ "fetched_at": "2026-11-16T15:52:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DLadq5EvZRZ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by heygen_official",
+ "uploader": "HeyGen",
+ "uploader_id": "57382802564",
+ "channel": "heygen_official",
+ "upload_date": "20250627",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DLadq5EvZRZ",
+ "like_count": 273,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4364819,
+  "sha1": "d7b092442e04344d3c79dd112243374eec772116"
+ },
+ "drive_file": {
+  "id": "1oYb_QV0aZloE7fBZu4T60KTKfXJnDKxb",
+  "name": "SW-1391.mp4",
+  "bytes": 4364819,
+  "link": "https://drive.google.com/file/d/1oYb_QV0aZloE7fBZu4T60KTKfXJnDKxb/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

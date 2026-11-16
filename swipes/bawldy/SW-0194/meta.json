@@ -1,0 +1,29 @@
+{
+ "id": "SW-0194",
+ "original_url": "https://instagram.com/reel/DSc_FMLD9YT",
+ "fetched_at": "2026-11-16T15:47:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DSc_FMLD9YT",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by paul.lyngso",
+ "uploader": "Paul Lyngso | Men’s Fitness Coach",
+ "uploader_id": "2136593035",
+ "channel": "paul.lyngso",
+ "upload_date": "20251219",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DSc_FMLD9YT",
+ "like_count": 134549,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 789834,
+  "sha1": "8ddcbbb8a921d780d63e345332125029e95b7606"
+ },
+ "drive_file": {
+  "id": "1K4ls_1ENh5ElU1M6_yHAvkFc7BGXMMyL",
+  "name": "SW-0194.mp4",
+  "bytes": 789834,
+  "link": "https://drive.google.com/file/d/1K4ls_1ENh5ElU1M6_yHAvkFc7BGXMMyL/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

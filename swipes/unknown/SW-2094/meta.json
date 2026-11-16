@@ -1,0 +1,10 @@
+{
+ "id": "SW-2094",
+ "original_url": "https://drive.google.com/file/d/1oYL7JKop_3oUEXRVZ9ZNrU0Z5QTKp7_e",
+ "fetched_at": "2026-11-16T15:53:45+09:00",
+ "http_status": 401,
+ "final_url": "https://drive.google.com/file/d/1oYL7JKop_3oUEXRVZ9ZNrU0Z5QTKp7_e/edit",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "file larger than 80MB cap (585MB)"
+}

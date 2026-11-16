@@ -1,0 +1,29 @@
+{
+ "id": "SW-1470",
+ "original_url": "https://instagram.com/reel/Da0H7aIhgdS",
+ "fetched_at": "2026-11-16T15:52:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Da0H7aIhgdS",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by therealbrianmark",
+ "uploader": "Brian Ron Mark - Social Media Growth & Monetization Expert",
+ "uploader_id": "50786729042",
+ "channel": "therealbrianmark",
+ "upload_date": "20260715",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Da0H7aIhgdS",
+ "like_count": 4083,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3535006,
+  "sha1": "df9c1ca95db556d9a439e1b92dcfd3ebb1b4c39c"
+ },
+ "drive_file": {
+  "id": "1UN1-63YYQnfOXNc8o9Gdc30u_Exp8iP4",
+  "name": "SW-1470.mp4",
+  "bytes": 3535006,
+  "link": "https://drive.google.com/file/d/1UN1-63YYQnfOXNc8o9Gdc30u_Exp8iP4/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

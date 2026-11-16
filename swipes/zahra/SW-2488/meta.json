@@ -1,0 +1,29 @@
+{
+ "id": "SW-2488",
+ "original_url": "https://instagram.com/p/DPnRF1CgIRy",
+ "fetched_at": "2026-11-16T15:55:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DPnRF1CgIRy",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by dosedaily.co",
+ "uploader": "Dose",
+ "uploader_id": "27762582681",
+ "channel": "dosedaily.co",
+ "upload_date": "20251010",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DPnRF1CgIRy",
+ "like_count": 10524,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2106398,
+  "sha1": "285c265984228c3fc8e48639678d713a122c92d0"
+ },
+ "drive_file": {
+  "id": "114W-LcWYUPnFRtF1jhHr7pQRDXlM9hfN",
+  "name": "SW-2488.mp4",
+  "bytes": 2106398,
+  "link": "https://drive.google.com/file/d/114W-LcWYUPnFRtF1jhHr7pQRDXlM9hfN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

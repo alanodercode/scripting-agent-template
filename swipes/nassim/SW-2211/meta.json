@@ -1,0 +1,29 @@
+{
+ "id": "SW-2211",
+ "original_url": "https://instagram.com/reel/C-A6VczROGT",
+ "fetched_at": "2026-11-16T15:54:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C-A6VczROGT",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by runwayapp",
+ "uploader": "Runway",
+ "uploader_id": "10490270455",
+ "channel": "runwayapp",
+ "upload_date": "20240729",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C-A6VczROGT",
+ "like_count": 4744,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9430660,
+  "sha1": "403e23c1bac224a0e9695f7ddbcb5e9ebf454bce"
+ },
+ "drive_file": {
+  "id": "1WezOCiGKN5PSedrianTzdRRt2IBdZswM",
+  "name": "SW-2211.mp4",
+  "bytes": 9430660,
+  "link": "https://drive.google.com/file/d/1WezOCiGKN5PSedrianTzdRRt2IBdZswM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

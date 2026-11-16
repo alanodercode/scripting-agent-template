@@ -1,0 +1,29 @@
+{
+ "id": "SW-0790",
+ "original_url": "https://instagram.com/p/DRLhCi5AC3t",
+ "fetched_at": "2026-11-16T15:50:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DRLhCi5AC3t",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ninaaortega",
+ "uploader": "Nina Ortega †",
+ "uploader_id": "492206797",
+ "channel": "ninaaortega",
+ "upload_date": "20251118",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DRLhCi5AC3t",
+ "like_count": 6014,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1630617,
+  "sha1": "77bdacf1f49c9a242f3e1ae0b7de3cbfa5744ca2"
+ },
+ "drive_file": {
+  "id": "1L6MfFYcTE2Jax9dkPRGZLosKSSl_qoGM",
+  "name": "SW-0790.mp4",
+  "bytes": 1630617,
+  "link": "https://drive.google.com/file/d/1L6MfFYcTE2Jax9dkPRGZLosKSSl_qoGM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

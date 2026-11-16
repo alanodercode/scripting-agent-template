@@ -1,0 +1,30 @@
+{
+ "id": "SW-0061",
+ "original_url": "https://x.com/ziwenxu_/status/2108242676684628158",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/ziwenxu_/status/2108242676684628158",
+ "content_type": "text/html; charset=UTF-8",
+ "title": "Ziwen - I doom scroll TikTok every day. The only thing that stops me is drama...",
+ "uploader": "Ziwen",
+ "uploader_id": "ziwenxu_",
+ "duration": 45.162,
+ "upload_date": "20261008",
+ "extractor": "twitter",
+ "webpage_url": "https://x.com/ziwenxu_/status/2108242676684628158",
+ "view_count": 1153,
+ "like_count": 9,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5203408,
+  "sha1": "927369f7c309bedbcb3635ceaee41f3041d7dbd3"
+ },
+ "drive_file": {
+  "id": "1PwOquyVAgPnxVuJvlia-Q4YlEKauxeIc",
+  "name": "SW-0061.mp4",
+  "bytes": 5203408,
+  "link": "https://drive.google.com/file/d/1PwOquyVAgPnxVuJvlia-Q4YlEKauxeIc/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

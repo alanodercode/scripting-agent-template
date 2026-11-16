@@ -1,0 +1,31 @@
+{
+ "id": "SW-0973",
+ "original_url": "https://youtube.com/watch?v=qdSERHhg_RA",
+ "fetched_at": "2026-11-16T15:50:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=qdSERHhg_RA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "AMBIENT Findings Vol. 1",
+ "uploader": "Feldup",
+ "uploader_id": "@Feldup",
+ "channel": "Feldup",
+ "duration": 1751,
+ "upload_date": "20200914",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=qdSERHhg_RA",
+ "view_count": 327901,
+ "like_count": 14787,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 54298022,
+  "sha1": "768026fa69d23d2ba92cdf8cd8174e86c5b9bf4a"
+ },
+ "drive_file": {
+  "id": "1kTwTtSfiuHpgbn_8b-mjCBZnkRxj374j",
+  "name": "SW-0973.mp4",
+  "bytes": 54298022,
+  "link": "https://drive.google.com/file/d/1kTwTtSfiuHpgbn_8b-mjCBZnkRxj374j/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

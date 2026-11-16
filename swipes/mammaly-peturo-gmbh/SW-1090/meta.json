@@ -1,0 +1,29 @@
+{
+ "id": "SW-1090",
+ "original_url": "https://facebook.com/reel/969847026051966?comment_id=1000078839440195",
+ "fetched_at": "2026-11-16T15:51:12+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/reel/969847026051966?comment_id=1000078839440195",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Zähneputzen klappt nicht bei deinem Hund?",
+ "uploader": "Mammaly",
+ "uploader_id": "100064084267524",
+ "duration": 111.502,
+ "upload_date": "20260609",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=969847026051966&_rdr",
+ "view_count": 350122,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 16736427,
+  "sha1": "ba5be4e0b60c54ae6924e6b05d21ccbd0ef695b5"
+ },
+ "drive_file": {
+  "id": "18HGZ7ZjQ3edvdvan6MX8FI0s9FRflmEf",
+  "name": "SW-1090.mp4",
+  "bytes": 16736427,
+  "link": "https://drive.google.com/file/d/18HGZ7ZjQ3edvdvan6MX8FI0s9FRflmEf/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

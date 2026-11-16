@@ -1,0 +1,29 @@
+{
+ "id": "SW-1267",
+ "original_url": "https://instagram.com/reel/DZ5tlfNPudo",
+ "fetched_at": "2026-11-16T15:51:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DZ5tlfNPudo",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bringsnacks",
+ "uploader": "Dean La Grange",
+ "uploader_id": "4232832774",
+ "channel": "bringsnacks",
+ "upload_date": "20260622",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DZ5tlfNPudo",
+ "like_count": 885,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2621041,
+  "sha1": "cd9a506ce5622f78f030de15e3b5e53ef8ef2993"
+ },
+ "drive_file": {
+  "id": "1YiV2BkuD2LDXWsil-3YFtIhOMaCmAEjh",
+  "name": "SW-1267.mp4",
+  "bytes": 2621041,
+  "link": "https://drive.google.com/file/d/1YiV2BkuD2LDXWsil-3YFtIhOMaCmAEjh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

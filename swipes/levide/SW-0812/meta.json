@@ -1,0 +1,31 @@
+{
+ "id": "SW-0812",
+ "original_url": "https://youtube.com/watch?v=vncIBREXCwU",
+ "fetched_at": "2026-11-16T15:50:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=vncIBREXCwU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Arrow in the knee",
+ "uploader": "Asna00",
+ "uploader_id": "@Asna00",
+ "channel": "Asna00",
+ "duration": 36,
+ "upload_date": "20111130",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=vncIBREXCwU",
+ "view_count": 3386020,
+ "like_count": 18456,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3398406,
+  "sha1": "76eddc5cc07fc466e315d97bfa3a28c002b72518"
+ },
+ "drive_file": {
+  "id": "10Mt1Cy2ex4rPvbgJkLqFzHJUAB12zp1S",
+  "name": "SW-0812.mp4",
+  "bytes": 3398406,
+  "link": "https://drive.google.com/file/d/10Mt1Cy2ex4rPvbgJkLqFzHJUAB12zp1S/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

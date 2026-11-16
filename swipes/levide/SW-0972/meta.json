@@ -1,0 +1,30 @@
+{
+ "id": "SW-0972",
+ "original_url": "https://youtube.com/watch?v=qYpko7U4LYg",
+ "fetched_at": "2026-11-16T15:50:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=qYpko7U4LYg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "freeze",
+ "uploader": "NEXTIME",
+ "channel": "NEXTIME",
+ "duration": 141,
+ "upload_date": "20240404",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=qYpko7U4LYg",
+ "view_count": 188283,
+ "like_count": 3852,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5359163,
+  "sha1": "b76abc1070a343773f2a6e7e9c0cd4b8b950d5fe"
+ },
+ "drive_file": {
+  "id": "1F_ch41bFUE51EMs-piSc-EYLdnmGw8wo",
+  "name": "SW-0972.mp4",
+  "bytes": 5359163,
+  "link": "https://drive.google.com/file/d/1F_ch41bFUE51EMs-piSc-EYLdnmGw8wo/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

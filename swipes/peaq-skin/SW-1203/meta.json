@@ -1,0 +1,31 @@
+{
+ "id": "SW-1203",
+ "original_url": "https://vt.tiktok.com/ZSpPV738X",
+ "fetched_at": "2026-11-16T15:51:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@itswalterhops/video/7485114416434892075?_r=1&_t=ZS-9BIRMx5NjCj",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Getting all my antiaging hacks from @Peter Thomas Roth Labs  #eyebag ...",
+ "uploader": "itswalterhops",
+ "uploader_id": "6748873931177985029",
+ "channel": "Marni",
+ "duration": 125,
+ "upload_date": "20250323",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@itswalterhops/video/7485114416434892075?_r=1&_t=ZS-9BIRMx5NjCj",
+ "view_count": 8900000,
+ "like_count": 214900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 19443796,
+  "sha1": "ea8398e8b9570bf057d8c8b2b08c53fab3f22e7b"
+ },
+ "drive_file": {
+  "id": "1XzWIzjYRMO1mMPAN6hTG9xjqnlVH-O0G",
+  "name": "SW-1203.mp4",
+  "bytes": 19443796,
+  "link": "https://drive.google.com/file/d/1XzWIzjYRMO1mMPAN6hTG9xjqnlVH-O0G/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

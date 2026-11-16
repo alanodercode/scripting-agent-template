@@ -1,0 +1,29 @@
+{
+ "id": "SW-1279",
+ "original_url": "https://instagram.com/p/DIOqPmEArtN",
+ "fetched_at": "2026-11-16T15:51:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DIOqPmEArtN",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by everydaydose",
+ "uploader": "Everyday Dose",
+ "uploader_id": "33601501871",
+ "channel": "everydaydose",
+ "upload_date": "20250409",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DIOqPmEArtN",
+ "like_count": 128991,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8529278,
+  "sha1": "db406dbafbfbb9f7604db5e6448b9322737a514a"
+ },
+ "drive_file": {
+  "id": "18i60lRAkzySq7x3QtaJPHh2xIOUNvQB3",
+  "name": "SW-1279.mp4",
+  "bytes": 8529278,
+  "link": "https://drive.google.com/file/d/18i60lRAkzySq7x3QtaJPHh2xIOUNvQB3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

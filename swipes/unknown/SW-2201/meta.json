@@ -1,0 +1,10 @@
+{
+ "id": "SW-2201",
+ "original_url": "http://magicbrief.com",
+ "fetched_at": "2026-11-16T15:53:59+09:00",
+ "http_status": 500,
+ "final_url": "http://magicbrief.com/",
+ "content_type": "",
+ "library_status": "LOGIN_WALL",
+ "library_note": "magicbrief not downloadable without login"
+}

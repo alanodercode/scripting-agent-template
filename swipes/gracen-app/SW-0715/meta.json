@@ -1,0 +1,29 @@
+{
+ "id": "SW-0715",
+ "original_url": "https://instagram.com/p/DTC7TS3CDt_",
+ "fetched_at": "2026-11-16T15:49:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DTC7TS3CDt_",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by quitli_app",
+ "uploader": "Quitli",
+ "uploader_id": "49397021750",
+ "channel": "quitli_app",
+ "upload_date": "20260103",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DTC7TS3CDt_",
+ "like_count": 4260,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1342161,
+  "sha1": "2010799a3943dd2b8fcfd83e77c7271f90c472c5"
+ },
+ "drive_file": {
+  "id": "1A1OMsMrEr8ILf5eXCBt4mNg3efStTDIY",
+  "name": "SW-0715.mp4",
+  "bytes": 1342161,
+  "link": "https://drive.google.com/file/d/1A1OMsMrEr8ILf5eXCBt4mNg3efStTDIY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

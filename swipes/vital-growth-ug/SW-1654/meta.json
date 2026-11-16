@@ -1,0 +1,29 @@
+{
+ "id": "SW-1654",
+ "original_url": "https://facebook.com/watch/?v=1007263465631803",
+ "fetched_at": "2026-11-16T15:52:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/familienfakten/videos/1007263465631803/",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Schlechte Noten trotz Lernen?",
+ "uploader": "Familienfakten",
+ "uploader_id": "61583153969466",
+ "duration": 148.816,
+ "upload_date": "20260714",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/watch/?v=1007263465631803",
+ "view_count": 718298,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 25600268,
+  "sha1": "7f1d3f4f0d2aa839264c5a77cd76ff51a4bfe424"
+ },
+ "drive_file": {
+  "id": "1ExkBHWpqWnwdha2cyHt1ZXzFvj7ZxX__",
+  "name": "SW-1654.mp4",
+  "bytes": 25600268,
+  "link": "https://drive.google.com/file/d/1ExkBHWpqWnwdha2cyHt1ZXzFvj7ZxX__/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

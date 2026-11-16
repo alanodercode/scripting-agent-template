@@ -1,0 +1,29 @@
+{
+ "id": "SW-1091",
+ "original_url": "https://instagram.com/p/DZlM22zjE1m",
+ "fetched_at": "2026-11-16T15:51:12+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZlM22zjE1m",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by mammaly.de",
+ "uploader": "mammaly",
+ "uploader_id": "33463118786",
+ "channel": "mammaly.de",
+ "upload_date": "20260614",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZlM22zjE1m",
+ "like_count": 5,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8223806,
+  "sha1": "f86a0dcbef1955f1fc549ab863da3dc8ebce26b1"
+ },
+ "drive_file": {
+  "id": "1qb7G6R1ZeTPpOw517dRl2aczRDcplJFY",
+  "name": "SW-1091.mp4",
+  "bytes": 8223806,
+  "link": "https://drive.google.com/file/d/1qb7G6R1ZeTPpOw517dRl2aczRDcplJFY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

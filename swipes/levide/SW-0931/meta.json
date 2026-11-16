@@ -1,0 +1,31 @@
+{
+ "id": "SW-0931",
+ "original_url": "https://tiktok.com/@ppetty4/video/7511174873176214815",
+ "fetched_at": "2026-11-16T15:50:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@ppetty4/video/7511174873176214815",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Nurses deserve better. 💙 After tirelessly working 18-hour shifts, it’...",
+ "uploader": "ppetty4",
+ "uploader_id": "7505061141415642158",
+ "channel": "Dr. Paul Petty",
+ "duration": 81,
+ "upload_date": "20250602",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@ppetty4/video/7511174873176214815",
+ "view_count": 20500,
+ "like_count": 214,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 12081164,
+  "sha1": "6d852f145acda8d0655ec136257966aeca2af91d"
+ },
+ "drive_file": {
+  "id": "151Pc5XeAxLBhN1jIAgvPSYZlfCUXHZjg",
+  "name": "SW-0931.mp4",
+  "bytes": 12081164,
+  "link": "https://drive.google.com/file/d/151Pc5XeAxLBhN1jIAgvPSYZlfCUXHZjg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

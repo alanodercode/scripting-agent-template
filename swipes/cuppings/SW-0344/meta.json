@@ -1,0 +1,31 @@
+{
+ "id": "SW-0344",
+ "original_url": "https://tiktok.com/@alexnquigley/video/7236332715920903466",
+ "fetched_at": "2026-11-16T15:48:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@alexnquigley/video/7236332715920903466",
+ "content_type": "text/html; charset=utf-8",
+ "title": "💥Don’t you wish jobs came with a warning? ⭐️Don’t get me wrong…I love...",
+ "uploader": "alexnquigley",
+ "uploader_id": "7233010642257134638",
+ "channel": "Alex Quigley LMT",
+ "duration": 48,
+ "upload_date": "20230523",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@alexnquigley/video/7236332715920903466",
+ "view_count": 266000,
+ "like_count": 6967,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4335288,
+  "sha1": "a428c8f04f14240f57a6bc6930f14de55f93eda6"
+ },
+ "drive_file": {
+  "id": "16GVq7RqxCAfBQkIFntRx0QFQJoDPh494",
+  "name": "SW-0344.mp4",
+  "bytes": 4335288,
+  "link": "https://drive.google.com/file/d/16GVq7RqxCAfBQkIFntRx0QFQJoDPh494/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

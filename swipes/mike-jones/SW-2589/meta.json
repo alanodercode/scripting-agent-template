@@ -1,0 +1,31 @@
+{
+ "id": "SW-2589",
+ "original_url": "https://tiktok.com/@injuryexpert/video/7228638988561599786",
+ "fetched_at": "2026-11-16T15:56:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@injuryexpert/video/7228638988561599786",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Want to know the best sleep positions and how to sleep better? #sleep...",
+ "uploader": "dr.ramihashish",
+ "uploader_id": "6812063015740195845",
+ "channel": "dr.ramihashish",
+ "duration": 50,
+ "upload_date": "20230502",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@injuryexpert/video/7228638988561599786",
+ "view_count": 12600000,
+ "like_count": 317000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3325200,
+  "sha1": "680531cb0b1e0d97f5f7a20f10c03cd5c17a4fa9"
+ },
+ "drive_file": {
+  "id": "1IWK0zl9SFso4W84jMQgerBOHP-WUWtEH",
+  "name": "SW-2589.mp4",
+  "bytes": 3325200,
+  "link": "https://drive.google.com/file/d/1IWK0zl9SFso4W84jMQgerBOHP-WUWtEH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0269",
+ "original_url": "https://tiktok.com/@whatstheteakeekee/video/7518748470249835798",
+ "fetched_at": "2026-11-16T15:47:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@whatstheteakeekee/video/7518748470249835798",
+ "content_type": "text/html; charset=utf-8",
+ "title": "No better time to have a full head beard shave than at 30,000 thousan...",
+ "uploader": "whatstheteakeekee",
+ "uploader_id": "6657229380857643013",
+ "channel": "Whatstheteakeekee",
+ "duration": 67,
+ "upload_date": "20250622",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@whatstheteakeekee/video/7518748470249835798",
+ "view_count": 19300,
+ "like_count": 717,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7831755,
+  "sha1": "c7351a94ae29893ff8681e86809ff116397f02f3"
+ },
+ "drive_file": {
+  "id": "1CWFTyBOobkw7s9sAs1PGMXiiZUfRt44Z",
+  "name": "SW-0269.mp4",
+  "bytes": 7831755,
+  "link": "https://drive.google.com/file/d/1CWFTyBOobkw7s9sAs1PGMXiiZUfRt44Z/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

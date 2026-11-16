@@ -1,0 +1,29 @@
+{
+ "id": "SW-0793",
+ "original_url": "https://instagram.com/reel/DO6W0KfE5s6",
+ "fetched_at": "2026-11-16T15:50:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DO6W0KfE5s6",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drewcanole",
+ "uploader": "Drew Canole",
+ "uploader_id": "29602649",
+ "channel": "drewcanole",
+ "upload_date": "20250922",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DO6W0KfE5s6",
+ "like_count": 134637,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7169167,
+  "sha1": "3da4ad48f3b2416136f856c3cee47f4638c2fc3f"
+ },
+ "drive_file": {
+  "id": "1UMErja_gmNaPCZPzSA5uL1aKbRg5wbD3",
+  "name": "SW-0793.mp4",
+  "bytes": 7169167,
+  "link": "https://drive.google.com/file/d/1UMErja_gmNaPCZPzSA5uL1aKbRg5wbD3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

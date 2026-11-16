@@ -1,0 +1,20 @@
+{
+ "id": "SW-2213",
+ "original_url": "https://youtube.com/watch?v=XsGOQP-B0gU",
+ "fetched_at": "2026-11-16T15:54:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=XsGOQP-B0gU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I Took 4,120 Polaroids In 99 Days",
+ "uploader": "Logan Paul",
+ "uploader_id": "@loganpaulvlogs",
+ "channel": "Logan Paul",
+ "duration": 2446,
+ "upload_date": "20220902",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=XsGOQP-B0gU",
+ "view_count": 9615334,
+ "like_count": 467025,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] XsGOQP-B0gU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

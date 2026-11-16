@@ -1,0 +1,29 @@
+{
+ "id": "SW-0870",
+ "original_url": "https://instagram.com/p/DIlvgfbgKVk",
+ "fetched_at": "2026-11-16T15:50:27+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DIlvgfbgKVk",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by lucier.worldwide",
+ "uploader": "LUCIER",
+ "uploader_id": "65925243919",
+ "channel": "lucier.worldwide",
+ "upload_date": "20250418",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DIlvgfbgKVk",
+ "like_count": 5595,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2317762,
+  "sha1": "8e11c87f2a3a4f5919b91ea15032079f15b7ad71"
+ },
+ "drive_file": {
+  "id": "1g1aDpJa9dmX-LugtlUbijf-EuklIOaBS",
+  "name": "SW-0870.mp4",
+  "bytes": 2317762,
+  "link": "https://drive.google.com/file/d/1g1aDpJa9dmX-LugtlUbijf-EuklIOaBS/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

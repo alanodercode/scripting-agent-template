@@ -1,0 +1,29 @@
+{
+ "id": "SW-1202",
+ "original_url": "https://facebook.com/reel/2033569007347566",
+ "fetched_at": "2026-11-16T15:51:37+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/reel/2033569007347566",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "1.6M views · 9.8K reactions | Dark Circles & Eye Bags? Try This Beauty Hack! 👀✨ #PuffyEyes #DarkCircles #Skincare #NaturalBeauty #Reels | Beauty Tips Tb",
+ "uploader": "Beauty Tips Tb",
+ "uploader_id": "61558506353329",
+ "duration": 23.333,
+ "upload_date": "20261104",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=2033569007347566&_rdr",
+ "view_count": 542381,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7703569,
+  "sha1": "95ed7ba0a328c8af5651ce99d00aea3b31472d49"
+ },
+ "drive_file": {
+  "id": "1pWUgG6q0A-AspAc-DwJkjoI_ZJxNsEgm",
+  "name": "SW-1202.mp4",
+  "bytes": 7703569,
+  "link": "https://drive.google.com/file/d/1pWUgG6q0A-AspAc-DwJkjoI_ZJxNsEgm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

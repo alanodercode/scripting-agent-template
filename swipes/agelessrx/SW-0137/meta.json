@@ -1,0 +1,29 @@
+{
+ "id": "SW-0137",
+ "original_url": "https://instagram.com/reel/DbZWzudt_5U",
+ "fetched_at": "2026-11-16T15:47:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbZWzudt_5U",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drculver",
+ "uploader": "Dr. Medina Culver Mungiello, DO | The Pickiest Doctor™",
+ "uploader_id": "20601563",
+ "channel": "drculver",
+ "upload_date": "20260730",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbZWzudt_5U",
+ "like_count": 1731,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4103501,
+  "sha1": "9e69b03de50a39b709233cf86adef386c890554d"
+ },
+ "drive_file": {
+  "id": "1D5G4jIYz-vAny4lgktnJVD8W3VHEai7V",
+  "name": "SW-0137.mp4",
+  "bytes": 4103501,
+  "link": "https://drive.google.com/file/d/1D5G4jIYz-vAny4lgktnJVD8W3VHEai7V/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

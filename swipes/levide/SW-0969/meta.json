@@ -1,0 +1,30 @@
+{
+ "id": "SW-0969",
+ "original_url": "https://youtube.com/watch?v=fek7wK3O-EE",
+ "fetched_at": "2026-11-16T15:50:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=fek7wK3O-EE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Lev 1",
+ "uploader": "DaniHaDani",
+ "channel": "DaniHaDani",
+ "duration": 133,
+ "upload_date": "20250217",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=fek7wK3O-EE",
+ "view_count": 26536,
+ "like_count": 615,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4566925,
+  "sha1": "647623524920a1c63d56ef2f338412bea6e77427"
+ },
+ "drive_file": {
+  "id": "1VH4zVKcRf7169mlOkIYj2hfp-ZLmjm7p",
+  "name": "SW-0969.mp4",
+  "bytes": 4566925,
+  "link": "https://drive.google.com/file/d/1VH4zVKcRf7169mlOkIYj2hfp-ZLmjm7p/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

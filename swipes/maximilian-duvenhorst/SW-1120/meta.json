@@ -1,0 +1,31 @@
+{
+ "id": "SW-1120",
+ "original_url": "https://tiktok.com/@justdodani/video/7420926992515697953",
+ "fetched_at": "2026-11-16T15:51:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@justdodani/video/7420926992515697953",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Here's an AI tool to create your own animations with ease😎 No more sw...",
+ "uploader": "justdodani",
+ "uploader_id": "6764268729171592198",
+ "channel": "Dani | Filmmaking Tips",
+ "duration": 23,
+ "upload_date": "20241001",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@justdodani/video/7420926992515697953",
+ "view_count": 669500,
+ "like_count": 26800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1994840,
+  "sha1": "686b10e04ef043170adec0947a9e807025b0ae32"
+ },
+ "drive_file": {
+  "id": "1sU3M-jKP-rQ37uIBSfsXzePf5ipnJCdl",
+  "name": "SW-1120.mp4",
+  "bytes": 1994840,
+  "link": "https://drive.google.com/file/d/1sU3M-jKP-rQ37uIBSfsXzePf5ipnJCdl/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

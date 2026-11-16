@@ -1,0 +1,29 @@
+{
+ "id": "SW-1836",
+ "original_url": "https://instagram.com/p/DSVYPYnkkV3",
+ "fetched_at": "2026-11-16T15:53:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DSVYPYnkkV3",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by blacklooneytune",
+ "uploader": "Dayo Adebola",
+ "uploader_id": "212183923",
+ "channel": "blacklooneytune",
+ "upload_date": "20251216",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DSVYPYnkkV3",
+ "like_count": 511065,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6341519,
+  "sha1": "5398a8b5664721eb455a4e4d209353554b5c4435"
+ },
+ "drive_file": {
+  "id": "1IYKYkFaffUKZjTTSNjCEoHYuFQ_1Rihp",
+  "name": "SW-1836.mp4",
+  "bytes": 6341519,
+  "link": "https://drive.google.com/file/d/1IYKYkFaffUKZjTTSNjCEoHYuFQ_1Rihp/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

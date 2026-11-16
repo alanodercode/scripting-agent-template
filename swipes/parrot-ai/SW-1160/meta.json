@@ -1,0 +1,11 @@
+{
+ "id": "SW-1160",
+ "original_url": "https://youtube.com/watch?v=sr-_Pfw-Hnc",
+ "fetched_at": "2026-11-16T15:51:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=sr-_Pfw-Hnc",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] sr-_Pfw-Hnc: Video unavailable",
+ "library_status": "LINK_ONLY",
+ "library_note": "YouTube “Video unavailable” (not confirmed deleted; same treatment as SW-0277)"
+}

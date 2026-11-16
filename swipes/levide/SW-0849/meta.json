@@ -1,0 +1,30 @@
+{
+ "id": "SW-0849",
+ "original_url": "https://youtube.com/watch?v=W1f8aNSBJHU",
+ "fetched_at": "2026-11-16T15:50:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=W1f8aNSBJHU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Storytelling",
+ "uploader": "Stereo Color - Topic",
+ "channel": "Stereo Color - Topic",
+ "duration": 130,
+ "upload_date": "20250928",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=W1f8aNSBJHU",
+ "view_count": 281,
+ "like_count": 6,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3767415,
+  "sha1": "b7109e4485378550b610e221f63f9e763e41d0c2"
+ },
+ "drive_file": {
+  "id": "12A1DAp2FZd9CU6xquqx0drdAcdmDBthJ",
+  "name": "SW-0849.mp4",
+  "bytes": 3767415,
+  "link": "https://drive.google.com/file/d/12A1DAp2FZd9CU6xquqx0drdAcdmDBthJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

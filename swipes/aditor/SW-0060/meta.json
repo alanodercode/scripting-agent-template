@@ -1,0 +1,30 @@
+{
+ "id": "SW-0060",
+ "original_url": "https://x.com/Parsats_eth/status/2108219677977800902",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/Parsats_eth/status/2108219677977800902",
+ "content_type": "text/html; charset=UTF-8",
+ "title": "PARSA - The ads winning on IG rn don't look like ads  They look like a mini s... #1",
+ "uploader": "PARSA",
+ "uploader_id": "Parsats_eth",
+ "duration": 52.152,
+ "upload_date": "20261008",
+ "extractor": "twitter",
+ "webpage_url": "https://x.com/Parsats_eth/status/2108219677977800902",
+ "view_count": 7955,
+ "like_count": 170,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4079011,
+  "sha1": "f87e5fc0bd7cb17c5b3dbd83b1de0777f23b5116"
+ },
+ "drive_file": {
+  "id": "1SbP4YWwT0ABu20fd8G8cHl3ojAkMxGYj",
+  "name": "SW-0060.mp4",
+  "bytes": 4079011,
+  "link": "https://drive.google.com/file/d/1SbP4YWwT0ABu20fd8G8cHl3ojAkMxGYj/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

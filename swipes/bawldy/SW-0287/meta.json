@@ -1,0 +1,31 @@
+{
+ "id": "SW-0287",
+ "original_url": "https://youtube.com/watch?v=GzGwjUZpBKI",
+ "fetched_at": "2026-11-16T15:48:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=GzGwjUZpBKI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "new phone who dis Song by Ariel Shalom",
+ "uploader": "Unbound Harmonies",
+ "uploader_id": "@UnboundHarmonies",
+ "channel": "Unbound Harmonies",
+ "duration": 135,
+ "upload_date": "20250403",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=GzGwjUZpBKI",
+ "view_count": 51,
+ "like_count": 2,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2599339,
+  "sha1": "a1438e4ca1a0eb989711b3f08072a478da3506f6"
+ },
+ "drive_file": {
+  "id": "1zSrpirP8c2EM7WpOP1p6irlBruNIEI1o",
+  "name": "SW-0287.mp4",
+  "bytes": 2599339,
+  "link": "https://drive.google.com/file/d/1zSrpirP8c2EM7WpOP1p6irlBruNIEI1o/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

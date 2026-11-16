@@ -1,0 +1,29 @@
+{
+ "id": "SW-2556",
+ "original_url": "https://instagram.com/reel/CtuXHs0gw9v",
+ "fetched_at": "2026-11-16T15:55:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CtuXHs0gw9v",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by successowner",
+ "uploader": "Mindset | Success & Business",
+ "uploader_id": "4821401887",
+ "channel": "successowner",
+ "upload_date": "20230620",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CtuXHs0gw9v",
+ "like_count": 3,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6367772,
+  "sha1": "e1e2aac2472845192b3b664d72dc5944be67aaf1"
+ },
+ "drive_file": {
+  "id": "1S-OYPywAzSCefrmMBV3iNpK7uYjO2jPO",
+  "name": "SW-2556.mp4",
+  "bytes": 6367772,
+  "link": "https://drive.google.com/file/d/1S-OYPywAzSCefrmMBV3iNpK7uYjO2jPO/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

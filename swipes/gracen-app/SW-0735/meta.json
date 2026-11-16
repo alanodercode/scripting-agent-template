@@ -1,0 +1,21 @@
+{
+ "id": "SW-0735",
+ "original_url": "file:///workspace/gracen-week/fabulous_not-mad-at-you.mp4",
+ "fetched_at": "2026-11-16T15:50:03+09:00",
+ "http_status": null,
+ "final_url": null,
+ "content_type": null,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9413691,
+  "sha1": "b10cd70298abdf6d96ab9595b5f77981174f868b"
+ },
+ "drive_file": {
+  "id": "1iSCBcXe7JBh3sNtVrg4ZxRaWxF9caXHD",
+  "name": "SW-0735.mp4",
+  "bytes": 9413691,
+  "link": "https://drive.google.com/file/d/1iSCBcXe7JBh3sNtVrg4ZxRaWxF9caXHD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1475",
+ "original_url": "https://instagram.com/reel/Da0k2PkPzYm",
+ "fetched_at": "2026-11-16T15:52:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Da0k2PkPzYm",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by atlas.bennet",
+ "uploader": "Atlas Ben",
+ "uploader_id": "22215697356",
+ "channel": "atlas.bennet",
+ "upload_date": "20260715",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Da0k2PkPzYm",
+ "like_count": 80013,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 587952,
+  "sha1": "b0434b2802e048f76a46fc9ded30a3db7e74d884"
+ },
+ "drive_file": {
+  "id": "1jiVYl95VYYWWTNGzMlmrqXogD8yqrgCI",
+  "name": "SW-1475.mp4",
+  "bytes": 587952,
+  "link": "https://drive.google.com/file/d/1jiVYl95VYYWWTNGzMlmrqXogD8yqrgCI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

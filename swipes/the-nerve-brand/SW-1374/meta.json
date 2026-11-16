@@ -1,0 +1,29 @@
+{
+ "id": "SW-1374",
+ "original_url": "https://facebook.com/mannaboost/videos/558513906589382?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/mannaboost/videos/558513906589382?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "My Inflammation & Joint Aches Are Finally Gone!",
+ "uploader": "Manna Health",
+ "uploader_id": "100067459725365",
+ "duration": 25.0,
+ "upload_date": "20241007",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/mannaboost/videos/558513906589382?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "view_count": 102365,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 449204,
+  "sha1": "abf705888bc97e65aca79f52c93e7418f4a97a40"
+ },
+ "drive_file": {
+  "id": "1BQKS1Uj9EYusyIdfiE-j9pH-JBjiM2Mf",
+  "name": "SW-1374.mp4",
+  "bytes": 449204,
+  "link": "https://drive.google.com/file/d/1BQKS1Uj9EYusyIdfiE-j9pH-JBjiM2Mf/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

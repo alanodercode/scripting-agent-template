@@ -1,0 +1,29 @@
+{
+ "id": "SW-0056",
+ "original_url": "https://instagram.com/p/Dba8IT3H_XP",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/Dba8IT3H_XP",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by wetracked.io",
+ "uploader": "wetracked.io",
+ "uploader_id": "57492577674",
+ "channel": "wetracked.io",
+ "upload_date": "20260730",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/Dba8IT3H_XP",
+ "like_count": 927,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 659133,
+  "sha1": "d72c71ce45a189d87557939b920005f44de34477"
+ },
+ "drive_file": {
+  "id": "1ZTItxLmy9IqmHpaSKoUBJLagfn6scS4e",
+  "name": "SW-0056.mp4",
+  "bytes": 659133,
+  "link": "https://drive.google.com/file/d/1ZTItxLmy9IqmHpaSKoUBJLagfn6scS4e/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

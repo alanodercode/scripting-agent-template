@@ -1,0 +1,29 @@
+{
+ "id": "SW-0221",
+ "original_url": "https://instagram.com/p/DHNsejnsVTw",
+ "fetched_at": "2026-11-16T15:47:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DHNsejnsVTw",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by freebird",
+ "uploader": "Freebird",
+ "uploader_id": "33641706527",
+ "channel": "freebird",
+ "upload_date": "20250315",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DHNsejnsVTw",
+ "like_count": 10277,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1223891,
+  "sha1": "de7b6b6ed4838da73a38ca04542a10ec38fb3023"
+ },
+ "drive_file": {
+  "id": "1bPUH4Itov-xyRdy6MOufRQZOaMFZBCzb",
+  "name": "SW-0221.mp4",
+  "bytes": 1223891,
+  "link": "https://drive.google.com/file/d/1bPUH4Itov-xyRdy6MOufRQZOaMFZBCzb/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

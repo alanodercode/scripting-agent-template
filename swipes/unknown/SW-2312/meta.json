@@ -1,0 +1,20 @@
+{
+ "id": "SW-2312",
+ "original_url": "https://youtube.com/watch?v=Qih9krrnnAo",
+ "fetched_at": "2026-11-16T15:54:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Qih9krrnnAo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "speedrunning an entire shopify store (I show everything)",
+ "uploader": "Nathan Miller",
+ "uploader_id": "@NathanMillaaa",
+ "channel": "Nathan Miller",
+ "duration": 7117,
+ "upload_date": "20250306",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Qih9krrnnAo",
+ "view_count": 247692,
+ "like_count": 15606,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] Qih9krrnnAo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

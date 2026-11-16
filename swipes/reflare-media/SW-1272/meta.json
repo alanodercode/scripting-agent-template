@@ -1,0 +1,29 @@
+{
+ "id": "SW-1272",
+ "original_url": "https://instagram.com/reel/DR5319YjsHV",
+ "fetched_at": "2026-11-16T15:51:56+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DR5319YjsHV",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by hormozi",
+ "uploader": "Alex Hormozi",
+ "uploader_id": "7547682342",
+ "channel": "hormozi",
+ "upload_date": "20251206",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DR5319YjsHV",
+ "like_count": 21618,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3616532,
+  "sha1": "036cd74c4492ac878af7398a08c7b9b7fe92ec77"
+ },
+ "drive_file": {
+  "id": "1yACV5YgyR1VkZvcbvk1yZxRe3uQEng_9",
+  "name": "SW-1272.mp4",
+  "bytes": 3616532,
+  "link": "https://drive.google.com/file/d/1yACV5YgyR1VkZvcbvk1yZxRe3uQEng_9/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-2162",
+ "original_url": "https://instagram.com/p/DOMMpEMgGkl",
+ "fetched_at": "2026-11-16T15:53:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DOMMpEMgGkl",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by gesundheit.magazin",
+ "uploader": "Gesundheitsmagazin",
+ "uploader_id": "65043182736",
+ "channel": "gesundheit.magazin",
+ "upload_date": "20250904",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DOMMpEMgGkl",
+ "like_count": 186,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5770588,
+  "sha1": "1cb00798299a161d2298660a303d511228f3f0f4"
+ },
+ "drive_file": {
+  "id": "1DtA18mgeZ5TKzxdlPh-w5VOROfdkeC42",
+  "name": "SW-2162.mp4",
+  "bytes": 5770588,
+  "link": "https://drive.google.com/file/d/1DtA18mgeZ5TKzxdlPh-w5VOROfdkeC42/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

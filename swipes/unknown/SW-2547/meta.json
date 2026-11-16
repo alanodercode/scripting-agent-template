@@ -1,0 +1,11 @@
+{
+ "id": "SW-2547",
+ "original_url": "https://tiktok.com/@alanoderso",
+ "fetched_at": "2026-11-16T15:55:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@alanoderso",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "timeout 60s",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp timeout"
+}

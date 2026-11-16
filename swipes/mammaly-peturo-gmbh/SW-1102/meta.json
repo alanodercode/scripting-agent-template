@@ -1,0 +1,29 @@
+{
+ "id": "SW-1102",
+ "original_url": "https://instagram.com/p/DZvqQyaDInM",
+ "fetched_at": "2026-11-16T15:51:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZvqQyaDInM",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by hundegesundheit.online",
+ "uploader": "Gesundheitheit leicht gemacht",
+ "uploader_id": "55885048666",
+ "channel": "hundegesundheit.online",
+ "upload_date": "20260618",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZvqQyaDInM",
+ "like_count": 4,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3222432,
+  "sha1": "358000116b1fcec5e146f54803e8694d65092fc7"
+ },
+ "drive_file": {
+  "id": "17biz9oR8p70EoYZqILKSsM6XhrgPxtg0",
+  "name": "SW-1102.mp4",
+  "bytes": 3222432,
+  "link": "https://drive.google.com/file/d/17biz9oR8p70EoYZqILKSsM6XhrgPxtg0/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

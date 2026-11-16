@@ -1,0 +1,31 @@
+{
+ "id": "SW-0439",
+ "original_url": "https://youtube.com/shorts/Bba-ojcGPK4",
+ "fetched_at": "2026-11-16T15:48:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/Bba-ojcGPK4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How are #fitness influencers getting the most powerful new #weightloss drug before #FDA approval?",
+ "uploader": "Business Insider",
+ "uploader_id": "@BusinessInsider",
+ "channel": "Business Insider",
+ "duration": 177,
+ "upload_date": "20250904",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Bba-ojcGPK4",
+ "view_count": 60542,
+ "like_count": 1444,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8229645,
+  "sha1": "a28c359c821e9f501b763d4e78370b6fddf56327"
+ },
+ "drive_file": {
+  "id": "1R3tLyL2DI83pqjzI7sbKzUAFubofBd9h",
+  "name": "SW-0439.mp4",
+  "bytes": 8229645,
+  "link": "https://drive.google.com/file/d/1R3tLyL2DI83pqjzI7sbKzUAFubofBd9h/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

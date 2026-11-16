@@ -1,0 +1,20 @@
+{
+ "id": "SW-2316",
+ "original_url": "https://youtube.com/shorts/ydAtF94fIvE",
+ "fetched_at": "2026-11-16T15:54:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/ydAtF94fIvE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "You don’t have to fall victim to traditional fake tans anymore 🫣",
+ "uploader": "Iris Smit | Business, Beauty & BTS",
+ "uploader_id": "@irisjadesmit",
+ "channel": "Iris Smit | Business, Beauty & BTS",
+ "duration": 15,
+ "upload_date": "20250616",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ydAtF94fIvE",
+ "view_count": 2787954,
+ "like_count": 15151,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ydAtF94fIvE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1583",
+ "original_url": "https://instagram.com/p/DV8OFLVAFVJ",
+ "fetched_at": "2026-11-16T15:52:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DV8OFLVAFVJ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by kijimea",
+ "uploader": "Kijimea – Die Mikrobiomexperten",
+ "uploader_id": "66566528903",
+ "channel": "kijimea",
+ "upload_date": "20260316",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DV8OFLVAFVJ",
+ "like_count": 7819,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3658838,
+  "sha1": "0ddb62ab9c729dbb893eaf07d7013f886741729a"
+ },
+ "drive_file": {
+  "id": "1h-aGfOG8lXFmhNAK4LmDsNVqu8IBDkdy",
+  "name": "SW-1583.mp4",
+  "bytes": 3658838,
+  "link": "https://drive.google.com/file/d/1h-aGfOG8lXFmhNAK4LmDsNVqu8IBDkdy/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0864",
+ "original_url": "https://facebook.com/share/r/1DfbwWayPR",
+ "fetched_at": "2026-11-16T15:50:26+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/share/r/1DfbwWayPR",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Soothe Knee Pain, Stiffness & Inflammation",
+ "uploader": "Levide Therapy",
+ "uploader_id": "61558444598259",
+ "duration": 55.379,
+ "upload_date": "20260703",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=2250694209022841&_rdr",
+ "view_count": 8474,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3561212,
+  "sha1": "7528f3fa9fe77fffd99a3d40976c8c814a56126d"
+ },
+ "drive_file": {
+  "id": "1LAxS-ybhSjMva8gJrBsMWoZvvNSoIe4D",
+  "name": "SW-0864.mp4",
+  "bytes": 3561212,
+  "link": "https://drive.google.com/file/d/1LAxS-ybhSjMva8gJrBsMWoZvvNSoIe4D/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

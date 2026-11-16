@@ -1,0 +1,29 @@
+{
+ "id": "SW-1476",
+ "original_url": "https://instagram.com/reel/DbJ0mp1sbGL",
+ "fetched_at": "2026-11-16T15:52:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbJ0mp1sbGL",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by forseth.ai",
+ "uploader": "Johannes Forseth | AI Systems",
+ "uploader_id": "75624651708",
+ "channel": "forseth.ai",
+ "upload_date": "20260723",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbJ0mp1sbGL",
+ "like_count": 8574,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1410626,
+  "sha1": "18305bcb4e171a5a5efbd94b35dfd73d24a84ab5"
+ },
+ "drive_file": {
+  "id": "1FgKzGRqoB4G3sIfNfqtuf5hDxj3gq2GU",
+  "name": "SW-1476.mp4",
+  "bytes": 1410626,
+  "link": "https://drive.google.com/file/d/1FgKzGRqoB4G3sIfNfqtuf5hDxj3gq2GU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

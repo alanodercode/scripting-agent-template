@@ -1,0 +1,31 @@
+{
+ "id": "SW-1478",
+ "original_url": "https://youtube.com/watch?v=Ch4Sl0POBhU",
+ "fetched_at": "2026-11-16T15:52:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Ch4Sl0POBhU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to Build a Personal Brand (Full Course)",
+ "uploader": "Caleb Ralston",
+ "uploader_id": "@CalebRalston",
+ "channel": "Caleb Ralston",
+ "duration": 22947,
+ "upload_date": "20250404",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Ch4Sl0POBhU",
+ "view_count": 1877124,
+ "like_count": 81893,
+ "local_file": {
+  "name": "video.f160.mp4",
+  "bytes": 69585891,
+  "sha1": "abc25a93588cebf401f11f2d50a0f9ae2f047053"
+ },
+ "drive_file": {
+  "id": "1jOeJBAaOUpuuaTkxjb1abGwuP_-UE1kj",
+  "name": "SW-1478.mp4",
+  "bytes": 69585891,
+  "link": "https://drive.google.com/file/d/1jOeJBAaOUpuuaTkxjb1abGwuP_-UE1kj/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

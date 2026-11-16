@@ -1,0 +1,31 @@
+{
+ "id": "SW-0943",
+ "original_url": "https://tiktok.com/@trishagtfo/video/7523199985391914271",
+ "fetched_at": "2026-11-16T15:50:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@trishagtfo/video/7523199985391914271",
+ "content_type": "text/html; charset=utf-8",
+ "title": "daily routine  #gym #planetfitness #redlighttherapy #totalbodyenhance...",
+ "uploader": "trishagtfo",
+ "uploader_id": "3131705",
+ "channel": "t r i s h",
+ "duration": 13,
+ "upload_date": "20250704",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@trishagtfo/video/7523199985391914271",
+ "view_count": 2500000,
+ "like_count": 223700,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 815407,
+  "sha1": "343f7d429fcfd42f121ebda46a874a7d1e93d45e"
+ },
+ "drive_file": {
+  "id": "1HhpmtKN9eGcEYuJG1GgjgKcGieB0_BHq",
+  "name": "SW-0943.mp4",
+  "bytes": 815407,
+  "link": "https://drive.google.com/file/d/1HhpmtKN9eGcEYuJG1GgjgKcGieB0_BHq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

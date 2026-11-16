@@ -1,0 +1,29 @@
+{
+ "id": "SW-1080",
+ "original_url": "https://instagram.com/reel/DToBmoeiJIG",
+ "fetched_at": "2026-11-16T15:51:10+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DToBmoeiJIG",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by skinprinzip",
+ "uploader": "Maya | 🧴Hautpflege & 💄Make Up & 📔Guides",
+ "uploader_id": "48133389159",
+ "channel": "skinprinzip",
+ "upload_date": "20260117",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DToBmoeiJIG",
+ "like_count": 5501,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2319536,
+  "sha1": "2a6ca52b277ea1fd56e83bfcaf92e53f7598acd5"
+ },
+ "drive_file": {
+  "id": "1n6qxOMwSzrCky4pf4QWekNtRR5qs_Z0h",
+  "name": "SW-1080.mp4",
+  "bytes": 2319536,
+  "link": "https://drive.google.com/file/d/1n6qxOMwSzrCky4pf4QWekNtRR5qs_Z0h/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

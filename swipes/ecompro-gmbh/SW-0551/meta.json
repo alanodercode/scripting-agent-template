@@ -1,0 +1,29 @@
+{
+ "id": "SW-0551",
+ "original_url": "https://instagram.com/reel/C7o1LSsxSv-",
+ "fetched_at": "2026-11-16T15:49:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C7o1LSsxSv-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by danielle.donohue",
+ "uploader": "𝐃𝐚𝐧𝐢𝐞𝐥𝐥𝐞 𝐃𝐨𝐧𝐨𝐡𝐮𝐞 | Amazon | Home Finds",
+ "uploader_id": "23749249",
+ "channel": "danielle.donohue",
+ "upload_date": "20240531",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C7o1LSsxSv-",
+ "like_count": 37253,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 476704,
+  "sha1": "aa06ddd960ae9c09ab0b777bfc5742d85abfb6db"
+ },
+ "drive_file": {
+  "id": "1aEx330G4GOQe9muUtNJQrDHpkph8pr_5",
+  "name": "SW-0551.mp4",
+  "bytes": 476704,
+  "link": "https://drive.google.com/file/d/1aEx330G4GOQe9muUtNJQrDHpkph8pr_5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

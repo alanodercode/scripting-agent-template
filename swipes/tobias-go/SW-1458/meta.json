@@ -1,0 +1,29 @@
+{
+ "id": "SW-1458",
+ "original_url": "https://instagram.com/reel/DXEcIaVJgz8",
+ "fetched_at": "2026-11-16T15:52:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DXEcIaVJgz8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by gemaantikahr",
+ "uploader": "Mas Gem | Programmer Ngonten 👨‍💻",
+ "uploader_id": "4455157548",
+ "channel": "gemaantikahr",
+ "upload_date": "20260413",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DXEcIaVJgz8",
+ "like_count": 84377,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1188351,
+  "sha1": "b8453990e8d90c1933afa6281876a345d87b3aa3"
+ },
+ "drive_file": {
+  "id": "1YT7BpVsOGmiQplAzT2oyY7XIdzzNcpU1",
+  "name": "SW-1458.mp4",
+  "bytes": 1188351,
+  "link": "https://drive.google.com/file/d/1YT7BpVsOGmiQplAzT2oyY7XIdzzNcpU1/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "SW-0974",
+ "original_url": "https://youtube.com/watch?v=vGUOmc3yqlE",
+ "fetched_at": "2026-11-16T15:50:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=vGUOmc3yqlE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Upbeat Spark",
+ "uploader": "Malko - Topic",
+ "channel": "Malko - Topic",
+ "duration": 314,
+ "upload_date": "20260617",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=vGUOmc3yqlE",
+ "view_count": 59,
+ "like_count": 2,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 15428347,
+  "sha1": "238515e00c51dae0e415140ff3c57b3f3531bc31"
+ },
+ "drive_file": {
+  "id": "1WpY1rihdVvWHx1iQc2Zi619nA6-X_2sd",
+  "name": "SW-0974.mp4",
+  "bytes": 15428347,
+  "link": "https://drive.google.com/file/d/1WpY1rihdVvWHx1iQc2Zi619nA6-X_2sd/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0896",
+ "original_url": "https://instagram.com/reel/DVIyMnODSEv",
+ "fetched_at": "2026-11-16T15:50:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DVIyMnODSEv",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drnirav.joshi",
+ "uploader": "Dr Nirav Joshi",
+ "uploader_id": "1937642939",
+ "channel": "drnirav.joshi",
+ "upload_date": "20260224",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DVIyMnODSEv",
+ "like_count": 12876,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1021151,
+  "sha1": "fac07e13feae1fc4509be040d270eb3e1190c00f"
+ },
+ "drive_file": {
+  "id": "1B3J6NlgEg5ZmtegOY0huLz-5NycAlDP2",
+  "name": "SW-0896.mp4",
+  "bytes": 1021151,
+  "link": "https://drive.google.com/file/d/1B3J6NlgEg5ZmtegOY0huLz-5NycAlDP2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

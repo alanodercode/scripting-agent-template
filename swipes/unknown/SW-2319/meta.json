@@ -1,0 +1,11 @@
+{
+ "id": "SW-2319",
+ "original_url": "https://youtube.com/watch?v=ZyCvk2LigJY",
+ "fetched_at": "2026-11-16T15:54:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=ZyCvk2LigJY",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] ZyCvk2LigJY: Sign in to confirm your age. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#expo",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ZyCvk2LigJY: Sign in to confirm your age. Use --cookies-from-browser or --cookies for the authentication. See  https://gith"
+}

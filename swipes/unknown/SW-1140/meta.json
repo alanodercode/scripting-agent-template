@@ -1,0 +1,20 @@
+{
+ "id": "SW-1140",
+ "original_url": "https://tiktok.com/@abbeytroyer/video/7207818407738150187",
+ "fetched_at": "2026-11-16T15:51:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@abbeytroyer/video/7207818407738150187",
+ "content_type": "text/html; charset=utf-8",
+ "title": "My skin has never looked better with the @janeiredale holy grail tint...",
+ "uploader": "abbeytroyer",
+ "uploader_id": "6686444159446762501",
+ "channel": "Abbey Troyer",
+ "duration": 17,
+ "upload_date": "20230307",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@abbeytroyer/video/7207818407738150187",
+ "view_count": 850200,
+ "like_count": 3342,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7207818407738150187: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

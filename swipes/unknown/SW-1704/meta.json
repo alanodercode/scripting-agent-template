@@ -1,0 +1,31 @@
+{
+ "id": "SW-1704",
+ "original_url": "https://youtube.com/watch?v=rq5xsmrhFEM",
+ "fetched_at": "2026-11-16T15:53:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=rq5xsmrhFEM",
+ "content_type": "text/html; charset=utf-8",
+ "title": "stealing 10 competitor ads in 30 minutes (it has never been easier)",
+ "uploader": "Aditor | Ad Creatives & Ai",
+ "uploader_id": "@alanaditor",
+ "channel": "Aditor | Ad Creatives & Ai",
+ "duration": 210,
+ "upload_date": "20250608",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=rq5xsmrhFEM",
+ "view_count": 88,
+ "like_count": 3,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 49307456,
+  "sha1": "8138e520e055291f747d80ce1fbe90a02f262a16"
+ },
+ "drive_file": {
+  "id": "1SBZhf4UVMYghRnX_A53hgwd_nm1WdHet",
+  "name": "SW-1704.mp4",
+  "bytes": 49307456,
+  "link": "https://drive.google.com/file/d/1SBZhf4UVMYghRnX_A53hgwd_nm1WdHet/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

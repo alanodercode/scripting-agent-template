@@ -1,0 +1,20 @@
+{
+ "id": "SW-2314",
+ "original_url": "https://youtube.com/watch?v=B3Z4XGAxJB0",
+ "fetched_at": "2026-11-16T15:54:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=B3Z4XGAxJB0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Djo - End Of Beginning (Lyrics)",
+ "uploader": "Dan Music",
+ "uploader_id": "@DanMusic",
+ "channel": "Dan Music",
+ "duration": 160,
+ "upload_date": "20240227",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=B3Z4XGAxJB0",
+ "view_count": 207409852,
+ "like_count": 1053772,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] B3Z4XGAxJB0: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

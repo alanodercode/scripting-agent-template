@@ -1,0 +1,29 @@
+{
+ "id": "SW-1107",
+ "original_url": "https://instagram.com/p/DONu1PzADh-",
+ "fetched_at": "2026-11-16T15:51:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DONu1PzADh-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by sabystudios",
+ "uploader": "",
+ "uploader_id": "3215870663",
+ "channel": "sabystudios",
+ "upload_date": "20250905",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DONu1PzADh-",
+ "like_count": 1356,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1999701,
+  "sha1": "d7ba1332602cbd1158317d1b47d2762f2dc2f913"
+ },
+ "drive_file": {
+  "id": "1XiSw6v-RTndoEOPc8rq4EcC7faC2d2E6",
+  "name": "SW-1107.mp4",
+  "bytes": 1999701,
+  "link": "https://drive.google.com/file/d/1XiSw6v-RTndoEOPc8rq4EcC7faC2d2E6/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

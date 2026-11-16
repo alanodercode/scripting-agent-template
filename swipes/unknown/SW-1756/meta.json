@@ -1,0 +1,11 @@
+{
+ "id": "SW-1756",
+ "original_url": "https://youtube.com/shorts/Tfs0e3uC7Dk",
+ "fetched_at": "2026-11-16T15:53:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/Tfs0e3uC7Dk",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] Tfs0e3uC7Dk: Video unavailable",
+ "library_status": "DEAD",
+ "library_note": "ERROR: [youtube] Tfs0e3uC7Dk: This video is no longer available because the YouTube account associated with this video has been terminated."
+}

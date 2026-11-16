@@ -1,0 +1,29 @@
+{
+ "id": "SW-2486",
+ "original_url": "https://instagram.com/p/DPFtTn-DP0l",
+ "fetched_at": "2026-11-16T15:55:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DPFtTn-DP0l",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by world_of_sb_______",
+ "uploader": "World of sb",
+ "uploader_id": "59130759380",
+ "channel": "world_of_sb_______",
+ "upload_date": "20250927",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DPFtTn-DP0l",
+ "like_count": 2835,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3240264,
+  "sha1": "e4150277ebeee9fe30a0b2cc9273c9455c2014bf"
+ },
+ "drive_file": {
+  "id": "1y66N-5x-gg2cUyK5IPOccNBlPQN7PpYx",
+  "name": "SW-2486.mp4",
+  "bytes": 3240264,
+  "link": "https://drive.google.com/file/d/1y66N-5x-gg2cUyK5IPOccNBlPQN7PpYx/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2165",
+ "original_url": "https://youtube.com/watch?v=LjliKhPLxHk",
+ "fetched_at": "2026-11-16T15:53:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=LjliKhPLxHk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Crashing Investment Banking Recruiting Events",
+ "uploader": "James",
+ "uploader_id": "@JamesLeonidas",
+ "channel": "James",
+ "duration": 1386,
+ "upload_date": "20251210",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=LjliKhPLxHk",
+ "view_count": 3831217,
+ "like_count": 106885,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] LjliKhPLxHk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

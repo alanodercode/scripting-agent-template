@@ -1,0 +1,29 @@
+{
+ "id": "SW-0196",
+ "original_url": "https://instagram.com/reel/DTLxFvqkhTn",
+ "fetched_at": "2026-11-16T15:47:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DTLxFvqkhTn",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by jumpinonanotherjet",
+ "uploader": "Yawlito aka Big THUNK 🧠🧐",
+ "uploader_id": "45453533693",
+ "channel": "jumpinonanotherjet",
+ "upload_date": "20260106",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DTLxFvqkhTn",
+ "like_count": 40178,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7444868,
+  "sha1": "f5d33d1cbf2ef96d06fd2476fe0a5831ae7560b6"
+ },
+ "drive_file": {
+  "id": "1C_3EuA1ZxRDy4zlkYCF8r7_T4vJ28p0_",
+  "name": "SW-0196.mp4",
+  "bytes": 7444868,
+  "link": "https://drive.google.com/file/d/1C_3EuA1ZxRDy4zlkYCF8r7_T4vJ28p0_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

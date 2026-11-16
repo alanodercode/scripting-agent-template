@@ -1,0 +1,11 @@
+{
+ "id": "SW-0318",
+ "original_url": "https://facebook.com/ads/library/?id=1891543968424727",
+ "fetched_at": "2026-11-16T15:48:08+09:00",
+ "http_status": 403,
+ "final_url": "https://www.facebook.com/ads/library/?id=1891543968424727",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [facebook:ads] 1891543968424727: Unable to extract ad data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Meta Ad Library video not downloaded (login/no public file)"
+}

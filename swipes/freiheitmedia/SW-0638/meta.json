@@ -1,0 +1,31 @@
+{
+ "id": "SW-0638",
+ "original_url": "https://tiktok.com/@gurbetana27/video/7620535441212722464",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@gurbetana27/video/7620535441212722464",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#kore #isana #fy #tiktokshop ",
+ "uploader": "gurbetana27",
+ "uploader_id": "7392200255712166944",
+ "channel": "Gurbetana27",
+ "duration": 34,
+ "upload_date": "20260323",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@gurbetana27/video/7620535441212722464",
+ "view_count": 245000,
+ "like_count": 1950,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3750142,
+  "sha1": "7cad5f7df0b69f25f8ef2e7d572045b9cd2ec4ac"
+ },
+ "drive_file": {
+  "id": "1_1VH0uURc3h6yOt_NLyTqE0KqpTTAcEm",
+  "name": "SW-0638.mp4",
+  "bytes": 3750142,
+  "link": "https://drive.google.com/file/d/1_1VH0uURc3h6yOt_NLyTqE0KqpTTAcEm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

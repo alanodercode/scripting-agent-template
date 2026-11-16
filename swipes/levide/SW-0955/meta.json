@@ -1,0 +1,31 @@
+{
+ "id": "SW-0955",
+ "original_url": "https://youtube.com/shorts/r6c-sufelSQ",
+ "fetched_at": "2026-11-16T15:50:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/r6c-sufelSQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Meniscus Bucket Handle Tear",
+ "uploader": "Complete Anatomy",
+ "uploader_id": "@CompleteAnatomyElsevier",
+ "channel": "Complete Anatomy",
+ "duration": 26,
+ "upload_date": "20190705",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=r6c-sufelSQ",
+ "view_count": 1115664,
+ "like_count": 17276,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 967512,
+  "sha1": "27133525a8af36adcdc97a6c4bafcf3c42fdb0a4"
+ },
+ "drive_file": {
+  "id": "1lkv5sUNd28VKwNSMLp-cVDnE02hu_yxp",
+  "name": "SW-0955.mp4",
+  "bytes": 967512,
+  "link": "https://drive.google.com/file/d/1lkv5sUNd28VKwNSMLp-cVDnE02hu_yxp/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0273",
+ "original_url": "https://youtube.com/shorts/Fi4NxwJaE_8",
+ "fetched_at": "2026-11-16T15:47:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/Fi4NxwJaE_8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Why razors cut hair and not skin",
+ "uploader": "Know Art",
+ "uploader_id": "@KnowArt",
+ "channel": "Know Art",
+ "duration": 21,
+ "upload_date": "20230204",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Fi4NxwJaE_8",
+ "view_count": 16543004,
+ "like_count": 595680,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2521599,
+  "sha1": "75ebbd31245f6222ba7a974437cd70e151464d72"
+ },
+ "drive_file": {
+  "id": "1rg-p_LrccLISJ67pu5R6dcrFMIUQsxM2",
+  "name": "SW-0273.mp4",
+  "bytes": 2521599,
+  "link": "https://drive.google.com/file/d/1rg-p_LrccLISJ67pu5R6dcrFMIUQsxM2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-2539",
+ "original_url": "https://instagram.com/reel/C9ogN6OSDrY",
+ "fetched_at": "2026-11-16T15:55:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C9ogN6OSDrY",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by o3space",
+ "uploader": "O3",
+ "uploader_id": "58657551971",
+ "channel": "o3space",
+ "upload_date": "20240720",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C9ogN6OSDrY",
+ "like_count": 251054,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3093923,
+  "sha1": "2f154b1fb70bebbf3b7a0536758bd921eba5485f"
+ },
+ "drive_file": {
+  "id": "1Q3NgblHSYJTEw2jfcJCMIkNpmOlsETR3",
+  "name": "SW-2539.mp4",
+  "bytes": 3093923,
+  "link": "https://drive.google.com/file/d/1Q3NgblHSYJTEw2jfcJCMIkNpmOlsETR3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

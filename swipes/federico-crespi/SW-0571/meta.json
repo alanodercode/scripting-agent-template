@@ -1,0 +1,29 @@
+{
+ "id": "SW-0571",
+ "original_url": "https://instagram.com/reel/C9PUmjQgyQp",
+ "fetched_at": "2026-11-16T15:49:34+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C9PUmjQgyQp",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by chaynayachayka",
+ "uploader": "Чайка | Еда и Коктейли",
+ "uploader_id": "7592495715",
+ "channel": "chaynayachayka",
+ "upload_date": "20240710",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C9PUmjQgyQp",
+ "like_count": 15854,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 862342,
+  "sha1": "352ce4718ecf2cb41f38814b59f97c7152ea80c3"
+ },
+ "drive_file": {
+  "id": "1tpH5ijtvGPlfeufPQq90vXA9HEdB6cfP",
+  "name": "SW-0571.mp4",
+  "bytes": 862342,
+  "link": "https://drive.google.com/file/d/1tpH5ijtvGPlfeufPQq90vXA9HEdB6cfP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

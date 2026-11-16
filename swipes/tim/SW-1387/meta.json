@@ -1,0 +1,29 @@
+{
+ "id": "SW-1387",
+ "original_url": "https://instagram.com/reel/DWTYVx9guso",
+ "fetched_at": "2026-11-16T15:52:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWTYVx9guso",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by keanu.visuals",
+ "uploader": "Keanu Tylle",
+ "uploader_id": "258162501",
+ "channel": "keanu.visuals",
+ "upload_date": "20260325",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWTYVx9guso",
+ "like_count": 1887,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2411709,
+  "sha1": "44a594f94fb7f00ccd526fce44ae6758c67b1f7d"
+ },
+ "drive_file": {
+  "id": "1CSZbW_EXj92BL9seq0Chy7QIgBShWHkH",
+  "name": "SW-1387.mp4",
+  "bytes": 2411709,
+  "link": "https://drive.google.com/file/d/1CSZbW_EXj92BL9seq0Chy7QIgBShWHkH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

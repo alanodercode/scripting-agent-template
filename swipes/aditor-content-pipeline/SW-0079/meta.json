@@ -1,0 +1,29 @@
+{
+ "id": "SW-0079",
+ "original_url": "https://instagram.com/reel/Dbam4qYyD2N",
+ "fetched_at": "2026-11-16T15:47:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Dbam4qYyD2N",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by daysofsocialmedia",
+ "uploader": "Mia Pejic - Social Media",
+ "uploader_id": "68195164660",
+ "channel": "daysofsocialmedia",
+ "upload_date": "20260730",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Dbam4qYyD2N",
+ "like_count": 2383,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3918259,
+  "sha1": "9eb65f30d2f4f9aaa6c1d41e05d7bb2f710dd3f0"
+ },
+ "drive_file": {
+  "id": "1syLAo9IzZwXtGeka-612Hbx8THPNGMrJ",
+  "name": "SW-0079.mp4",
+  "bytes": 3918259,
+  "link": "https://drive.google.com/file/d/1syLAo9IzZwXtGeka-612Hbx8THPNGMrJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

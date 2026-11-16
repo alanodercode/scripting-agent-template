@@ -1,0 +1,10 @@
+{
+ "id": "SW-2177",
+ "original_url": "https://drive.google.com/file/d/1dOYbv6ujrFpXUQhMMSKJCmxW6KvhFMTb",
+ "fetched_at": "2026-11-16T15:53:57+09:00",
+ "http_status": 401,
+ "final_url": "https://drive.google.com/file/d/1dOYbv6ujrFpXUQhMMSKJCmxW6KvhFMTb/edit",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Google sign-in HTML (not publicly downloadable)"
+}

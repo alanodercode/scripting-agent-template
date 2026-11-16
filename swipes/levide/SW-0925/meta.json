@@ -1,0 +1,31 @@
+{
+ "id": "SW-0925",
+ "original_url": "https://tiktok.com/@maxs_travels/video/7567198434088865079",
+ "fetched_at": "2026-11-16T15:50:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@maxs_travels/video/7567198434088865079",
+ "content_type": "text/html; charset=utf-8",
+ "title": "He uses this every night for his knee pain #kneepain #kneepainrelief ...",
+ "uploader": "maxs_travels",
+ "uploader_id": "6776815992317608965",
+ "channel": "Max",
+ "duration": 7,
+ "upload_date": "20251031",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@maxs_travels/video/7567198434088865079",
+ "view_count": 1400000,
+ "like_count": 6586,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1025547,
+  "sha1": "ae1a0d96f7c5ef9a3d75dcdddce8768c0708edcb"
+ },
+ "drive_file": {
+  "id": "1QcDzsT5XOB_GWpO7d7-liYcPTLdvwT8L",
+  "name": "SW-0925.mp4",
+  "bytes": 1025547,
+  "link": "https://drive.google.com/file/d/1QcDzsT5XOB_GWpO7d7-liYcPTLdvwT8L/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

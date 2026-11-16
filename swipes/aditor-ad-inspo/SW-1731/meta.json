@@ -1,0 +1,21 @@
+{
+ "id": "SW-1731",
+ "original_url": "https://drive.google.com/file/d/1T2NU3aBFC_TseWCu64GI0912CddUWCsZ",
+ "fetched_at": "2026-11-16T15:53:07+09:00",
+ "http_status": 401,
+ "final_url": "https://drive.google.com/file/d/1T2NU3aBFC_TseWCu64GI0912CddUWCsZ/edit",
+ "content_type": "text/html; charset=utf-8",
+ "local_file": {
+  "name": "image.webp",
+  "bytes": 66260,
+  "sha1": "da0eff461ec641bef6a26e064f6eaa3f6a40a018"
+ },
+ "drive_file": {
+  "id": "1-fpgvPMo8sHfhE_V2BuvO9sxfdBJNWoq",
+  "name": "SW-1731.webp",
+  "bytes": 66260,
+  "link": "https://drive.google.com/file/d/1-fpgvPMo8sHfhE_V2BuvO9sxfdBJNWoq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

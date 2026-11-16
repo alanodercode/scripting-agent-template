@@ -1,0 +1,31 @@
+{
+ "id": "SW-0966",
+ "original_url": "https://youtube.com/watch?v=JHIkB6-idYg",
+ "fetched_at": "2026-11-16T15:50:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=JHIkB6-idYg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Hopscotch - Chill beats hip hop song",
+ "uploader": "moodUpMusik",
+ "uploader_id": "@moodUpMusik",
+ "channel": "moodUpMusik",
+ "duration": 228,
+ "upload_date": "20220123",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=JHIkB6-idYg",
+ "view_count": 375,
+ "like_count": 12,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 68739422,
+  "sha1": "eddf71418c84178f344209cd130cbce21b90b425"
+ },
+ "drive_file": {
+  "id": "1XLFWDf2y-PC60hbuq_DufCKAlsp_cYHz",
+  "name": "SW-0966.mp4",
+  "bytes": 68739422,
+  "link": "https://drive.google.com/file/d/1XLFWDf2y-PC60hbuq_DufCKAlsp_cYHz/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0662",
+ "original_url": "https://facebook.com/61557319672123/videos/252082157993434",
+ "fetched_at": "2026-11-16T15:49:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/61557319672123/videos/252082157993434",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Natürliche Schönheit in den Wechseljahren",
+ "uploader": "Gelenkschmerzen Selbsthilfe Gruppe",
+ "uploader_id": "61557319672123",
+ "duration": 122.889,
+ "upload_date": "20240322",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/61557319672123/videos/252082157993434",
+ "view_count": 3674465,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3105821,
+  "sha1": "3b4757c52791c3518df72b5bf9a6c56929c7cbfa"
+ },
+ "drive_file": {
+  "id": "1QORXHqlUKRmZSd7-MXRyokOvdy0W1Wcq",
+  "name": "SW-0662.mp4",
+  "bytes": 3105821,
+  "link": "https://drive.google.com/file/d/1QORXHqlUKRmZSd7-MXRyokOvdy0W1Wcq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

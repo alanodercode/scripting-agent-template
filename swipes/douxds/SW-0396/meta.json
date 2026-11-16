@@ -1,0 +1,29 @@
+{
+ "id": "SW-0396",
+ "original_url": "https://instagram.com/reel/DLa7Ap0qYev",
+ "fetched_at": "2026-11-16T15:48:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DLa7Ap0qYev",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by desipizzamtl",
+ "uploader": "Pizza Desi Montreal 🍕",
+ "uploader_id": "56592916679",
+ "channel": "desipizzamtl",
+ "upload_date": "20250627",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DLa7Ap0qYev",
+ "like_count": 290628,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3327309,
+  "sha1": "1e9f6acc4859da8d5f6e4738b929e05e8386f5bd"
+ },
+ "drive_file": {
+  "id": "1EXBtcSzpsE-4i78oItnOGn7JAPfIq5Yi",
+  "name": "SW-0396.mp4",
+  "bytes": 3327309,
+  "link": "https://drive.google.com/file/d/1EXBtcSzpsE-4i78oItnOGn7JAPfIq5Yi/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0260",
+ "original_url": "https://tiktok.com/@requestedreads/video/7539323721044036895",
+ "fetched_at": "2026-11-16T15:47:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@requestedreads/video/7539323721044036895",
+ "content_type": "text/html; charset=utf-8",
+ "title": "When did you make your bank pay you to keep your account? #reddit #re...",
+ "uploader": "requestedreads",
+ "uploader_id": "6960459379154404358",
+ "channel": "RequestedReads",
+ "duration": 135,
+ "upload_date": "20250816",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@requestedreads/video/7539323721044036895",
+ "view_count": 400500,
+ "like_count": 9232,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 36669757,
+  "sha1": "3658625b1f0ddcdbe760f43a5d9086a118b18a3f"
+ },
+ "drive_file": {
+  "id": "1D7yNxsa_feDmWAh-nGp_ybcHryM32rFA",
+  "name": "SW-0260.mp4",
+  "bytes": 36669757,
+  "link": "https://drive.google.com/file/d/1D7yNxsa_feDmWAh-nGp_ybcHryM32rFA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

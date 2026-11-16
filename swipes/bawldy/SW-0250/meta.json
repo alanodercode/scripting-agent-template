@@ -1,0 +1,31 @@
+{
+ "id": "SW-0250",
+ "original_url": "https://tiktok.com/@howtofade101/video/7357934491723189547",
+ "fetched_at": "2026-11-16T15:47:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@howtofade101/video/7357934491723189547",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Have you ever delt with a client like this? Let us know 🤔 It can get ...",
+ "uploader": "howtofade101",
+ "uploader_id": "7284065217584481326",
+ "channel": "⚡️ HOWTOFADE 101 💈✨",
+ "duration": 28,
+ "upload_date": "20240415",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@howtofade101/video/7357934491723189547",
+ "view_count": 19100000,
+ "like_count": 200800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4823025,
+  "sha1": "63c2ea129921bf6903cc83bd50b0e3756b9e7043"
+ },
+ "drive_file": {
+  "id": "1Z_RW48vg0pbP3g-hGXMR4Da9jdJHmJ-g",
+  "name": "SW-0250.mp4",
+  "bytes": 4823025,
+  "link": "https://drive.google.com/file/d/1Z_RW48vg0pbP3g-hGXMR4Da9jdJHmJ-g/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1644",
+ "original_url": "https://instagram.com/reel/DYyZJVKOuHp",
+ "fetched_at": "2026-11-16T15:52:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYyZJVKOuHp",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by morgbuildz",
+ "uploader": "morgan",
+ "uploader_id": "77489297902",
+ "channel": "morgbuildz",
+ "upload_date": "20260526",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYyZJVKOuHp",
+ "like_count": 141193,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5481120,
+  "sha1": "ef907445bddf708d1db78e30db0119a1088399a5"
+ },
+ "drive_file": {
+  "id": "1t_k2vkVLfkClnUQPwMdNecHpC4FAJqQI",
+  "name": "SW-1644.mp4",
+  "bytes": 5481120,
+  "link": "https://drive.google.com/file/d/1t_k2vkVLfkClnUQPwMdNecHpC4FAJqQI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

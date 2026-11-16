@@ -1,0 +1,29 @@
+{
+ "id": "SW-0342",
+ "original_url": "https://instagram.com/reel/DJWdaZptNQQ",
+ "fetched_at": "2026-11-16T15:48:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DJWdaZptNQQ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by zoe",
+ "uploader": "ZOE | Science & Nutrition",
+ "uploader_id": "7111537081",
+ "channel": "zoe",
+ "upload_date": "20250507",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DJWdaZptNQQ",
+ "like_count": 1577,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2748408,
+  "sha1": "bb99d4bb5ab650d3627511479efc7b0d3ff516f6"
+ },
+ "drive_file": {
+  "id": "14SdRbifJugj4nUeoo_94Ieg3qnf9yJDr",
+  "name": "SW-0342.mp4",
+  "bytes": 2748408,
+  "link": "https://drive.google.com/file/d/14SdRbifJugj4nUeoo_94Ieg3qnf9yJDr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

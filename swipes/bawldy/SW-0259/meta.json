@@ -1,0 +1,11 @@
+{
+ "id": "SW-0259",
+ "original_url": "https://tiktok.com/@promoforbaddies/video/7484761970034412822",
+ "fetched_at": "2026-11-16T15:47:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@promoforbaddies/video/7484761970034412822",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [TikTok] 7484761970034412822: Your IP address is blocked from accessing this post",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7484761970034412822: Your IP address is blocked from accessing this post"
+}

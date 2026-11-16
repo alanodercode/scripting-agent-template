@@ -1,0 +1,29 @@
+{
+ "id": "SW-1108",
+ "original_url": "https://instagram.com/reel/DRAexCiEtmL",
+ "fetched_at": "2026-11-16T15:51:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DRAexCiEtmL",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by mightypursuit",
+ "uploader": "Mighty Pursuit",
+ "uploader_id": "7486552689",
+ "channel": "mightypursuit",
+ "upload_date": "20251113",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DRAexCiEtmL",
+ "like_count": 71408,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8277417,
+  "sha1": "e1aafd3b7e9bbe53e14627f8e812daad801d3b90"
+ },
+ "drive_file": {
+  "id": "1aYARZWn0K-V_yd3lWON5pTryKYj6ncMV",
+  "name": "SW-1108.mp4",
+  "bytes": 8277417,
+  "link": "https://drive.google.com/file/d/1aYARZWn0K-V_yd3lWON5pTryKYj6ncMV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

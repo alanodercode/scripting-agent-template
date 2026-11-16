@@ -1,0 +1,29 @@
+{
+ "id": "SW-2588",
+ "original_url": "https://instagram.com/reel/CtPt3g-RvPa",
+ "fetched_at": "2026-11-16T15:55:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CtPt3g-RvPa",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by postureguymike",
+ "uploader": "Michael Boshnack",
+ "uploader_id": "33032118885",
+ "channel": "postureguymike",
+ "upload_date": "20230608",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CtPt3g-RvPa",
+ "like_count": 22348,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6727406,
+  "sha1": "82af8403b55b9ceed09971194597153ea927248a"
+ },
+ "drive_file": {
+  "id": "18rQOmGZO6KwQpMmFT9pzG9IZgV6_RwVe",
+  "name": "SW-2588.mp4",
+  "bytes": 6727406,
+  "link": "https://drive.google.com/file/d/18rQOmGZO6KwQpMmFT9pzG9IZgV6_RwVe/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

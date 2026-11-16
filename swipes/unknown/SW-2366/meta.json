@@ -1,0 +1,11 @@
+{
+ "id": "SW-2366",
+ "original_url": "https://business.facebook.comand",
+ "fetched_at": "2026-11-16T15:55:05+09:00",
+ "http_status": 0,
+ "final_url": "https://business.facebook.comand/",
+ "content_type": "",
+ "ytdlp_error": "ERROR: [generic] business.facebook: Unable to download webpage: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029) (caused by SSLError('[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)')); please report this issue on  https:",
+ "library_status": "LINK_ONLY",
+ "library_note": "malformed Facebook URL"
+}

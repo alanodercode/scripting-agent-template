@@ -1,0 +1,29 @@
+{
+ "id": "SW-0080",
+ "original_url": "https://instagram.com/p/DavaMZEvKiU",
+ "fetched_at": "2026-11-16T15:47:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DavaMZEvKiU",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by elly.walton",
+ "uploader": "Elly Walton",
+ "uploader_id": "73011387655",
+ "channel": "elly.walton",
+ "upload_date": "20260713",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DavaMZEvKiU",
+ "like_count": 12480,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1864529,
+  "sha1": "e8f9c87bdc2f11825cb8bd016e5f4462fa20d4c4"
+ },
+ "drive_file": {
+  "id": "1YdTspsoYjimG7sfEyo5WnpfJzw06KXN2",
+  "name": "SW-0080.mp4",
+  "bytes": 1864529,
+  "link": "https://drive.google.com/file/d/1YdTspsoYjimG7sfEyo5WnpfJzw06KXN2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

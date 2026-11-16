@@ -1,0 +1,29 @@
+{
+ "id": "SW-0369",
+ "original_url": "https://instagram.com/reel/DXPBXFACDRE",
+ "fetched_at": "2026-11-16T15:48:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DXPBXFACDRE",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by alex_bashlaev",
+ "uploader": "Alex Bashlaev | AI Director",
+ "uploader_id": "59479833862",
+ "channel": "alex_bashlaev",
+ "upload_date": "20260417",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DXPBXFACDRE",
+ "like_count": 685707,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5383773,
+  "sha1": "dcb0027e41407a6cd3bbb1e7e6767f0096e72b20"
+ },
+ "drive_file": {
+  "id": "1hypEnhCAjUmeKqxyL0VUUrlXpUsIJ6QO",
+  "name": "SW-0369.mp4",
+  "bytes": 5383773,
+  "link": "https://drive.google.com/file/d/1hypEnhCAjUmeKqxyL0VUUrlXpUsIJ6QO/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

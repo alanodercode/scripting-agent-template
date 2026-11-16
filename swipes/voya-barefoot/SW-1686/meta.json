@@ -1,0 +1,31 @@
+{
+ "id": "SW-1686",
+ "original_url": "https://youtube.com/watch?v=FFio155APgU",
+ "fetched_at": "2026-11-16T15:53:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=FFio155APgU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Grounding Rewires Your Body in 3 Minutes with ELECTRIC Results | TUH #008",
+ "uploader": "Ultimate Human Podcast with Gary Brecka",
+ "uploader_id": "@ultimatehumanpodcast",
+ "channel": "Ultimate Human Podcast with Gary Brecka",
+ "duration": 552,
+ "upload_date": "20231109",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=FFio155APgU",
+ "view_count": 199215,
+ "like_count": 5844,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 34790845,
+  "sha1": "e9d75d4ed3e98b8ff758e599a8aba9bd5614deeb"
+ },
+ "drive_file": {
+  "id": "1oV7vVoKGdZxDJDLLXfF2PisWKWfLa7Mk",
+  "name": "SW-1686.mp4",
+  "bytes": 34790845,
+  "link": "https://drive.google.com/file/d/1oV7vVoKGdZxDJDLLXfF2PisWKWfLa7Mk/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

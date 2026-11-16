@@ -1,0 +1,29 @@
+{
+ "id": "SW-0872",
+ "original_url": "https://instagram.com/p/DJExloJAxRs",
+ "fetched_at": "2026-11-16T15:50:28+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DJExloJAxRs",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by alphainfuse",
+ "uploader": "ALPHAINFUSE",
+ "uploader_id": "71976400110",
+ "channel": "alphainfuse",
+ "upload_date": "20250430",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DJExloJAxRs",
+ "like_count": 1114,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2633544,
+  "sha1": "176995536a837bafd5085b05f359d60dabb4d2b7"
+ },
+ "drive_file": {
+  "id": "1xsxp5HCibmkZvtzuZnDmECOfSQBB3jfG",
+  "name": "SW-0872.mp4",
+  "bytes": 2633544,
+  "link": "https://drive.google.com/file/d/1xsxp5HCibmkZvtzuZnDmECOfSQBB3jfG/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

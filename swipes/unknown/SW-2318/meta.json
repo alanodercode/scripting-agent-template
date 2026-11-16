@@ -1,0 +1,19 @@
+{
+ "id": "SW-2318",
+ "original_url": "https://youtube.com/watch?v=ojvldIzbaMo",
+ "fetched_at": "2026-11-16T15:54:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=ojvldIzbaMo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Enjoy the Silence",
+ "uploader": "Depeche Mode",
+ "channel": "Depeche Mode",
+ "duration": 255,
+ "upload_date": "20160402",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ojvldIzbaMo",
+ "view_count": 125726516,
+ "like_count": 1159694,
+ "library_status": "DEAD",
+ "library_note": "ERROR: [youtube] ojvldIzbaMo: This video is not available"
+}

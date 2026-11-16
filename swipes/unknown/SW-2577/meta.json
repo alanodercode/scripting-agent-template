@@ -1,0 +1,10 @@
+{
+ "id": "SW-2577",
+ "original_url": "http://instagram.com",
+ "fetched_at": "2026-11-16T15:55:57+09:00",
+ "http_status": 500,
+ "final_url": "http://instagram.com/",
+ "content_type": "",
+ "library_status": "LINK_ONLY",
+ "library_note": "Instagram profile URL, not a single ad (no login to expand)"
+}

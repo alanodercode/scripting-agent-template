@@ -1,0 +1,20 @@
+{
+ "id": "SW-2289",
+ "original_url": "https://youtube.com/shorts/0x7ckf-ULds",
+ "fetched_at": "2026-11-16T15:54:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/0x7ckf-ULds",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Pokemonkarten fälschen (aus gutem Grund)",
+ "uploader": "alanoderso",
+ "uploader_id": "@alanoderso",
+ "channel": "alanoderso",
+ "duration": 45,
+ "upload_date": "20230731",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=0x7ckf-ULds",
+ "view_count": 1535,
+ "like_count": 69,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 0x7ckf-ULds: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

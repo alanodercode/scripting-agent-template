@@ -1,0 +1,11 @@
+{
+ "id": "SW-0659",
+ "original_url": "https://tiktok.com/music/Suspense-horror-piano-and-music-box-6817193198436255745",
+ "fetched_at": "2026-11-16T15:49:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/music/Suspense-horror-piano-and-music-box-6817193198436255745",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: No working app info is available",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: No working app info is available"
+}

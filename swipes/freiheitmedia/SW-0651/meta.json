@@ -1,0 +1,31 @@
+{
+ "id": "SW-0651",
+ "original_url": "https://tiktok.com/@sweedflow/video/7628252045866274081",
+ "fetched_at": "2026-11-16T15:49:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@sweedflow/video/7628252045866274081",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Elotrans ist da & startet direkt mit nem coolen Angebot. #isotonisch ...",
+ "uploader": "sweedflow",
+ "uploader_id": "6586681635361570822",
+ "channel": "Nadine💫 Sweedflow💫",
+ "duration": 17,
+ "upload_date": "20260413",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@sweedflow/video/7628252045866274081",
+ "view_count": 506400,
+ "like_count": 167,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2845691,
+  "sha1": "28394daea0110b236c8523d4050e21023bac7e89"
+ },
+ "drive_file": {
+  "id": "16C6z3qq8vtF2Jxp3HcdCU8e7Wynsz58S",
+  "name": "SW-0651.mp4",
+  "bytes": 2845691,
+  "link": "https://drive.google.com/file/d/16C6z3qq8vtF2Jxp3HcdCU8e7Wynsz58S/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

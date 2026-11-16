@@ -1,0 +1,29 @@
+{
+ "id": "SW-1040",
+ "original_url": "https://facebook.com/apothekengesundheitstipps/videos/393898500328163",
+ "fetched_at": "2026-11-16T15:51:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/apothekengesundheitstipps/videos/393898500328163",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Kaufe kein Kollagen, bevor du diesen Test gelesen hast",
+ "uploader": "Apotheken Gesundheitstipps",
+ "uploader_id": "61552699702067",
+ "duration": 12.445,
+ "upload_date": "20240624",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/apothekengesundheitstipps/videos/393898500328163",
+ "view_count": 5426,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3108334,
+  "sha1": "9deba69168c20bba1598ea80f69057b55d0e70d0"
+ },
+ "drive_file": {
+  "id": "1Hh7FUoiuLagxpLyAgOboq4Ac9jQzpIK-",
+  "name": "SW-1040.mp4",
+  "bytes": 3108334,
+  "link": "https://drive.google.com/file/d/1Hh7FUoiuLagxpLyAgOboq4Ac9jQzpIK-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

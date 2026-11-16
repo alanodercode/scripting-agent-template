@@ -1,0 +1,31 @@
+{
+ "id": "SW-0285",
+ "original_url": "https://youtube.com/watch?v=BI1bAM4C7ww",
+ "fetched_at": "2026-11-16T15:48:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=BI1bAM4C7ww",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Andrew Tate - Gangsta's Paradise (Official Music Video)",
+ "uploader": "Hustler's University",
+ "uploader_id": "@hustIersuni",
+ "channel": "Hustler's University",
+ "duration": 240,
+ "upload_date": "20240209",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=BI1bAM4C7ww",
+ "view_count": 995805,
+ "like_count": 11307,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 66852509,
+  "sha1": "de73d8f1a4ccdce34c7decfd67b6ed162866895b"
+ },
+ "drive_file": {
+  "id": "1HnUGS6E1B2UhYMnDqoF2oKXkacasTzlV",
+  "name": "SW-0285.mp4",
+  "bytes": 66852509,
+  "link": "https://drive.google.com/file/d/1HnUGS6E1B2UhYMnDqoF2oKXkacasTzlV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

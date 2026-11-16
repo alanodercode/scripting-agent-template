@@ -1,0 +1,31 @@
+{
+ "id": "SW-1185",
+ "original_url": "https://youtube.com/watch?v=l88M7qMkyjA",
+ "fetched_at": "2026-11-16T15:51:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=l88M7qMkyjA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Mom, Is That You? | MILF Manor | TLC",
+ "uploader": "TLC",
+ "uploader_id": "@TLC",
+ "channel": "TLC",
+ "duration": 137,
+ "upload_date": "20230117",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=l88M7qMkyjA",
+ "view_count": 886148,
+ "like_count": 3291,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 21474197,
+  "sha1": "b414662e906e96fc4af7ae55a1fa270e3b864bb1"
+ },
+ "drive_file": {
+  "id": "1wigXdQgFUGMB2mPjFqEHKdyjYS9wuy3v",
+  "name": "SW-1185.mp4",
+  "bytes": 21474197,
+  "link": "https://drive.google.com/file/d/1wigXdQgFUGMB2mPjFqEHKdyjYS9wuy3v/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

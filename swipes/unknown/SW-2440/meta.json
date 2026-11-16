@@ -1,0 +1,11 @@
+{
+ "id": "SW-2440",
+ "original_url": "https://instagram.com/p/DHOH3GqtyEE",
+ "fetched_at": "2026-11-16T15:55:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DHOH3GqtyEE",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [Instagram] DHOH288NFTE: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [Instagram] DHOH288NFTE: No video formats found!; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate i"
+}

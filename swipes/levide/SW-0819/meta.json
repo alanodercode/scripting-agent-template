@@ -1,0 +1,29 @@
+{
+ "id": "SW-0819",
+ "original_url": "https://instagram.com/reel/DZOkPfFBbf8",
+ "fetched_at": "2026-11-16T15:50:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DZOkPfFBbf8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by verum_music",
+ "uploader": "Verum | Henry Vildosola",
+ "uploader_id": "3535687284",
+ "channel": "verum_music",
+ "upload_date": "20260606",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DZOkPfFBbf8",
+ "like_count": 186394,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 27362976,
+  "sha1": "90c34eb2f5324a580bb571c631b5814437776268"
+ },
+ "drive_file": {
+  "id": "1_g7ToFndKbLHuzB8UNmDri1RrN9HeG6J",
+  "name": "SW-0819.mp4",
+  "bytes": 27362976,
+  "link": "https://drive.google.com/file/d/1_g7ToFndKbLHuzB8UNmDri1RrN9HeG6J/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

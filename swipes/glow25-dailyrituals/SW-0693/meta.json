@@ -1,0 +1,29 @@
+{
+ "id": "SW-0693",
+ "original_url": "https://instagram.com/p/DEzM0lnsnEN",
+ "fetched_at": "2026-11-16T15:49:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DEzM0lnsnEN",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by annikalauofficial",
+ "uploader": "Annika Lau",
+ "uploader_id": "7329957190",
+ "channel": "annikalauofficial",
+ "upload_date": "20250114",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DEzM0lnsnEN",
+ "like_count": 856,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1792449,
+  "sha1": "8d94525b80e81d87381e37c69a6b34cbf656a350"
+ },
+ "drive_file": {
+  "id": "1R2T41MdKdq0fFG7FKbnh3kZrLLusTkJ0",
+  "name": "SW-0693.mp4",
+  "bytes": 1792449,
+  "link": "https://drive.google.com/file/d/1R2T41MdKdq0fFG7FKbnh3kZrLLusTkJ0/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

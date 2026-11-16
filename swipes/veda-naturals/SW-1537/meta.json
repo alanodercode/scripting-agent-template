@@ -1,0 +1,29 @@
+{
+ "id": "SW-1537",
+ "original_url": "https://instagram.com/p/C42fvGXAlA8",
+ "fetched_at": "2026-11-16T15:52:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/C42fvGXAlA8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by veda.naturals",
+ "uploader": "Veda Naturals® Ayurvedic Supplements",
+ "uploader_id": "47558428917",
+ "channel": "veda.naturals",
+ "upload_date": "20240323",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/C42fvGXAlA8",
+ "like_count": 949,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11940215,
+  "sha1": "78a5d6fb875be333f373151a5096a27a6227fe71"
+ },
+ "drive_file": {
+  "id": "1if6XuVHbdayR5ZWMI4YPb39m6bEVhe73",
+  "name": "SW-1537.mp4",
+  "bytes": 11940215,
+  "link": "https://drive.google.com/file/d/1if6XuVHbdayR5ZWMI4YPb39m6bEVhe73/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

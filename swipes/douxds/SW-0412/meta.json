@@ -1,0 +1,29 @@
+{
+ "id": "SW-0412",
+ "original_url": "https://instagram.com/reel/DNb2skUK2Rh",
+ "fetched_at": "2026-11-16T15:48:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DNb2skUK2Rh",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by lucamaxiim",
+ "uploader": "Luca Maxim",
+ "uploader_id": "3500691468",
+ "channel": "lucamaxiim",
+ "upload_date": "20250817",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DNb2skUK2Rh",
+ "like_count": 9670,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 834750,
+  "sha1": "3c1420c4180286a74c5175b2c43ca71abe27b511"
+ },
+ "drive_file": {
+  "id": "1U7jeuUEH3DIqN3HLmt7GylOB2usnDN_Q",
+  "name": "SW-0412.mp4",
+  "bytes": 834750,
+  "link": "https://drive.google.com/file/d/1U7jeuUEH3DIqN3HLmt7GylOB2usnDN_Q/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

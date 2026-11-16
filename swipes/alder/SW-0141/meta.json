@@ -1,0 +1,29 @@
+{
+ "id": "SW-0141",
+ "original_url": "https://instagram.com/p/DKujZoKAdqj",
+ "fetched_at": "2026-11-16T15:47:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DKujZoKAdqj",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by luckyfours",
+ "uploader": "LUCKY FOURS®",
+ "uploader_id": "56787927089",
+ "channel": "luckyfours",
+ "upload_date": "20250610",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DKujZoKAdqj",
+ "like_count": 159799,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 417820,
+  "sha1": "98066fd8d3be359331fd9ab5506f5aeb32c1f8fc"
+ },
+ "drive_file": {
+  "id": "1D3sU2FRmLguU9FMS7dG3SUkbbsmga3hd",
+  "name": "SW-0141.mp4",
+  "bytes": 417820,
+  "link": "https://drive.google.com/file/d/1D3sU2FRmLguU9FMS7dG3SUkbbsmga3hd/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

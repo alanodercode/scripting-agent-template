@@ -1,0 +1,20 @@
+{
+ "id": "SW-2277",
+ "original_url": "https://youtube.com/watch?v=VwSfZPFeLco",
+ "fetched_at": "2026-11-16T15:54:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=VwSfZPFeLco",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Der Penny-Markt auf der Reeperbahn: Neues vom Kult-Discounter (1) | SPIEGEL TV",
+ "uploader": "DER SPIEGEL",
+ "uploader_id": "@derspiegel",
+ "channel": "DER SPIEGEL",
+ "duration": 2723,
+ "upload_date": "20211201",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=VwSfZPFeLco",
+ "view_count": 5829843,
+ "like_count": 103956,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] VwSfZPFeLco: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

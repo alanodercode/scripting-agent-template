@@ -1,0 +1,29 @@
+{
+ "id": "SW-2492",
+ "original_url": "https://instagram.com/p/DQu75PkgErE",
+ "fetched_at": "2026-11-16T15:55:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQu75PkgErE",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by livewellgood.co",
+ "uploader": "",
+ "uploader_id": "68649110270",
+ "channel": "livewellgood.co",
+ "upload_date": "20251106",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQu75PkgErE",
+ "like_count": 2606,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1711283,
+  "sha1": "8a24484c8ad439f70d8cdb3ae4b5e6774cd09ef7"
+ },
+ "drive_file": {
+  "id": "1R1cLbOERRUz4W1mErnwK8RLBSzaQRXQ_",
+  "name": "SW-2492.mp4",
+  "bytes": 1711283,
+  "link": "https://drive.google.com/file/d/1R1cLbOERRUz4W1mErnwK8RLBSzaQRXQ_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

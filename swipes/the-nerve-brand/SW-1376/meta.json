@@ -1,0 +1,29 @@
+{
+ "id": "SW-1376",
+ "original_url": "https://facebook.com/100088425910904/videos/671901122101924?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/100088425910904/videos/671901122101924?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Take back your life and start living pain-free.",
+ "uploader": "Mama Bear Oasis",
+ "uploader_id": "100088425910904",
+ "duration": 101.56,
+ "upload_date": "20250316",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/100088425910904/videos/671901122101924?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "view_count": 325595,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 47273482,
+  "sha1": "0d6e3ee6248d08a427caa1fa4e71527e727d1247"
+ },
+ "drive_file": {
+  "id": "1VnUgMg3Sctu-A5tmAk-joQGktBX_REvk",
+  "name": "SW-1376.mp4",
+  "bytes": 47273482,
+  "link": "https://drive.google.com/file/d/1VnUgMg3Sctu-A5tmAk-joQGktBX_REvk/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

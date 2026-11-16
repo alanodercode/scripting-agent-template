@@ -1,0 +1,31 @@
+{
+ "id": "SW-0951",
+ "original_url": "https://youtube.com/shorts/b49CH4IDh78",
+ "fetched_at": "2026-11-16T15:50:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/b49CH4IDh78",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Motion of the menisci, anterior and posterior cruciate ligaments of the knee.",
+ "uploader": "Anatomy Standard",
+ "uploader_id": "@anatomystandard",
+ "channel": "Anatomy Standard",
+ "duration": 12,
+ "upload_date": "20231025",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=b49CH4IDh78",
+ "view_count": 6725193,
+ "like_count": 111673,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 214474,
+  "sha1": "524842f4dc6742b6295a988dc9dd15cd60609d44"
+ },
+ "drive_file": {
+  "id": "17r4MWKnFs1QACGpMD4-fN04lfBBArpwH",
+  "name": "SW-0951.mp4",
+  "bytes": 214474,
+  "link": "https://drive.google.com/file/d/17r4MWKnFs1QACGpMD4-fN04lfBBArpwH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

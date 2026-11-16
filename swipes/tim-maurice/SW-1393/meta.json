@@ -1,0 +1,29 @@
+{
+ "id": "SW-1393",
+ "original_url": "https://instagram.com/reel/DPWMNhIDjZ_",
+ "fetched_at": "2026-11-16T15:52:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DPWMNhIDjZ_",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by nomadatoast",
+ "uploader": "Jo Mendes",
+ "uploader_id": "61142553174",
+ "channel": "nomadatoast",
+ "upload_date": "20251003",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DPWMNhIDjZ_",
+ "like_count": 14914,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6632750,
+  "sha1": "7422f213c03380223dfd1031ec865b5214c50536"
+ },
+ "drive_file": {
+  "id": "1dnavCdRbA6QCiWOp9wVxnWQnrNNKvaie",
+  "name": "SW-1393.mp4",
+  "bytes": 6632750,
+  "link": "https://drive.google.com/file/d/1dnavCdRbA6QCiWOp9wVxnWQnrNNKvaie/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

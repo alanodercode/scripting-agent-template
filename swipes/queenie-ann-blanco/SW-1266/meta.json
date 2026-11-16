@@ -1,0 +1,29 @@
+{
+ "id": "SW-1266",
+ "original_url": "https://instagram.com/reel/DT4wqh-Dyr_",
+ "fetched_at": "2026-11-16T15:51:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DT4wqh-Dyr_",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by artem.novitckii",
+ "uploader": "artem novitckii",
+ "uploader_id": "47640533743",
+ "channel": "artem.novitckii",
+ "upload_date": "20260124",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DT4wqh-Dyr_",
+ "like_count": 3469,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1763922,
+  "sha1": "8d83e65b581d0cc8e66693d0e902f9b3f87c212c"
+ },
+ "drive_file": {
+  "id": "1Yg4uweM9EyJvu-3eIDrrE4zTHY3ZCaA2",
+  "name": "SW-1266.mp4",
+  "bytes": 1763922,
+  "link": "https://drive.google.com/file/d/1Yg4uweM9EyJvu-3eIDrrE4zTHY3ZCaA2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

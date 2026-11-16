@@ -1,0 +1,11 @@
+{
+ "id": "SW-1397",
+ "original_url": "https://facebook.com/winpropet/posts/pfbid03Y3Q5Qz9WxieL6WZXCSb1icD2RWWysYqN35rVTKFb2xuTrsNLZmJNCongnkfZf23l",
+ "fetched_at": "2026-11-16T15:52:20+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/winpropet/posts/pfbid03Y3Q5Qz9WxieL6WZXCSb1icD2RWWysYqN35rVTKFb2xuTrsNLZmJNCongnkfZf23l",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [facebook] pfbid03Y3Q5Qz9WxieL6WZXCSb1icD2RWWysYqN35rVTKFb2xuTrsNLZmJNCongnkfZf23l: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [facebook] pfbid03Y3Q5Qz9WxieL6WZXCSb1icD2RWWysYqN35rVTKFb2xuTrsNLZmJNCongnkfZf23l: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTT"
+}

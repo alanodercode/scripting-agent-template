@@ -1,0 +1,29 @@
+{
+ "id": "SW-0105",
+ "original_url": "https://instagram.com/reel/DbLkhzCtIDA",
+ "fetched_at": "2026-11-16T15:47:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbLkhzCtIDA",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by walterweber.de",
+ "uploader": "Walter Weber",
+ "uploader_id": "4526064536",
+ "channel": "walterweber.de",
+ "upload_date": "20260724",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbLkhzCtIDA",
+ "like_count": 824,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2718640,
+  "sha1": "7a873a586bd73dd1e2694e0919d61b4dedb93258"
+ },
+ "drive_file": {
+  "id": "1Oc1RMZ1R1vIeDfJ4AURXjseuYTlr4A-o",
+  "name": "SW-0105.mp4",
+  "bytes": 2718640,
+  "link": "https://drive.google.com/file/d/1Oc1RMZ1R1vIeDfJ4AURXjseuYTlr4A-o/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

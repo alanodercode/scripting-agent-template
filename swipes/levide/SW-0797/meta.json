@@ -1,0 +1,29 @@
+{
+ "id": "SW-0797",
+ "original_url": "https://instagram.com/reel/DUqp37-jIJ8",
+ "fetched_at": "2026-11-16T15:50:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DUqp37-jIJ8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by neurogena.us",
+ "uploader": "Daily Back Pain Tips",
+ "uploader_id": "63567140356",
+ "channel": "neurogena.us",
+ "upload_date": "20260212",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DUqp37-jIJ8",
+ "like_count": 16844,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3754844,
+  "sha1": "89a0c893334af15fed7e03184052c055ff0836fc"
+ },
+ "drive_file": {
+  "id": "1R5njwRdDS0GsBHuvvEk8S_zA6EIx9lAL",
+  "name": "SW-0797.mp4",
+  "bytes": 3754844,
+  "link": "https://drive.google.com/file/d/1R5njwRdDS0GsBHuvvEk8S_zA6EIx9lAL/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

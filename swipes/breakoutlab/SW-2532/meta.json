@@ -1,0 +1,15 @@
+{
+ "id": "SW-2532",
+ "original_url": "https://drive.google.com/file/d/1BgbNz-MzfV1kbWJg35Ki_rokAQopqcZq/view",
+ "fetched_at": "2026-11-16T15:55:44+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/file/d/1BgbNz-MzfV1kbWJg35Ki_rokAQopqcZq/view",
+ "content_type": "text/html; charset=utf-8",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 135837505,
+  "sha1": "d73e4eed01fda345412211af5f639eef765d673e"
+ },
+ "library_status": "LINK_ONLY",
+ "library_note": "downloaded locally but not uploaded (over 100MB UploadFile limit)"
+}

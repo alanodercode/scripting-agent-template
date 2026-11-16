@@ -1,0 +1,29 @@
+{
+ "id": "SW-0783",
+ "original_url": "https://instagram.com/p/DDbVHD-sHxq",
+ "fetched_at": "2026-11-16T15:50:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DDbVHD-sHxq",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by flowpouches",
+ "uploader": "Flow Pouch",
+ "uploader_id": "69562930385",
+ "channel": "flowpouches",
+ "upload_date": "20241211",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DDbVHD-sHxq",
+ "like_count": 49775,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1161187,
+  "sha1": "edf38ea90d026d1cc143ca714291ecf2648be0d4"
+ },
+ "drive_file": {
+  "id": "1CZg-v9OtoXQcrOZs6UlNw5O6QM7ZVpwx",
+  "name": "SW-0783.mp4",
+  "bytes": 1161187,
+  "link": "https://drive.google.com/file/d/1CZg-v9OtoXQcrOZs6UlNw5O6QM7ZVpwx/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

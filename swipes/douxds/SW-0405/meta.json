@@ -1,0 +1,31 @@
+{
+ "id": "SW-0405",
+ "original_url": "https://youtube.com/watch?v=UB0pe6GOf0E",
+ "fetched_at": "2026-11-16T15:48:28+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=UB0pe6GOf0E",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Kevlaxer / Team :^) vs. mikejonesmayn ║ 64STEL-FINALE ║ TNM Rap Battle S4 ║ prod. by Pacific",
+ "uploader": "TNM Rap Battle Turnier",
+ "uploader_id": "@TNMBattlechannel",
+ "channel": "TNM Rap Battle Turnier",
+ "duration": 154,
+ "upload_date": "20201223",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=UB0pe6GOf0E",
+ "view_count": 27740,
+ "like_count": 553,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 67426862,
+  "sha1": "e08c42684a7bc87627e9000b81ac90c5dc31e5c0"
+ },
+ "drive_file": {
+  "id": "1QsNfBg_AeZtv9LUcGZMFR3IcyoF3wzV3",
+  "name": "SW-0405.mp4",
+  "bytes": 67426862,
+  "link": "https://drive.google.com/file/d/1QsNfBg_AeZtv9LUcGZMFR3IcyoF3wzV3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

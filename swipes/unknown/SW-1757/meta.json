@@ -1,0 +1,20 @@
+{
+ "id": "SW-1757",
+ "original_url": "https://youtube.com/watch?v=1GKjilVJuf8",
+ "fetched_at": "2026-11-16T15:53:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=1GKjilVJuf8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "SOUND EFFECT - LOVE MOMENT",
+ "uploader": "Taparan",
+ "uploader_id": "@TaparanChannel",
+ "channel": "Taparan",
+ "duration": 24,
+ "upload_date": "20170530",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=1GKjilVJuf8",
+ "view_count": 5448395,
+ "like_count": 76780,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 1GKjilVJuf8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

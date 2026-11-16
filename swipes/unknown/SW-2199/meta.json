@@ -1,0 +1,20 @@
+{
+ "id": "SW-2199",
+ "original_url": "https://youtube.com/watch?v=vdc_dZgSubk",
+ "fetched_at": "2026-11-16T15:53:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=vdc_dZgSubk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Walmart Self Checkout",
+ "uploader": "Rocky the Self-Checkout Fan 47",
+ "uploader_id": "@rockytheself-checkoutfan4755",
+ "channel": "Rocky the Self-Checkout Fan 47",
+ "duration": 80,
+ "upload_date": "20220417",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=vdc_dZgSubk",
+ "view_count": 103859,
+ "like_count": 260,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] vdc_dZgSubk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

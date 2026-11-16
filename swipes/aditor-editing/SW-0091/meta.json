@@ -1,0 +1,29 @@
+{
+ "id": "SW-0091",
+ "original_url": "https://instagram.com/reel/DIKpa3_JmFV",
+ "fetched_at": "2026-11-16T15:47:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DIKpa3_JmFV",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by realrileybrown",
+ "uploader": "Riley Brown",
+ "uploader_id": "44218254224",
+ "channel": "realrileybrown",
+ "upload_date": "20250408",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DIKpa3_JmFV",
+ "like_count": 4611,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2693390,
+  "sha1": "52754a4408257fd4a510041a0ef52dfea8cb41b5"
+ },
+ "drive_file": {
+  "id": "1-COwK-Bw8TFem3uCyLwYGtgpL2X9F8Rd",
+  "name": "SW-0091.mp4",
+  "bytes": 2693390,
+  "link": "https://drive.google.com/file/d/1-COwK-Bw8TFem3uCyLwYGtgpL2X9F8Rd/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

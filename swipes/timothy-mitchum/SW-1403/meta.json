@@ -1,0 +1,29 @@
+{
+ "id": "SW-1403",
+ "original_url": "https://instagram.com/p/DFxvlKngdDV",
+ "fetched_at": "2026-11-16T15:52:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DFxvlKngdDV",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by emuaid",
+ "uploader": "EMUAID® | Ointment & Skincare",
+ "uploader_id": "4170967100",
+ "channel": "emuaid",
+ "upload_date": "20250207",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DFxvlKngdDV",
+ "like_count": 4224,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5345291,
+  "sha1": "e54a51ed8cdce75480eea4d94503fc49e039344d"
+ },
+ "drive_file": {
+  "id": "1mBl05wMkN3e6xwFOeU8ijKfUZ87LzWBe",
+  "name": "SW-1403.mp4",
+  "bytes": 5345291,
+  "link": "https://drive.google.com/file/d/1mBl05wMkN3e6xwFOeU8ijKfUZ87LzWBe/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

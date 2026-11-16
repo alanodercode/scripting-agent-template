@@ -1,0 +1,31 @@
+{
+ "id": "SW-0442",
+ "original_url": "https://youtube.com/shorts/JLB16S9luYQ",
+ "fetched_at": "2026-11-16T15:48:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/JLB16S9luYQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Mastering Your Maintenance Calories 🍽️🔥",
+ "uploader": "Daily Fitness",
+ "uploader_id": "@DailyFitness_Shorts",
+ "channel": "Daily Fitness",
+ "duration": 38,
+ "upload_date": "20240803",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=JLB16S9luYQ",
+ "view_count": 25432,
+ "like_count": 329,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1146047,
+  "sha1": "586bcfc239acb059ba4c04189f30cdadfe21ab32"
+ },
+ "drive_file": {
+  "id": "1l4ezAErWQUc4FQFN_P93mKsF_g1EEZ2b",
+  "name": "SW-0442.mp4",
+  "bytes": 1146047,
+  "link": "https://drive.google.com/file/d/1l4ezAErWQUc4FQFN_P93mKsF_g1EEZ2b/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

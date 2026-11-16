@@ -1,0 +1,20 @@
+{
+ "id": "SW-0636",
+ "original_url": "https://tiktok.com/@d3noo/video/7608015145838628128",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@d3noo/video/7608015145838628128",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Wie viel Haare mir da noch rausfallen 😅 bin froh diese Phase endlich ...",
+ "uploader": "d3noo",
+ "uploader_id": "6579474446435844102",
+ "channel": "deniz | Edi‘z mommy👶🏻",
+ "duration": 43,
+ "upload_date": "20260218",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@d3noo/video/7608015145838628128",
+ "view_count": 260300,
+ "like_count": 253,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7608015145838628128: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

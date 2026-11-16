@@ -1,0 +1,20 @@
+{
+ "id": "SW-1799",
+ "original_url": "https://youtube.com/watch?v=mytQ149f9J4",
+ "fetched_at": "2026-11-16T15:53:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=mytQ149f9J4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "That's rough buddy 😕",
+ "uploader": "Ice_Emperor_Zane",
+ "uploader_id": "@Ice_Emperor_Zane",
+ "channel": "Ice_Emperor_Zane",
+ "duration": 6,
+ "upload_date": "20240610",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=mytQ149f9J4",
+ "view_count": 1232,
+ "like_count": 62,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] mytQ149f9J4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

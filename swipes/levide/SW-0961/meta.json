@@ -1,0 +1,30 @@
+{
+ "id": "SW-0961",
+ "original_url": "https://youtube.com/watch?v=7yoNI5Wu52U",
+ "fetched_at": "2026-11-16T15:50:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=7yoNI5Wu52U",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Emotional",
+ "uploader": "Sallandu",
+ "channel": "Sallandu",
+ "duration": 164,
+ "upload_date": "20260522",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=7yoNI5Wu52U",
+ "view_count": 78,
+ "like_count": 4,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4409241,
+  "sha1": "1b8b32c4d4b236fba691ecf75bf03570c9a6cb4c"
+ },
+ "drive_file": {
+  "id": "1Uv82VgLTXwH9Gus2Kp_yjMKW0lNNwa9i",
+  "name": "SW-0961.mp4",
+  "bytes": 4409241,
+  "link": "https://drive.google.com/file/d/1Uv82VgLTXwH9Gus2Kp_yjMKW0lNNwa9i/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

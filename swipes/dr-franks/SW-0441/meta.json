@@ -1,0 +1,31 @@
+{
+ "id": "SW-0441",
+ "original_url": "https://youtube.com/shorts/71AgwH_rPGE",
+ "fetched_at": "2026-11-16T15:48:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/71AgwH_rPGE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Are you scared of 💉?",
+ "uploader": "Precision Care Medical & Sports Performance",
+ "uploader_id": "@precisioncaremedical",
+ "channel": "Precision Care Medical & Sports Performance",
+ "duration": 29,
+ "upload_date": "20230113",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=71AgwH_rPGE",
+ "view_count": 523733,
+ "like_count": 2283,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1097562,
+  "sha1": "a29d1bb57f06b1bf6ae0dafa0dc45972f2f4e718"
+ },
+ "drive_file": {
+  "id": "14q7IOly5KDcmYxZX9af16SfRyzFhM753",
+  "name": "SW-0441.mp4",
+  "bytes": 1097562,
+  "link": "https://drive.google.com/file/d/14q7IOly5KDcmYxZX9af16SfRyzFhM753/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0217",
+ "original_url": "https://instagram.com/p/DCQpX-SA-xn",
+ "fetched_at": "2026-11-16T15:47:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DCQpX-SA-xn",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by boldelife",
+ "uploader": "BOLDE BOTTLE",
+ "uploader_id": "12621724236",
+ "channel": "boldelife",
+ "upload_date": "20241112",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DCQpX-SA-xn",
+ "like_count": 25427,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 43078413,
+  "sha1": "795f69a736829cc949f5018ff0d9555964504937"
+ },
+ "drive_file": {
+  "id": "1GyBlNQCZ9QW_ZGl86KMup3FbGeCxMQDs",
+  "name": "SW-0217.mp4",
+  "bytes": 43078413,
+  "link": "https://drive.google.com/file/d/1GyBlNQCZ9QW_ZGl86KMup3FbGeCxMQDs/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

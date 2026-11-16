@@ -1,0 +1,29 @@
+{
+ "id": "SW-1459",
+ "original_url": "https://instagram.com/reel/DXovYK6iIpy",
+ "fetched_at": "2026-11-16T15:52:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DXovYK6iIpy",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by iambenhollingworth",
+ "uploader": "Ben Hollingworth",
+ "uploader_id": "63074976580",
+ "channel": "iambenhollingworth",
+ "upload_date": "20260427",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DXovYK6iIpy",
+ "like_count": 64943,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 823568,
+  "sha1": "6138bb04b8533e1f6daa0ef6d7688b431bc70dc1"
+ },
+ "drive_file": {
+  "id": "1TtsTt0hfZEjGJWdVBnKIE4dHbWJSrUPd",
+  "name": "SW-1459.mp4",
+  "bytes": 823568,
+  "link": "https://drive.google.com/file/d/1TtsTt0hfZEjGJWdVBnKIE4dHbWJSrUPd/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

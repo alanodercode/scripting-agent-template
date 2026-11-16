@@ -1,0 +1,31 @@
+{
+ "id": "SW-0950",
+ "original_url": "https://youtube.com/shorts/Zhqa1d9c0sk",
+ "fetched_at": "2026-11-16T15:50:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/Zhqa1d9c0sk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "POV: U finally stand up after sitting on toilet for hours #shorts",
+ "uploader": "Morfie",
+ "uploader_id": "@Morfie_",
+ "channel": "Morfie",
+ "duration": 9,
+ "upload_date": "20221203",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Zhqa1d9c0sk",
+ "view_count": 1863,
+ "like_count": 23,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 223417,
+  "sha1": "ecc2bb6a00e3c289b6b5c7ec966e81a2c00ed262"
+ },
+ "drive_file": {
+  "id": "1B8oVrSFtC-WnjjOQLOqajp5Ts_G2qBsJ",
+  "name": "SW-0950.mp4",
+  "bytes": 223417,
+  "link": "https://drive.google.com/file/d/1B8oVrSFtC-WnjjOQLOqajp5Ts_G2qBsJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

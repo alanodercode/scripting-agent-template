@@ -1,0 +1,31 @@
+{
+ "id": "SW-0290",
+ "original_url": "https://youtube.com/watch?v=Q3mm5RvNsPQ",
+ "fetched_at": "2026-11-16T15:48:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Q3mm5RvNsPQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ride the Rush - Instrumental version - Ikoliks (Rock Folk)",
+ "uploader": "Unbound Harmonies",
+ "uploader_id": "@UnboundHarmonies",
+ "channel": "Unbound Harmonies",
+ "duration": 151,
+ "upload_date": "20250802",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Q3mm5RvNsPQ",
+ "view_count": 376,
+ "like_count": 3,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3262231,
+  "sha1": "ea7d1e508c5c62e8fb6fa33562b2265fef4df417"
+ },
+ "drive_file": {
+  "id": "1P8wDCmpMszPYNm4t38uYSB6unBaKsNtR",
+  "name": "SW-0290.mp4",
+  "bytes": 3262231,
+  "link": "https://drive.google.com/file/d/1P8wDCmpMszPYNm4t38uYSB6unBaKsNtR/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

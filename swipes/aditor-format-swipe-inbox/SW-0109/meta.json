@@ -1,0 +1,29 @@
+{
+ "id": "SW-0109",
+ "original_url": "https://instagram.com/reel/DbbKT76oEmv",
+ "fetched_at": "2026-11-16T15:47:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbbKT76oEmv",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by personalbrandtips",
+ "uploader": "Zach Rance | Content Strategy & Personal Branding",
+ "uploader_id": "75018076240",
+ "channel": "personalbrandtips",
+ "upload_date": "20260730",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbbKT76oEmv",
+ "like_count": 39,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4674542,
+  "sha1": "e028b0a1e52ea80c35cfac622b635e19d3e6870a"
+ },
+ "drive_file": {
+  "id": "1qRSBjqdw-rexz9jJSwpvRBoh6h8PsPas",
+  "name": "SW-0109.mp4",
+  "bytes": 4674542,
+  "link": "https://drive.google.com/file/d/1qRSBjqdw-rexz9jJSwpvRBoh6h8PsPas/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

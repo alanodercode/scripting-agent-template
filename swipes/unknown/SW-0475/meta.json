@@ -1,0 +1,10 @@
+{
+ "id": "SW-0475",
+ "original_url": "https://drive.google.com/file/d/1N2ySWZhun2Uh_RjJB1Hqjo2pCfIUMqve",
+ "fetched_at": "2026-11-16T15:49:09+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/file/d/1N2ySWZhun2Uh_RjJB1Hqjo2pCfIUMqve/edit",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "Drive download failed (curl 0)"
+}

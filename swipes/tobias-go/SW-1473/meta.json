@@ -1,0 +1,29 @@
+{
+ "id": "SW-1473",
+ "original_url": "https://instagram.com/reel/Dav_7n1uxFf",
+ "fetched_at": "2026-11-16T15:52:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Dav_7n1uxFf",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by socialtypro",
+ "uploader": "Austin Armstrong",
+ "uploader_id": "8702285404",
+ "channel": "socialtypro",
+ "upload_date": "20260713",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Dav_7n1uxFf",
+ "like_count": 30,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4467763,
+  "sha1": "ec944925457d653fae23496be0094aa2f3415aad"
+ },
+ "drive_file": {
+  "id": "1pPPNpDHIpNcpl3tu71ni-pBdfdsJ6Oj2",
+  "name": "SW-1473.mp4",
+  "bytes": 4467763,
+  "link": "https://drive.google.com/file/d/1pPPNpDHIpNcpl3tu71ni-pBdfdsJ6Oj2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

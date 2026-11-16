@@ -1,0 +1,11 @@
+{
+ "id": "SW-1697",
+ "original_url": "https://instagram.com/stories/direct/3562838042433671381_4170967100",
+ "fetched_at": "2026-11-16T15:53:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fstories%2Fdirect%2F3562838042433671381_4170967100%3F__coig_login%3D1",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [instagram:story] 3562838042433671381: This content is unreachable. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [instagram:story] 3562838042433671381: This content is unreachable. Use --cookies-from-browser or --cookies for the authentication. S"
+}

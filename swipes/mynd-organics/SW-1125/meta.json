@@ -1,0 +1,31 @@
+{
+ "id": "SW-1125",
+ "original_url": "https://tiktok.com/@jackskytxzg/video/7625094044636417310",
+ "fetched_at": "2026-11-16T15:51:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@jackskytxzg/video/7625094044636417310",
+ "content_type": "text/html; charset=utf-8",
+ "title": "That’s why they said don’t operate heavy machinery😭💀 #tiktokshopfinds...",
+ "uploader": "jackskytxzg",
+ "uploader_id": "7422957979136328747",
+ "channel": "Jack Sky",
+ "duration": 57,
+ "upload_date": "20260405",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@jackskytxzg/video/7625094044636417310",
+ "view_count": 1400000,
+ "like_count": 42400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11005300,
+  "sha1": "692e911c88b03d9c4c752f5cdedfdf019cea4917"
+ },
+ "drive_file": {
+  "id": "1JSBXcNH2BJfz2-coWeQTbwu-0isjXu1A",
+  "name": "SW-1125.mp4",
+  "bytes": 11005300,
+  "link": "https://drive.google.com/file/d/1JSBXcNH2BJfz2-coWeQTbwu-0isjXu1A/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

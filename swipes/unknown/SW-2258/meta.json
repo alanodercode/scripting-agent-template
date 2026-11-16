@@ -1,0 +1,20 @@
+{
+ "id": "SW-2258",
+ "original_url": "https://youtube.com/watch?v=iBH6zHxjKSI",
+ "fetched_at": "2026-11-16T15:54:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=iBH6zHxjKSI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "12 Kleidungsstücke, 11 Outfits: Old Money Style | Stylingtipps für Männer",
+ "uploader": "Der Stilberater | Justus Hansen",
+ "uploader_id": "@derstilberater",
+ "channel": "Der Stilberater | Justus Hansen",
+ "duration": 769,
+ "upload_date": "20230820",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=iBH6zHxjKSI",
+ "view_count": 221106,
+ "like_count": 10037,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] iBH6zHxjKSI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

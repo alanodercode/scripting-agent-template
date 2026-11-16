@@ -1,0 +1,29 @@
+{
+ "id": "SW-1324",
+ "original_url": "https://instagram.com/reel/DTq0WTNksoP",
+ "fetched_at": "2026-11-16T15:52:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DTq0WTNksoP",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by grannyspills",
+ "uploader": "Granny Spills 💗",
+ "uploader_id": "75884123210",
+ "channel": "grannyspills",
+ "upload_date": "20260118",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DTq0WTNksoP",
+ "like_count": 53684,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2561629,
+  "sha1": "4cf0b7d7187ea7cd12a2b6c9d74428a7570ec5ef"
+ },
+ "drive_file": {
+  "id": "1O4Cjk4AFu1DZnebkhHTGPtYd167Ckff2",
+  "name": "SW-1324.mp4",
+  "bytes": 2561629,
+  "link": "https://drive.google.com/file/d/1O4Cjk4AFu1DZnebkhHTGPtYd167Ckff2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0977",
+ "original_url": "https://instagram.com/reel/DNL-AzDMz3F",
+ "fetched_at": "2026-11-16T15:50:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DNL-AzDMz3F",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by levidecupp",
+ "uploader": "LEVIDE Cupp",
+ "uploader_id": "49122351055",
+ "channel": "levidecupp",
+ "upload_date": "20250810",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DNL-AzDMz3F",
+ "like_count": 299,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7691814,
+  "sha1": "b40ca674d420753f67ec551570ea715932c9e56a"
+ },
+ "drive_file": {
+  "id": "1_eCdtQuavcogOaNVPBE7YI31pNko-nCM",
+  "name": "SW-0977.mp4",
+  "bytes": 7691814,
+  "link": "https://drive.google.com/file/d/1_eCdtQuavcogOaNVPBE7YI31pNko-nCM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0276",
+ "original_url": "https://youtube.com/shorts/fdD99T_XHJs",
+ "fetched_at": "2026-11-16T15:47:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/fdD99T_XHJs",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Clogged Sink DIY | Easy Hair Removal! #diy #plumber #bathroom #clogged #sink",
+ "uploader": "Dave Doc DIY",
+ "uploader_id": "@DaveDocDIY",
+ "channel": "Dave Doc DIY",
+ "duration": 17,
+ "upload_date": "20230413",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=fdD99T_XHJs",
+ "view_count": 305699,
+ "like_count": 2362,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2186790,
+  "sha1": "207e01183590cd2f094f9b724d1baa79fa4e476c"
+ },
+ "drive_file": {
+  "id": "1axSUYtRXN-kSpRQudorM4iPjMiShuXEr",
+  "name": "SW-0276.mp4",
+  "bytes": 2186790,
+  "link": "https://drive.google.com/file/d/1axSUYtRXN-kSpRQudorM4iPjMiShuXEr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

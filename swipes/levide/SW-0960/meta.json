@@ -1,0 +1,31 @@
+{
+ "id": "SW-0960",
+ "original_url": "https://youtube.com/watch?v=7Tw9ftq4osw",
+ "fetched_at": "2026-11-16T15:50:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=7Tw9ftq4osw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "AGST - Envy (Royalty Free Music)",
+ "uploader": "Epidemic Arcade",
+ "uploader_id": "@EpidemicArcade",
+ "channel": "Epidemic Arcade",
+ "duration": 158,
+ "upload_date": "20221126",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=7Tw9ftq4osw",
+ "view_count": 60503,
+ "like_count": 774,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4573173,
+  "sha1": "c7ad49ddabb1dd134af17bf09119e1cb243020db"
+ },
+ "drive_file": {
+  "id": "10f3Qv95azveoZx4yN8UREQM2oH_21_oU",
+  "name": "SW-0960.mp4",
+  "bytes": 4573173,
+  "link": "https://drive.google.com/file/d/10f3Qv95azveoZx4yN8UREQM2oH_21_oU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

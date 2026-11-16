@@ -1,0 +1,31 @@
+{
+ "id": "SW-2590",
+ "original_url": "https://tiktok.com/@jeremyethier/video/7237925888854101254",
+ "fetched_at": "2026-11-16T15:56:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@jeremyethier/video/7237925888854101254",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Here’s the perfect 5 minute posture routine. “Bad posture” isn’t some...",
+ "uploader": "jeremyethier",
+ "uploader_id": "6993057479630619653",
+ "channel": "jeremyethier",
+ "duration": 51,
+ "upload_date": "20230527",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@jeremyethier/video/7237925888854101254",
+ "view_count": 34000000,
+ "like_count": 2300000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3344366,
+  "sha1": "63e54093f995bcec999c60717a9d20e4606f0b01"
+ },
+ "drive_file": {
+  "id": "1ZOznl4DlKFkpwxxhly4hPdaBrljd5Zeh",
+  "name": "SW-2590.mp4",
+  "bytes": 3344366,
+  "link": "https://drive.google.com/file/d/1ZOznl4DlKFkpwxxhly4hPdaBrljd5Zeh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0635",
+ "original_url": "https://tiktok.com/@beautytalkmitanna/video/7621452659815402784",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@beautytalkmitanna/video/7621452659815402784",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#kbeautyproducts #rossmann #koreanskincareroutine #skincarekit #isana ",
+ "uploader": "beautytalkmitanna",
+ "uploader_id": "6611904400331177989",
+ "channel": "AnnaBeautyMaus",
+ "duration": 28,
+ "upload_date": "20260326",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@beautytalkmitanna/video/7621452659815402784",
+ "view_count": 508900,
+ "like_count": 5758,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1907006,
+  "sha1": "f16fb65b804e6b02c6eb391846b02c14fc593747"
+ },
+ "drive_file": {
+  "id": "1wC4cqV91iGZctCrkzP_vP_IoPP3ySXgM",
+  "name": "SW-0635.mp4",
+  "bytes": 1907006,
+  "link": "https://drive.google.com/file/d/1wC4cqV91iGZctCrkzP_vP_IoPP3ySXgM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

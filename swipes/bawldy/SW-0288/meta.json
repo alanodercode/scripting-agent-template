@@ -1,0 +1,31 @@
+{
+ "id": "SW-0288",
+ "original_url": "https://youtube.com/watch?v=Lc9q6nnmrGY",
+ "fetched_at": "2026-11-16T15:48:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Lc9q6nnmrGY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Lord of the Rings (2002) -  The final Battle - Part 4 - Theoden Rides Forth [4K]",
+ "uploader": "Kimer “RawCut” Lorens",
+ "uploader_id": "@KimerLorens",
+ "channel": "Kimer “RawCut” Lorens",
+ "duration": 226,
+ "upload_date": "20180116",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Lc9q6nnmrGY",
+ "view_count": 40923239,
+ "like_count": 223198,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 52186354,
+  "sha1": "0a2fca07542869170ca396de03810e0c4531667d"
+ },
+ "drive_file": {
+  "id": "1uyCI1zsLxjNNJfpd8iHdMLYZ2evvkwp6",
+  "name": "SW-0288.mp4",
+  "bytes": 52186354,
+  "link": "https://drive.google.com/file/d/1uyCI1zsLxjNNJfpd8iHdMLYZ2evvkwp6/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

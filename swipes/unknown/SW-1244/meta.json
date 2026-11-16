@@ -1,0 +1,10 @@
+{
+ "id": "SW-1244",
+ "original_url": "https://drive.google.com/drive/folders/1JjZhuviOrhhqDpiirf_REP3D43LiIhgF",
+ "fetched_at": "2026-11-16T15:51:50+09:00",
+ "http_status": 200,
+ "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/drive/folders/1JjZhuviOrhhqDpiirf_REP3D43LiIhgF&followup=https://drive.google.com/drive/folders/1JjZhuviOrhhqDpiirf_REP3D43LiIhgF&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1995212237:1794811910913537",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "Drive inspo folder listed; contents not fully enumerated this pass (folder readable=false or not listed)"
+}

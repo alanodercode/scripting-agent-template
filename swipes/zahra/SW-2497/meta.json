@@ -1,0 +1,29 @@
+{
+ "id": "SW-2497",
+ "original_url": "https://instagram.com/p/DSnxhDBgCjR",
+ "fetched_at": "2026-11-16T15:55:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DSnxhDBgCjR",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bestholidaycoffee.d",
+ "uploader": "Best Holiday Coffee Deals",
+ "uploader_id": "78579906016",
+ "channel": "bestholidaycoffee.d",
+ "upload_date": "20251223",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DSnxhDBgCjR",
+ "like_count": 180,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4414030,
+  "sha1": "766807f1586b824ec506848d545f9982f9d482b7"
+ },
+ "drive_file": {
+  "id": "1_fzrBAhaiqvU5oqotBDWfILGymDI0SzC",
+  "name": "SW-2497.mp4",
+  "bytes": 4414030,
+  "link": "https://drive.google.com/file/d/1_fzrBAhaiqvU5oqotBDWfILGymDI0SzC/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

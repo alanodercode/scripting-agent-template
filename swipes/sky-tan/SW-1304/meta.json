@@ -1,0 +1,29 @@
+{
+ "id": "SW-1304",
+ "original_url": "https://instagram.com/reel/DLpjeETgINs",
+ "fetched_at": "2026-11-16T15:52:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DLpjeETgINs",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by nicktheriot_",
+ "uploader": "Nicholas Theriot",
+ "uploader_id": "187565235",
+ "channel": "nicktheriot_",
+ "upload_date": "20250703",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DLpjeETgINs",
+ "like_count": 2671,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2235725,
+  "sha1": "f8626f24baf93c4f38480e551d205cd59aaa8532"
+ },
+ "drive_file": {
+  "id": "1LnlY9cwfBbxzDuXO2oYcAo_cMp7rHZeH",
+  "name": "SW-1304.mp4",
+  "bytes": 2235725,
+  "link": "https://drive.google.com/file/d/1LnlY9cwfBbxzDuXO2oYcAo_cMp7rHZeH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

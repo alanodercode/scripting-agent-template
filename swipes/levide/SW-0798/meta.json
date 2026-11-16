@@ -1,0 +1,29 @@
+{
+ "id": "SW-0798",
+ "original_url": "https://instagram.com/reel/DU-YlHRFMBu",
+ "fetched_at": "2026-11-16T15:50:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DU-YlHRFMBu",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by engineering.facts_",
+ "uploader": "Engineering Facts 🇺🇸",
+ "uploader_id": "25620893494",
+ "channel": "engineering.facts_",
+ "upload_date": "20260220",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DU-YlHRFMBu",
+ "like_count": 17364,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2527104,
+  "sha1": "05ae7113057848e7313f252d37f75963a5e615e6"
+ },
+ "drive_file": {
+  "id": "1gR_rllKZJwjqQQOgsUkuKVaax7QARo9P",
+  "name": "SW-0798.mp4",
+  "bytes": 2527104,
+  "link": "https://drive.google.com/file/d/1gR_rllKZJwjqQQOgsUkuKVaax7QARo9P/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

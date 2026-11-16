@@ -1,0 +1,31 @@
+{
+ "id": "SW-0930",
+ "original_url": "https://tiktok.com/@nocco.usa/video/7166021793508035886",
+ "fetched_at": "2026-11-16T15:50:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@nocco.usa/video/7166021793508035886",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The one and only, @Dani! 🖤 NOCCO Athletes are just built different. 💪...",
+ "uploader": "nocco.usa",
+ "uploader_id": "6755610596534322182",
+ "channel": "NOCCO USA",
+ "duration": 10,
+ "upload_date": "20221114",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@nocco.usa/video/7166021793508035886",
+ "view_count": 17200,
+ "like_count": 353,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1086457,
+  "sha1": "b761c36f0a0a5a8b5ab7d4f33e204c841d0cef1f"
+ },
+ "drive_file": {
+  "id": "1onW_vuWLuxC_CYytP04g16j6qYOdUFT5",
+  "name": "SW-0930.mp4",
+  "bytes": 1086457,
+  "link": "https://drive.google.com/file/d/1onW_vuWLuxC_CYytP04g16j6qYOdUFT5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0106",
+ "original_url": "https://instagram.com/reel/Db6cQDmyCAa",
+ "fetched_at": "2026-11-16T15:47:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Db6cQDmyCAa",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ellomarketinganddesignco",
+ "uploader": "Ello Marketing + Design Co.",
+ "uploader_id": "3583680764",
+ "channel": "ellomarketinganddesignco",
+ "upload_date": "20260811",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Db6cQDmyCAa",
+ "like_count": 231031,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1565088,
+  "sha1": "691ed109d8e554dc237129e571021b8c499c442b"
+ },
+ "drive_file": {
+  "id": "1J4nqGYNtGKMDbwmKDfBEGytaIUT1eUhJ",
+  "name": "SW-0106.mp4",
+  "bytes": 1565088,
+  "link": "https://drive.google.com/file/d/1J4nqGYNtGKMDbwmKDfBEGytaIUT1eUhJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-1123",
+ "original_url": "https://tiktok.com/@adoseofwellness/video/7584490494177152287",
+ "fetched_at": "2026-11-16T15:51:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@adoseofwellness/video/7584490494177152287",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Magnesium has so many benefits and runs over 300 functions in our bod...",
+ "uploader": "adoseofwellness",
+ "uploader_id": "7146065312429081646",
+ "channel": "Riva | PharmD 🌱",
+ "duration": 113,
+ "upload_date": "20251216",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@adoseofwellness/video/7584490494177152287",
+ "view_count": 16100000,
+ "like_count": 114600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11692806,
+  "sha1": "7f30e5202a0b6168334d5a8bb4cb937a712b0951"
+ },
+ "drive_file": {
+  "id": "1gDah7KKSuPzeSPaVpbmIAY4tqk-JMh8C",
+  "name": "SW-1123.mp4",
+  "bytes": 11692806,
+  "link": "https://drive.google.com/file/d/1gDah7KKSuPzeSPaVpbmIAY4tqk-JMh8C/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

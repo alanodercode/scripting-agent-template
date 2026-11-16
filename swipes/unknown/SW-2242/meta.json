@@ -1,0 +1,20 @@
+{
+ "id": "SW-2242",
+ "original_url": "https://youtube.com/watch?v=UZxBNgtxtTM",
+ "fetched_at": "2026-11-16T15:54:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=UZxBNgtxtTM",
+ "content_type": "text/html; charset=utf-8",
+ "title": "30 outfits for summer | Styling tips for men",
+ "uploader": "The Style Consultant",
+ "uploader_id": "@TheStyleConsultant",
+ "channel": "The Style Consultant",
+ "duration": 551,
+ "upload_date": "20240524",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=UZxBNgtxtTM",
+ "view_count": 413960,
+ "like_count": 8844,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] UZxBNgtxtTM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

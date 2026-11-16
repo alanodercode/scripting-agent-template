@@ -1,0 +1,31 @@
+{
+ "id": "SW-0913",
+ "original_url": "https://tiktok.com/@_tayloryb/video/7083919572880870702",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@_tayloryb/video/7083919572880870702",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The ones who know, know.. 🥹 #surgery #BigComfy #fyp #fypシ #athlete #i...",
+ "uploader": "_tayloryb",
+ "uploader_id": "7044680521196585989",
+ "channel": "Taylor",
+ "duration": 5,
+ "upload_date": "20220407",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@_tayloryb/video/7083919572880870702",
+ "view_count": 147500,
+ "like_count": 10100,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 287231,
+  "sha1": "697aeef11aaf42298ab25ac290d6d70194be78c5"
+ },
+ "drive_file": {
+  "id": "1va6b0z-ILaYMQ_I_KiXisWbNSGqQ4EhI",
+  "name": "SW-0913.mp4",
+  "bytes": 287231,
+  "link": "https://drive.google.com/file/d/1va6b0z-ILaYMQ_I_KiXisWbNSGqQ4EhI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

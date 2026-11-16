@@ -1,0 +1,31 @@
+{
+ "id": "SW-0248",
+ "original_url": "https://tiktok.com/@faceyourfeartv/video/7560836124462091551",
+ "fetched_at": "2026-11-16T15:47:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@faceyourfeartv/video/7560836124462091551",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Man becomes bald for the first time - here’s his reaction!  Face Your...",
+ "uploader": "faceyourfeartv",
+ "uploader_id": "7524404717817562143",
+ "channel": "FaceYourFear",
+ "duration": 67,
+ "upload_date": "20251013",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@faceyourfeartv/video/7560836124462091551",
+ "view_count": 100700,
+ "like_count": 1374,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5210380,
+  "sha1": "c9c41e8997b24818c674a3f0d5fd8b79fe0c54a6"
+ },
+ "drive_file": {
+  "id": "1OoFuQyVvLbw9R_TYq1avZdcaV_p1zszN",
+  "name": "SW-0248.mp4",
+  "bytes": 5210380,
+  "link": "https://drive.google.com/file/d/1OoFuQyVvLbw9R_TYq1avZdcaV_p1zszN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

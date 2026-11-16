@@ -1,0 +1,29 @@
+{
+ "id": "SW-1469",
+ "original_url": "https://instagram.com/reel/DYnPqNxR90s",
+ "fetched_at": "2026-11-16T15:52:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYnPqNxR90s",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by katecore.ai",
+ "uploader": "Kate UGC | AI-creator | Influencer",
+ "uploader_id": "39636385595",
+ "channel": "katecore.ai",
+ "upload_date": "20260521",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYnPqNxR90s",
+ "like_count": 32027,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3300873,
+  "sha1": "64baee105d774e1976762afcec778c51963cac18"
+ },
+ "drive_file": {
+  "id": "1lmtoNAwX_ckQs-O5FXu4EsJPuOKIxxNi",
+  "name": "SW-1469.mp4",
+  "bytes": 3300873,
+  "link": "https://drive.google.com/file/d/1lmtoNAwX_ckQs-O5FXu4EsJPuOKIxxNi/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

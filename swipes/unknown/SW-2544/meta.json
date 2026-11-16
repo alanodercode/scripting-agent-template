@@ -1,0 +1,11 @@
+{
+ "id": "SW-2544",
+ "original_url": "https://facebook.com/sidd.irwin",
+ "fetched_at": "2026-11-16T15:55:47+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fsidd.irwin",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: Unsupported URL: https://www.facebook.com/sidd.irwin",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: Unsupported URL: https://www.facebook.com/sidd.irwin"
+}

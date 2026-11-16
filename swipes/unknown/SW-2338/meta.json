@@ -1,0 +1,20 @@
+{
+ "id": "SW-2338",
+ "original_url": "https://youtube.com/@sebb",
+ "fetched_at": "2026-11-16T15:54:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/@sebb",
+ "content_type": "text/html; charset=utf-8",
+ "title": "POV: Life After Disappearing to Build a $400K/Mo SaaS Business",
+ "uploader": "Sebastian Ghiorghiu",
+ "uploader_id": "@sebb",
+ "channel": "Sebastian Ghiorghiu",
+ "duration": 802,
+ "upload_date": "20251129",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=9o7KjRH5eMQ",
+ "view_count": 59019,
+ "like_count": 2374,
+ "library_status": "LINK_ONLY",
+ "library_note": "YouTube channel URL, not a single ad (download would not be the referenced ad)"
+}

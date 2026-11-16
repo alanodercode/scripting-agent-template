@@ -1,0 +1,22 @@
+{
+ "id": "SW-2515",
+ "original_url": "https://drive.google.com/file/d/12hzPTKo6zuDk4rJ8nl6KVjkNuxOIoBem/view",
+ "fetched_at": "2026-11-16T15:55:39+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/file/d/12hzPTKo6zuDk4rJ8nl6KVjkNuxOIoBem/view",
+ "content_type": "text/html; charset=utf-8",
+ "local_file": {
+  "name": "video.mov",
+  "bytes": 118208617,
+  "sha1": "9f94021e4e2856c94c2cbcded409d70aa6a899a4"
+ },
+ "drive_file": {
+  "id": "1g6u3_mKCgLRm2nAGfj8NaycKBgpUc_r6",
+  "name": "SW-2515.mp4",
+  "bytes": 72782207,
+  "link": "https://drive.google.com/file/d/1g6u3_mKCgLRm2nAGfj8NaycKBgpUc_r6/view",
+  "note": "H.264 re-encode of local original (original >100MB upload limit)"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive (H.264 re-encode: original >100MB upload limit)"
+}

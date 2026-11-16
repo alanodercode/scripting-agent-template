@@ -1,0 +1,31 @@
+{
+ "id": "SW-1048",
+ "original_url": "https://youtube.com/watch?v=Ys7Q7JaTbAQ",
+ "fetched_at": "2026-11-16T15:51:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Ys7Q7JaTbAQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ritual Multivitamin",
+ "uploader": "Peter Kell",
+ "uploader_id": "@peterkell",
+ "channel": "Peter Kell",
+ "duration": 120,
+ "upload_date": "20230615",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Ys7Q7JaTbAQ",
+ "view_count": 747,
+ "like_count": 7,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7380759,
+  "sha1": "d113fe6b1e1ef49f39faa33f9fbfde28666437a7"
+ },
+ "drive_file": {
+  "id": "1HWNIYjqUe4Yh5l1antp5S4CHlVLqQaYP",
+  "name": "SW-1048.mp4",
+  "bytes": 7380759,
+  "link": "https://drive.google.com/file/d/1HWNIYjqUe4Yh5l1antp5S4CHlVLqQaYP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0907",
+ "original_url": "https://instagram.com/reel/DbAc-nSjUP4",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbAc-nSjUP4",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by surgicalquickfire",
+ "uploader": "Surgicalquickfire",
+ "uploader_id": "12498422821",
+ "channel": "surgicalquickfire",
+ "upload_date": "20260720",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbAc-nSjUP4",
+ "like_count": 16452,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 218229,
+  "sha1": "1ccef99fde57813f316f71965ae6ac3f69f6badb"
+ },
+ "drive_file": {
+  "id": "149u_78tPO0Lr6asr12fVvtXObDhqRQyZ",
+  "name": "SW-0907.mp4",
+  "bytes": 218229,
+  "link": "https://drive.google.com/file/d/149u_78tPO0Lr6asr12fVvtXObDhqRQyZ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

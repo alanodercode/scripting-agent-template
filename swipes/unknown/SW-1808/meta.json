@@ -1,0 +1,10 @@
+{
+ "id": "SW-1808",
+ "original_url": "https://drive.google.com/file/d/1yBxvjEI-VfeQK1onXg_UZeVU65WGQE2G",
+ "fetched_at": "2026-11-16T15:53:19+09:00",
+ "http_status": 401,
+ "final_url": "https://drive.google.com/file/d/1yBxvjEI-VfeQK1onXg_UZeVU65WGQE2G/edit",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Google sign-in HTML (not publicly downloadable)"
+}

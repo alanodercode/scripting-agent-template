@@ -1,0 +1,30 @@
+{
+ "id": "SW-0976",
+ "original_url": "https://youtube.com/watch?v=xZnvW-0My1s",
+ "fetched_at": "2026-11-16T15:50:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=xZnvW-0My1s",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Dive Deep",
+ "uploader": "ikoliks",
+ "channel": "ikoliks",
+ "duration": 207,
+ "upload_date": "20250818",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=xZnvW-0My1s",
+ "view_count": 2071,
+ "like_count": 24,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8362181,
+  "sha1": "2ed1b318d74c882ccaf0af4cc5e4cc94d07276f2"
+ },
+ "drive_file": {
+  "id": "1c1oKIs25bQuebpRJzydzdO1GuKCCW_m_",
+  "name": "SW-0976.mp4",
+  "bytes": 8362181,
+  "link": "https://drive.google.com/file/d/1c1oKIs25bQuebpRJzydzdO1GuKCCW_m_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

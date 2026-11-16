@@ -1,0 +1,31 @@
+{
+ "id": "SW-0975",
+ "original_url": "https://youtube.com/watch?v=wshc20ev-Uo",
+ "fetched_at": "2026-11-16T15:50:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=wshc20ev-Uo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Matt Large - City Lights",
+ "uploader": "Music Waves Media",
+ "uploader_id": "@MusicWavesMedia1",
+ "channel": "Music Waves Media",
+ "duration": 209,
+ "upload_date": "20250108",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=wshc20ev-Uo",
+ "view_count": 450,
+ "like_count": 13,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 51163540,
+  "sha1": "697156d23d2b06ff48ff3efdbdc70343457a14d3"
+ },
+ "drive_file": {
+  "id": "1_h69o_ZOwNtramNWyJaPmgBVISEP5Bwz",
+  "name": "SW-0975.mp4",
+  "bytes": 51163540,
+  "link": "https://drive.google.com/file/d/1_h69o_ZOwNtramNWyJaPmgBVISEP5Bwz/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

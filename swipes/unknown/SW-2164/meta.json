@@ -1,0 +1,20 @@
+{
+ "id": "SW-2164",
+ "original_url": "https://youtube.com/watch?v=cruGSs7uPfg",
+ "fetched_at": "2026-11-16T15:53:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=cruGSs7uPfg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I Tricked My Friend into Thinking He Sleepwalks",
+ "uploader": "Andrew Video",
+ "uploader_id": "@Andrew-Video",
+ "channel": "Andrew Video",
+ "duration": 669,
+ "upload_date": "20250410",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=cruGSs7uPfg",
+ "view_count": 1074869,
+ "like_count": 34193,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] cruGSs7uPfg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

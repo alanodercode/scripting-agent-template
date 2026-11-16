@@ -1,0 +1,20 @@
+{
+ "id": "SW-2253",
+ "original_url": "https://youtube.com/watch?v=R0LmKpB7_Yc",
+ "fetched_at": "2026-11-16T15:54:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=R0LmKpB7_Yc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Sommerhochzeiten: 5 Dresscodes & 7 Outfits von Suitsupply",
+ "uploader": "Der Stilberater | Justus Hansen",
+ "uploader_id": "@derstilberater",
+ "channel": "Der Stilberater | Justus Hansen",
+ "duration": 663,
+ "upload_date": "20240409",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=R0LmKpB7_Yc",
+ "view_count": 48034,
+ "like_count": 1749,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] R0LmKpB7_Yc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-1183",
+ "original_url": "https://youtube.com/watch?v=agngX2PJBEs",
+ "fetched_at": "2026-11-16T15:51:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=agngX2PJBEs",
+ "content_type": "text/html; charset=utf-8",
+ "title": "ЛУНА - Пули",
+ "uploader": "ЛУНА",
+ "uploader_id": "@lunavokne",
+ "channel": "ЛУНА",
+ "duration": 266,
+ "upload_date": "20170404",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=agngX2PJBEs",
+ "view_count": 6341260,
+ "like_count": 47565,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7959256,
+  "sha1": "05109904c16591adcbb75d84e3a047df9d4a5c49"
+ },
+ "drive_file": {
+  "id": "1TMurlYF46AS5uCwpvfV8yZPzCBidTKv7",
+  "name": "SW-1183.mp4",
+  "bytes": 7959256,
+  "link": "https://drive.google.com/file/d/1TMurlYF46AS5uCwpvfV8yZPzCBidTKv7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

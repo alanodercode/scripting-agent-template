@@ -1,0 +1,29 @@
+{
+ "id": "SW-1172",
+ "original_url": "https://instagram.com/reel/DJrJyohBK6S",
+ "fetched_at": "2026-11-16T15:51:28+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DJrJyohBK6S",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by togi.vibes",
+ "uploader": "Togi",
+ "uploader_id": "59770025334",
+ "channel": "togi.vibes",
+ "upload_date": "20250515",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DJrJyohBK6S",
+ "like_count": 101470,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 571712,
+  "sha1": "6ae3c4e7826cec86e2017d06afea0a3d7ada99f9"
+ },
+ "drive_file": {
+  "id": "1k2ap1kHfANJVx3fmS5F10lub6flBVAtb",
+  "name": "SW-1172.mp4",
+  "bytes": 571712,
+  "link": "https://drive.google.com/file/d/1k2ap1kHfANJVx3fmS5F10lub6flBVAtb/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

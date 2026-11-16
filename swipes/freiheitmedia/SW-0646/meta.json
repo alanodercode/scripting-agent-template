@@ -1,0 +1,31 @@
+{
+ "id": "SW-0646",
+ "original_url": "https://tiktok.com/@mimirafaeli/video/7628694148891036960",
+ "fetched_at": "2026-11-16T15:49:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@mimirafaeli/video/7628694148891036960",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Korean Skincare jetzt einfach im TikTok Shop shoppen?! 😍🇰🇷   Ich sag’...",
+ "uploader": "mimirafaeli",
+ "uploader_id": "6809208564193494022",
+ "channel": "M I M I",
+ "duration": 30,
+ "upload_date": "20260414",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@mimirafaeli/video/7628694148891036960",
+ "view_count": 285400,
+ "like_count": 2093,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4564666,
+  "sha1": "ae46a92c887533c45cff14e21b1559fecc5a00a1"
+ },
+ "drive_file": {
+  "id": "1xwmv1Tgc6Bj85Qsy1aug4N_CGlitgh5z",
+  "name": "SW-0646.mp4",
+  "bytes": 4564666,
+  "link": "https://drive.google.com/file/d/1xwmv1Tgc6Bj85Qsy1aug4N_CGlitgh5z/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

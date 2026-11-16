@@ -1,0 +1,29 @@
+{
+ "id": "SW-1672",
+ "original_url": "https://instagram.com/reel/DK4xzIjiE2s",
+ "fetched_at": "2026-11-16T15:52:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DK4xzIjiE2s",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ohneis652",
+ "uploader": "Ohneis - Andries Ohneisser",
+ "uploader_id": "8371935240",
+ "channel": "ohneis652",
+ "upload_date": "20250614",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DK4xzIjiE2s",
+ "like_count": 6151,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 813643,
+  "sha1": "c5fc11129810f6f9e26245f0999ecef4ca70f252"
+ },
+ "drive_file": {
+  "id": "1o0LycNOVANOUE69UhamZJCYTBlmkxZEJ",
+  "name": "SW-1672.mp4",
+  "bytes": 813643,
+  "link": "https://drive.google.com/file/d/1o0LycNOVANOUE69UhamZJCYTBlmkxZEJ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

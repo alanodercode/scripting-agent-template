@@ -1,0 +1,11 @@
+{
+ "id": "SW-1228",
+ "original_url": "https://facebook.com/100068975427277/posts/796779285964578",
+ "fetched_at": "2026-11-16T15:51:46+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/100068975427277/posts/796779285964578",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [facebook] 796779285964578: Cannot parse data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp failed: ERROR: [facebook] 796779285964578: Cannot parse data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issu"
+}

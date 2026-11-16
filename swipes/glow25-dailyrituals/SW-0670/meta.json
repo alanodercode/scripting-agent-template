@@ -1,0 +1,29 @@
+{
+ "id": "SW-0670",
+ "original_url": "https://instagram.com/reel/C8SIilbuEHj",
+ "fetched_at": "2026-11-16T15:49:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C8SIilbuEHj",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by paulashch",
+ "uploader": "PAUL ASHCH | KING OF MOBILE FILMING",
+ "uploader_id": "1140519409",
+ "channel": "paulashch",
+ "upload_date": "20240616",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C8SIilbuEHj",
+ "like_count": 263414,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 972485,
+  "sha1": "1f741c9b1bcfb4dc1b09d78e8b615108a1680a18"
+ },
+ "drive_file": {
+  "id": "1cB6tpE5zTNeS4L8SfuQdUV3yLBHyah0K",
+  "name": "SW-0670.mp4",
+  "bytes": 972485,
+  "link": "https://drive.google.com/file/d/1cB6tpE5zTNeS4L8SfuQdUV3yLBHyah0K/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

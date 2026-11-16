@@ -1,0 +1,31 @@
+{
+ "id": "SW-0643",
+ "original_url": "https://tiktok.com/@maximgiacomo/video/7604031770845105430",
+ "fetched_at": "2026-11-16T15:49:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@maximgiacomo/video/7604031770845105430",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Noch nie ein so großes HAARSPRAY gesehen OMG 😨 riecht richtig luxuriö...",
+ "uploader": "maximgiacomo",
+ "uploader_id": "6751573961110799365",
+ "channel": "Maxim Giacomo",
+ "duration": 55,
+ "upload_date": "20260207",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@maximgiacomo/video/7604031770845105430",
+ "view_count": 168900,
+ "like_count": 371,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10239237,
+  "sha1": "d381ec7386cd0a37a93a55103df5e2de0752c436"
+ },
+ "drive_file": {
+  "id": "1sr5qkeAsWZLbyhqN0frY_i_g3l0JrgPo",
+  "name": "SW-0643.mp4",
+  "bytes": 10239237,
+  "link": "https://drive.google.com/file/d/1sr5qkeAsWZLbyhqN0frY_i_g3l0JrgPo/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

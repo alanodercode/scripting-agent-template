@@ -1,0 +1,31 @@
+{
+ "id": "SW-0967",
+ "original_url": "https://youtube.com/watch?v=LlN8MPS7KQs",
+ "fetched_at": "2026-11-16T15:50:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=LlN8MPS7KQs",
+ "content_type": "text/html; charset=utf-8",
+ "title": "øneheart x reidenshi - snowfall",
+ "uploader": "dreamscape",
+ "uploader_id": "@dreamscape..",
+ "channel": "dreamscape",
+ "duration": 123,
+ "upload_date": "20220114",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=LlN8MPS7KQs",
+ "view_count": 94202908,
+ "like_count": 2065279,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5109414,
+  "sha1": "836040c4561e4a3ec4c4a104564bc33ac2227a0f"
+ },
+ "drive_file": {
+  "id": "1hoCg7kFbD4a-TkXrISNYk-fK3K-1w0Mq",
+  "name": "SW-0967.mp4",
+  "bytes": 5109414,
+  "link": "https://drive.google.com/file/d/1hoCg7kFbD4a-TkXrISNYk-fK3K-1w0Mq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

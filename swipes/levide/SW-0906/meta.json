@@ -1,0 +1,29 @@
+{
+ "id": "SW-0906",
+ "original_url": "https://instagram.com/reel/DanySKwASE7",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DanySKwASE7",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drpickle.phd",
+ "uploader": "Dr. Pickle",
+ "uploader_id": "72644419398",
+ "channel": "drpickle.phd",
+ "upload_date": "20260710",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DanySKwASE7",
+ "like_count": 7044,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7659091,
+  "sha1": "8da6ad1dfab255dbee0268f885f191cc90ada0bd"
+ },
+ "drive_file": {
+  "id": "1tpbOc-OT7cp7PcO9PnQ1U6dQKqkfPyQA",
+  "name": "SW-0906.mp4",
+  "bytes": 7659091,
+  "link": "https://drive.google.com/file/d/1tpbOc-OT7cp7PcO9PnQ1U6dQKqkfPyQA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

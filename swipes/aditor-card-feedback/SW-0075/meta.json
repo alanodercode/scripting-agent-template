@@ -1,0 +1,31 @@
+{
+ "id": "SW-0075",
+ "original_url": "https://tiktok.com/@manja_faiez/video/7071982348472044805",
+ "fetched_at": "2026-11-16T15:47:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@manja_faiez/video/7071982348472044805",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Mädels, wer kennt es? Die ersten Sprachnotizen gehen direkt in die Mä...",
+ "uploader": "manja_faiez",
+ "uploader_id": "6831846534708610053",
+ "channel": "Manja",
+ "duration": 89,
+ "upload_date": "20220306",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@manja_faiez/video/7071982348472044805",
+ "view_count": 1600000,
+ "like_count": 125600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1089305,
+  "sha1": "51843099978e2544fbb657c85ed75c87c3e16d98"
+ },
+ "drive_file": {
+  "id": "1z_lmpBALn9Wjc21WO8lSxfm3cl-RueUe",
+  "name": "SW-0075.mp4",
+  "bytes": 1089305,
+  "link": "https://drive.google.com/file/d/1z_lmpBALn9Wjc21WO8lSxfm3cl-RueUe/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

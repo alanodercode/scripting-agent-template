@@ -1,0 +1,29 @@
+{
+ "id": "SW-0062",
+ "original_url": "https://instagram.com/reel/DeHsVRjM_Ib",
+ "fetched_at": "2026-11-16T15:47:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DeHsVRjM_Ib",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by downey.ai",
+ "uploader": "Dominic 🕶️",
+ "uploader_id": "18150201677",
+ "channel": "downey.ai",
+ "upload_date": "20261005",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DeHsVRjM_Ib",
+ "like_count": 79963,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3129323,
+  "sha1": "80435415895fea028d75e677df31bffc34ddb195"
+ },
+ "drive_file": {
+  "id": "1gf4LJtAqRjQHg2JOinWMVbX69gpoway4",
+  "name": "SW-0062.mp4",
+  "bytes": 3129323,
+  "link": "https://drive.google.com/file/d/1gf4LJtAqRjQHg2JOinWMVbX69gpoway4/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

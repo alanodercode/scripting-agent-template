@@ -1,0 +1,29 @@
+{
+ "id": "SW-0104",
+ "original_url": "https://instagram.com/reel/DatQZ_9itPS",
+ "fetched_at": "2026-11-16T15:47:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DatQZ_9itPS",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by danmartell",
+ "uploader": "Dan Martell",
+ "uploader_id": "541051",
+ "channel": "danmartell",
+ "upload_date": "20260712",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DatQZ_9itPS",
+ "like_count": 2548,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4313206,
+  "sha1": "c2e91d90ca88f896116849d3d1646a6bb7ca4528"
+ },
+ "drive_file": {
+  "id": "1shnMTBnZr8fUAh7FPZoZqjjVimoaI1fj",
+  "name": "SW-0104.mp4",
+  "bytes": 4313206,
+  "link": "https://drive.google.com/file/d/1shnMTBnZr8fUAh7FPZoZqjjVimoaI1fj/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

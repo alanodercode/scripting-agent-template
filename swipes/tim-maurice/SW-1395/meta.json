@@ -1,0 +1,29 @@
+{
+ "id": "SW-1395",
+ "original_url": "https://instagram.com/reel/DM4lS8py3N-",
+ "fetched_at": "2026-11-16T15:52:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DM4lS8py3N-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by skindaddy.co",
+ "uploader": "SkinDaddy Studio",
+ "uploader_id": "59340247039",
+ "channel": "skindaddy.co",
+ "upload_date": "20250803",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DM4lS8py3N-",
+ "like_count": 5832,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1237882,
+  "sha1": "5b28f2a9f97b6e614cef7689ce7bfe4409de9c7e"
+ },
+ "drive_file": {
+  "id": "1eDgoV4jKrbwphru_DlfHqoppd7PyLbMc",
+  "name": "SW-1395.mp4",
+  "bytes": 1237882,
+  "link": "https://drive.google.com/file/d/1eDgoV4jKrbwphru_DlfHqoppd7PyLbMc/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

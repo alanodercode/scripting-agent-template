@@ -1,0 +1,29 @@
+{
+ "id": "SW-0555",
+ "original_url": "https://instagram.com/reel/C8rPqmCpuZ6",
+ "fetched_at": "2026-11-16T15:49:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C8rPqmCpuZ6",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by oliviafinds_",
+ "uploader": "OliviaFinds",
+ "uploader_id": "65910045250",
+ "channel": "oliviafinds_",
+ "upload_date": "20240626",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C8rPqmCpuZ6",
+ "like_count": 60106,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1309553,
+  "sha1": "60c3a0da16ea704c2808110aad98e5e02ab25b7c"
+ },
+ "drive_file": {
+  "id": "1H1SuU6ZFGgCtxot_De_tj1Bja8Uz9Vvx",
+  "name": "SW-0555.mp4",
+  "bytes": 1309553,
+  "link": "https://drive.google.com/file/d/1H1SuU6ZFGgCtxot_De_tj1Bja8Uz9Vvx/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

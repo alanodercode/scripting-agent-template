@@ -1,0 +1,20 @@
+{
+ "id": "SW-1126",
+ "original_url": "https://tiktok.com/@noahstellar1/video/7493186428231486766",
+ "fetched_at": "2026-11-16T15:51:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@noahstellar1/video/7493186428231486766",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I have never been more tired #naturalsleepgummies #sleepgummies #lull...",
+ "uploader": "noahstellar1",
+ "uploader_id": "7338882250568434731",
+ "channel": "noahstellar1",
+ "duration": 34,
+ "upload_date": "20250414",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@noahstellar1/video/7493186428231486766",
+ "view_count": 347700,
+ "like_count": 7851,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7493186428231486766: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

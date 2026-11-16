@@ -1,0 +1,31 @@
+{
+ "id": "SW-0432",
+ "original_url": "https://tiktok.com/@theashleygraham/video/7561848764122565943",
+ "fetched_at": "2026-11-16T15:48:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@theashleygraham/video/7561848764122565943",
+ "content_type": "text/html; charset=utf-8",
+ "title": "SO MUCH FUN!!!! thank you @Victoria’s Secret for having me 🪽💕 it mean...",
+ "uploader": "theashleygraham",
+ "uploader_id": "6744479670877897734",
+ "channel": "ashleygraham",
+ "duration": 20,
+ "upload_date": "20251016",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@theashleygraham/video/7561848764122565943",
+ "view_count": 3600000,
+ "like_count": 147000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2101620,
+  "sha1": "fd0862cf580c1139277cd45707b05529f314b713"
+ },
+ "drive_file": {
+  "id": "18qIgg1ktbGTnF4RhszG2URqrcE99Lpgl",
+  "name": "SW-0432.mp4",
+  "bytes": 2101620,
+  "link": "https://drive.google.com/file/d/18qIgg1ktbGTnF4RhszG2URqrcE99Lpgl/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

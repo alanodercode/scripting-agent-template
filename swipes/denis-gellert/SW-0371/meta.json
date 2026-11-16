@@ -1,0 +1,29 @@
+{
+ "id": "SW-0371",
+ "original_url": "https://instagram.com/reel/DRmvETMDUcH",
+ "fetched_at": "2026-11-16T15:48:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DRmvETMDUcH",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by evolving.ai",
+ "uploader": "Evolving AI",
+ "uploader_id": "58712495227",
+ "channel": "evolving.ai",
+ "upload_date": "20251129",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DRmvETMDUcH",
+ "like_count": 235840,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2246582,
+  "sha1": "605c0c440c1083a22cbc97f87237241b7d649f80"
+ },
+ "drive_file": {
+  "id": "11437atr6LSTt6HgFgIdc0_g8VSMDGfTK",
+  "name": "SW-0371.mp4",
+  "bytes": 2246582,
+  "link": "https://drive.google.com/file/d/11437atr6LSTt6HgFgIdc0_g8VSMDGfTK/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

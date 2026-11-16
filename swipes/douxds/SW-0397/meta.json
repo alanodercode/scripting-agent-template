@@ -1,0 +1,29 @@
+{
+ "id": "SW-0397",
+ "original_url": "https://instagram.com/reel/DNGrKYVzwgM",
+ "fetched_at": "2026-11-16T15:48:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DNGrKYVzwgM",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by dhamakavancouver",
+ "uploader": "Dhamaka Vancouver",
+ "uploader_id": "63215472532",
+ "channel": "dhamakavancouver",
+ "upload_date": "20250808",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DNGrKYVzwgM",
+ "like_count": 2632922,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1869136,
+  "sha1": "55f429088170a431bb00d4bbfdc13e22f9ee2bfb"
+ },
+ "drive_file": {
+  "id": "1uPTyNNjkYZRzj1y-1AhaEGpmdhw9J39u",
+  "name": "SW-0397.mp4",
+  "bytes": 1869136,
+  "link": "https://drive.google.com/file/d/1uPTyNNjkYZRzj1y-1AhaEGpmdhw9J39u/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

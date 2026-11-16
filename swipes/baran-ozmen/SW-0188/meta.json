@@ -1,0 +1,31 @@
+{
+ "id": "SW-0188",
+ "original_url": "https://tiktok.com/@source_werbeartikel/video/7530254686755081494",
+ "fetched_at": "2026-11-16T15:47:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@source_werbeartikel/video/7530254686755081494",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Der Beweis, dass jede Marke mit Kondomen werben kann 😂 Stell dir vor,...",
+ "uploader": "source_werbeartikel",
+ "uploader_id": "7439644722060117025",
+ "channel": "SOURCE Werbeartikel",
+ "duration": 30,
+ "upload_date": "20250723",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@source_werbeartikel/video/7530254686755081494",
+ "view_count": 2855,
+ "like_count": 118,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2247626,
+  "sha1": "f396ac362ec4ac79bac538fac6736935b89ee190"
+ },
+ "drive_file": {
+  "id": "1VDriTRkN23JKEwK0E8D_yH67MFa6wjW6",
+  "name": "SW-0188.mp4",
+  "bytes": 2247626,
+  "link": "https://drive.google.com/file/d/1VDriTRkN23JKEwK0E8D_yH67MFa6wjW6/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

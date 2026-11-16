@@ -1,0 +1,11 @@
+{
+ "id": "SW-0711",
+ "original_url": "https://facebook.com/ads/library?active%5C_status=active&ad%5C_type=all&country=ALL&is%5C_targeted%5C_country=false&media%5C_type=all&search%5C_type=page",
+ "fetched_at": "2026-11-16T15:49:58+09:00",
+ "http_status": 403,
+ "final_url": "https://www.facebook.com/ads/library?active%5C_status=active&ad%5C_type=all&country=ALL&is%5C_targeted%5C_country=false&media%5C_type=all&search%5C_type=page",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [generic] library?active\\_status=active&ad\\_type=all&country=ALL&is\\_targeted\\_country=false&media\\_type=all&search\\_type=page: Unable to download webpage: HTTP Error 403: Client challenge (caused by <HTTPError 403: Client challenge>)",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Meta Ad Library video not downloaded (login/no public file)"
+}

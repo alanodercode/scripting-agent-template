@@ -1,0 +1,29 @@
+{
+ "id": "SW-1457",
+ "original_url": "https://instagram.com/reel/DaGtKEuuQG9",
+ "fetched_at": "2026-11-16T15:52:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DaGtKEuuQG9",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by minolee.mp4",
+ "uploader": "Mino Lee",
+ "uploader_id": "53904487449",
+ "channel": "minolee.mp4",
+ "upload_date": "20260627",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DaGtKEuuQG9",
+ "like_count": 15613,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9198771,
+  "sha1": "bac3cc68bac017a42eac41a88feaa8e407d5b934"
+ },
+ "drive_file": {
+  "id": "1qZ-qJV4sC-2c1VM2Qf8tJUp28dptWLtP",
+  "name": "SW-1457.mp4",
+  "bytes": 9198771,
+  "link": "https://drive.google.com/file/d/1qZ-qJV4sC-2c1VM2Qf8tJUp28dptWLtP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

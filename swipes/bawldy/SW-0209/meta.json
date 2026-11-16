@@ -1,0 +1,31 @@
+{
+ "id": "SW-0209",
+ "original_url": "https://tiktok.com/@simenasmr/video/7366239394920942881",
+ "fetched_at": "2026-11-16T15:47:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@simenasmr/video/7366239394920942881",
+ "content_type": "text/html; charset=utf-8",
+ "title": "asmr head shave, ancient and unhygienic #haircut #viral #asmr #relaxi...",
+ "uploader": "simenasmr",
+ "uploader_id": "7365550975945983008",
+ "channel": "simenasmr",
+ "duration": 90,
+ "upload_date": "20240507",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@simenasmr/video/7366239394920942881",
+ "view_count": 387500,
+ "like_count": 2537,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6601083,
+  "sha1": "2130f6f3dab522a077af67c54b809998e9ae7387"
+ },
+ "drive_file": {
+  "id": "1NMgINUdTSkj8WFJj4lhjPdHDnMBHxp7X",
+  "name": "SW-0209.mp4",
+  "bytes": 6601083,
+  "link": "https://drive.google.com/file/d/1NMgINUdTSkj8WFJj4lhjPdHDnMBHxp7X/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

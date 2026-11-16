@@ -1,0 +1,29 @@
+{
+ "id": "SW-0822",
+ "original_url": "https://instagram.com/reel/DYFBEEPSKfD",
+ "fetched_at": "2026-11-16T15:50:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYFBEEPSKfD",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by _granimals_",
+ "uploader": "Granimals",
+ "uploader_id": "48629592638",
+ "channel": "_granimals_",
+ "upload_date": "20260508",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYFBEEPSKfD",
+ "like_count": 893,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7050476,
+  "sha1": "e0a41a6df05575fd7c631e3a8f0acd02da6827dd"
+ },
+ "drive_file": {
+  "id": "1JSMstYAZIYwzxXa9SC7CyrqzWnO1N-r7",
+  "name": "SW-0822.mp4",
+  "bytes": 7050476,
+  "link": "https://drive.google.com/file/d/1JSMstYAZIYwzxXa9SC7CyrqzWnO1N-r7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

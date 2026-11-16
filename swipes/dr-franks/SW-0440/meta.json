@@ -1,0 +1,20 @@
+{
+ "id": "SW-0440",
+ "original_url": "https://tiktok.com/@milliemuscles/video/7390812493116968225",
+ "fetched_at": "2026-11-16T15:48:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@milliemuscles/video/7390812493116968225",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Stepping on the scales every day for a week to show you how much it f...",
+ "uploader": "milliemuscles",
+ "uploader_id": "7069142921467610118",
+ "channel": "MILLICENT PENDLEBURY",
+ "duration": 41,
+ "upload_date": "20240712",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@milliemuscles/video/7390812493116968225",
+ "view_count": 146300,
+ "like_count": 1203,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7390812493116968225: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

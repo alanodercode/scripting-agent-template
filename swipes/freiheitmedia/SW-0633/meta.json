@@ -1,0 +1,31 @@
+{
+ "id": "SW-0633",
+ "original_url": "https://tiktok.com/@a.l.i.k.i7/video/7620956709804133664",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@a.l.i.k.i7/video/7620956709804133664",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Werbung ✨ Die neue ISANA Serie von Rossmann bringt K-Beauty-Vibes in ...",
+ "uploader": "a.l.i.k.i7",
+ "uploader_id": "7345373578340123681",
+ "channel": "A L I K I 🤓",
+ "duration": 71,
+ "upload_date": "20260324",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@a.l.i.k.i7/video/7620956709804133664",
+ "view_count": 700400,
+ "like_count": 4882,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 15609431,
+  "sha1": "868dcb5fbcd2e2067e85918e0cea17d0270a0ca4"
+ },
+ "drive_file": {
+  "id": "1--HTfXdKK9HIbJSjiIEeSJTnycxjgoCT",
+  "name": "SW-0633.mp4",
+  "bytes": 15609431,
+  "link": "https://drive.google.com/file/d/1--HTfXdKK9HIbJSjiIEeSJTnycxjgoCT/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

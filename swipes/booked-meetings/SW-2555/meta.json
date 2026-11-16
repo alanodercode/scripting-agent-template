@@ -1,0 +1,29 @@
+{
+ "id": "SW-2555",
+ "original_url": "https://instagram.com/reel/CttOJUzLOes",
+ "fetched_at": "2026-11-16T15:55:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CttOJUzLOes",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by spencer.lodge",
+ "uploader": "SPENCER LODGE",
+ "uploader_id": "869815787",
+ "channel": "spencer.lodge",
+ "upload_date": "20230620",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CttOJUzLOes",
+ "like_count": 587,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8001227,
+  "sha1": "b181fec8f1e2e44c57d7af431ffdf99937cc2c95"
+ },
+ "drive_file": {
+  "id": "1_ZC2d4RXjTdU2tsD5LpjL86yupzFmJo-",
+  "name": "SW-2555.mp4",
+  "bytes": 8001227,
+  "link": "https://drive.google.com/file/d/1_ZC2d4RXjTdU2tsD5LpjL86yupzFmJo-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

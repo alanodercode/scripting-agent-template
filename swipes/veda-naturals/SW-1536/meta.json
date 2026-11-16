@@ -1,0 +1,11 @@
+{
+ "id": "SW-1536",
+ "original_url": "https://facebook.com/ads/library/?id=315605584969995",
+ "fetched_at": "2026-11-16T15:52:38+09:00",
+ "http_status": 403,
+ "final_url": "https://www.facebook.com/ads/library/?id=315605584969995",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [facebook:ads] 315605584969995: Unable to download webpage: HTTP Error 403: Client challenge (caused by <HTTPError 403: Client challenge>)",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Meta Ad Library video not downloaded (login/no public file)"
+}

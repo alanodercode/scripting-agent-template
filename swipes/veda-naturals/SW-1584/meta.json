@@ -1,0 +1,29 @@
+{
+ "id": "SW-1584",
+ "original_url": "https://instagram.com/p/DZSE8ExAD44",
+ "fetched_at": "2026-11-16T15:52:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZSE8ExAD44",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by seifenfreund_de",
+ "uploader": "Seifenfreund | Pflege durch Natur",
+ "uploader_id": "65312033508",
+ "channel": "seifenfreund_de",
+ "upload_date": "20260607",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZSE8ExAD44",
+ "like_count": 3703,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3485089,
+  "sha1": "658071b21e94b604097bd0a68c67495806e1b2ab"
+ },
+ "drive_file": {
+  "id": "12xCwIQ6Uqdjuno0COFDruhLBxAIilFAv",
+  "name": "SW-1584.mp4",
+  "bytes": 3485089,
+  "link": "https://drive.google.com/file/d/12xCwIQ6Uqdjuno0COFDruhLBxAIilFAv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

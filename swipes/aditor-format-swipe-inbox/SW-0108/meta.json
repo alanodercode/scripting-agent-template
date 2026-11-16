@@ -1,0 +1,29 @@
+{
+ "id": "SW-0108",
+ "original_url": "https://instagram.com/reel/DbluwWQsPPR",
+ "fetched_at": "2026-11-16T15:47:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbluwWQsPPR",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by alinascreatorclub",
+ "uploader": "Alina Schöck",
+ "uploader_id": "73208499227",
+ "channel": "alinascreatorclub",
+ "upload_date": "20260803",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbluwWQsPPR",
+ "like_count": 284,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 952828,
+  "sha1": "39299d172ac493dd8d57ace0667826e3783e10b5"
+ },
+ "drive_file": {
+  "id": "1ZMNhzXcOVCWiSyGVLAHCvQNWAiFQoooc",
+  "name": "SW-0108.mp4",
+  "bytes": 952828,
+  "link": "https://drive.google.com/file/d/1ZMNhzXcOVCWiSyGVLAHCvQNWAiFQoooc/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

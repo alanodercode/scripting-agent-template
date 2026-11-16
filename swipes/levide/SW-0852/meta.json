@@ -1,0 +1,31 @@
+{
+ "id": "SW-0852",
+ "original_url": "https://tiktok.com/@chobeeboy21/video/7402421610160098606",
+ "fetched_at": "2026-11-16T15:50:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@chobeeboy21/video/7402421610160098606",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Replying to @Amie Monroe #fypage #kneepain #knee #massager #wellness ...",
+ "uploader": "chobeeboy21",
+ "uploader_id": "7082549597038461995",
+ "channel": "Chobeeboy 21",
+ "duration": 35,
+ "upload_date": "20240813",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@chobeeboy21/video/7402421610160098606",
+ "view_count": 1600000,
+ "like_count": 2402,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2982393,
+  "sha1": "64e32ebf7e5de0f09573965bd2b5de2ff13f5540"
+ },
+ "drive_file": {
+  "id": "1Ib-JIUEN9rjanrXOg21l2XRGdCPVrz1X",
+  "name": "SW-0852.mp4",
+  "bytes": 2982393,
+  "link": "https://drive.google.com/file/d/1Ib-JIUEN9rjanrXOg21l2XRGdCPVrz1X/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

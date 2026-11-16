@@ -1,0 +1,29 @@
+{
+ "id": "SW-1455",
+ "original_url": "https://instagram.com/p/DZVwKs2R6tn",
+ "fetched_at": "2026-11-16T15:52:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZVwKs2R6tn",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by gregisenberg",
+ "uploader": "Greg Isenberg",
+ "uploader_id": "1746620",
+ "channel": "gregisenberg",
+ "upload_date": "20260608",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZVwKs2R6tn",
+ "like_count": 840,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 942272,
+  "sha1": "ab40c39e5f43f07f19b3ef8264199b728b421e11"
+ },
+ "drive_file": {
+  "id": "1vUUHl9CWvgqsQDXXGX-yIW0ZKl3PWVKp",
+  "name": "SW-1455.mp4",
+  "bytes": 942272,
+  "link": "https://drive.google.com/file/d/1vUUHl9CWvgqsQDXXGX-yIW0ZKl3PWVKp/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

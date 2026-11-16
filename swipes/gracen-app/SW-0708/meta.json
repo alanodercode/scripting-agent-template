@@ -1,0 +1,29 @@
+{
+ "id": "SW-0708",
+ "original_url": "https://instagram.com/p/DRC90qTjBPF",
+ "fetched_at": "2026-11-16T15:49:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DRC90qTjBPF",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by shiftyourphone",
+ "uploader": "SHIFT",
+ "uploader_id": "76207706400",
+ "channel": "shiftyourphone",
+ "upload_date": "20251114",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DRC90qTjBPF",
+ "like_count": 1699,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 922631,
+  "sha1": "0646c79c1e7a33f27c707f50dda03e2b50fa12f8"
+ },
+ "drive_file": {
+  "id": "1b03VRrQ1S9HXm_eQyrWuJE_uEWJfF1Mj",
+  "name": "SW-0708.mp4",
+  "bytes": 922631,
+  "link": "https://drive.google.com/file/d/1b03VRrQ1S9HXm_eQyrWuJE_uEWJfF1Mj/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

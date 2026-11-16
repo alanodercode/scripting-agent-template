@@ -1,0 +1,10 @@
+{
+ "id": "SW-0012",
+ "original_url": "https://app.magicbrief.com/library/discover?query=pilates+board&filters=%255B%257B%2522field%2522%253A%2522scoreQuality%2522%252C%2522values%2522%253A%255B%2522winners%2522%252C%2522great%2522%255D%252C%2522match%2522%253A%2522any%2522%252C%2522connectiveWithNext%2522%253A%2522or%2522%257D%255D&libraryUuid=c3823110-7fc8-4698-9ac3-064f8109c903",
+ "fetched_at": "2026-11-16T15:47:07+09:00",
+ "http_status": 404,
+ "final_url": "https://app.magicbrief.com/library/discover?query=pilates+board&filters=%255B%257B%2522field%2522%253A%2522scoreQuality%2522%252C%2522values%2522%253A%255B%2522winners%2522%252C%2522great%2522%255D%252C%2522match%2522%253A%2522any%2522%252C%2522connectiveWithNext%2522%253A%2522or%2522%257D%255D&libraryUuid=c3823110-7fc8-4698-9ac3-064f8109c903",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "magicbrief not downloadable without login"
+}

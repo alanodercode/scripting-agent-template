@@ -1,0 +1,29 @@
+{
+ "id": "SW-1389",
+ "original_url": "https://instagram.com/reel/DDHm8qhu0zx",
+ "fetched_at": "2026-11-16T15:52:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DDHm8qhu0zx",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by setupspawn",
+ "uploader": "Matty McTech",
+ "uploader_id": "3641131539",
+ "channel": "setupspawn",
+ "upload_date": "20241203",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DDHm8qhu0zx",
+ "like_count": 61006,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1441093,
+  "sha1": "72ec60a2215c50cfc15c44989475d71074777b1a"
+ },
+ "drive_file": {
+  "id": "10qovSLFZ-Bhjn0nHXDg8nLmDal7HYnwm",
+  "name": "SW-1389.mp4",
+  "bytes": 1441093,
+  "link": "https://drive.google.com/file/d/10qovSLFZ-Bhjn0nHXDg8nLmDal7HYnwm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1273",
+ "original_url": "https://instagram.com/reel/DLF68jWp4fV",
+ "fetched_at": "2026-11-16T15:51:56+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DLF68jWp4fV",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by edouardbrochuu",
+ "uploader": "Edouard Brochu",
+ "uploader_id": "64224348777",
+ "channel": "edouardbrochuu",
+ "upload_date": "20250619",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DLF68jWp4fV",
+ "like_count": 1802,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1622979,
+  "sha1": "f4f7bcbcbf843eef939bead9a934155bd2dd3db1"
+ },
+ "drive_file": {
+  "id": "1afpBqAwf9zsmp05Y9MFyONziJr4jVSGa",
+  "name": "SW-1273.mp4",
+  "bytes": 1622979,
+  "link": "https://drive.google.com/file/d/1afpBqAwf9zsmp05Y9MFyONziJr4jVSGa/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

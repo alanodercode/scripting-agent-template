@@ -1,0 +1,29 @@
+{
+ "id": "SW-2114",
+ "original_url": "https://instagram.com/reel/C6WWPdqu0Tw",
+ "fetched_at": "2026-11-16T15:53:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C6WWPdqu0Tw",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by universomimers",
+ "uploader": "Comunidade Mimers Brasil",
+ "uploader_id": "56050682286",
+ "channel": "universomimers",
+ "upload_date": "20240429",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C6WWPdqu0Tw",
+ "like_count": 72279,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9335699,
+  "sha1": "279d7494af807661c322621c00af75f53766e70f"
+ },
+ "drive_file": {
+  "id": "1fbrMd_0Qw6wO6gTcG0m8RghKq6w3hJ-0",
+  "name": "SW-2114.mp4",
+  "bytes": 9335699,
+  "link": "https://drive.google.com/file/d/1fbrMd_0Qw6wO6gTcG0m8RghKq6w3hJ-0/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

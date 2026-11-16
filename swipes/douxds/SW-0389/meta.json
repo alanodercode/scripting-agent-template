@@ -1,0 +1,29 @@
+{
+ "id": "SW-0389",
+ "original_url": "https://instagram.com/reel/DLAkhyBMt3y",
+ "fetched_at": "2026-11-16T15:48:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DLAkhyBMt3y",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by schlantologie",
+ "uploader": "Schlantologie",
+ "uploader_id": "62733999730",
+ "channel": "schlantologie",
+ "upload_date": "20250617",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DLAkhyBMt3y",
+ "like_count": 104959,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1460502,
+  "sha1": "bc7e7f4a915fa9489a068deedf22b3db3a651938"
+ },
+ "drive_file": {
+  "id": "1DVvZoP1QquV0JK0x6X47PfxVEA5-YWyZ",
+  "name": "SW-0389.mp4",
+  "bytes": 1460502,
+  "link": "https://drive.google.com/file/d/1DVvZoP1QquV0JK0x6X47PfxVEA5-YWyZ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2291",
+ "original_url": "https://youtube.com/watch?v=U0-ttGGB7b4",
+ "fetched_at": "2026-11-16T15:54:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=U0-ttGGB7b4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "When You Just Ain’t Got it All Together",
+ "uploader": "Dry Creek Wrangler School",
+ "uploader_id": "@DryCreekWranglerSchool",
+ "channel": "Dry Creek Wrangler School",
+ "duration": 974,
+ "upload_date": "20221109",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=U0-ttGGB7b4",
+ "view_count": 9054432,
+ "like_count": 530819,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] U0-ttGGB7b4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

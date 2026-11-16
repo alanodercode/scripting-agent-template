@@ -1,0 +1,29 @@
+{
+ "id": "SW-0905",
+ "original_url": "https://instagram.com/reel/Da7a1F5M7ic",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Da7a1F5M7ic",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by thediaryofaceopodcast",
+ "uploader": "The Diary Of A CEO - With Steven Bartlett",
+ "uploader_id": "14939143283",
+ "channel": "thediaryofaceopodcast",
+ "upload_date": "20260718",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Da7a1F5M7ic",
+ "like_count": 3790,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2008981,
+  "sha1": "b99f24f15acd4d177c8ed80fc023087cabfcbdc1"
+ },
+ "drive_file": {
+  "id": "1fKcL_Z2NFwPHuA3nPBqWhucu5mhtSi_q",
+  "name": "SW-0905.mp4",
+  "bytes": 2008981,
+  "link": "https://drive.google.com/file/d/1fKcL_Z2NFwPHuA3nPBqWhucu5mhtSi_q/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

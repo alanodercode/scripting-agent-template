@@ -1,0 +1,21 @@
+{
+ "id": "SW-0120",
+ "original_url": "https://cdn.shopify.com/videos/c/o/v/289a0f8349e04598a1cc50b429a07c1f.mp4",
+ "fetched_at": "2026-11-16T15:47:28+09:00",
+ "http_status": 200,
+ "final_url": "https://cdn.shopify.com/videos/c/o/v/289a0f8349e04598a1cc50b429a07c1f.mp4",
+ "content_type": "video/mp4",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 19849500,
+  "sha1": "25503471398c1cbd6b5b6cfb279e8a0b798ea435"
+ },
+ "drive_file": {
+  "id": "1wBsuxWPQE7oZN8hUZNfdvlmax-nUjT27",
+  "name": "SW-0120.mp4",
+  "bytes": 19849500,
+  "link": "https://drive.google.com/file/d/1wBsuxWPQE7oZN8hUZNfdvlmax-nUjT27/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

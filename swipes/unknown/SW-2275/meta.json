@@ -1,0 +1,20 @@
+{
+ "id": "SW-2275",
+ "original_url": "https://youtube.com/@alanoderso/videos",
+ "fetched_at": "2026-11-16T15:54:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/@alanoderso/videos",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Wie Geld ausgeben mehr Geld macht",
+ "uploader": "alanoderso",
+ "uploader_id": "@alanoderso",
+ "channel": "alanoderso",
+ "duration": 685,
+ "upload_date": "20250721",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=_BZpKMToPmA",
+ "view_count": 479,
+ "like_count": 28,
+ "library_status": "LINK_ONLY",
+ "library_note": "YouTube channel URL, not a single ad (download would not be the referenced ad)"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0242",
+ "original_url": "https://tiktok.com/@cinnamontoastcrunchreal/video/7522863244105518366",
+ "fetched_at": "2026-11-16T15:47:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@cinnamontoastcrunchreal/video/7522863244105518366",
+ "content_type": "text/html; charset=utf-8",
+ "title": "i don’t blame him ngl ",
+ "uploader": "cinnamontoastcrunchreal",
+ "uploader_id": "6772576956640412677",
+ "channel": "Cinnamon Toast Crunch",
+ "duration": 30,
+ "upload_date": "20250703",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@cinnamontoastcrunchreal/video/7522863244105518366",
+ "view_count": 2300000,
+ "like_count": 226600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1331778,
+  "sha1": "4b6a44ddeeb1d9fd26dfea2405f7bf1df94b78f8"
+ },
+ "drive_file": {
+  "id": "1emTz_B8Q6ImqLMxAnTFFq0SJDsL2G73a",
+  "name": "SW-0242.mp4",
+  "bytes": 1331778,
+  "link": "https://drive.google.com/file/d/1emTz_B8Q6ImqLMxAnTFFq0SJDsL2G73a/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-2596",
+ "original_url": "https://instagram.com/reel/Cw3YGm8STE5",
+ "fetched_at": "2026-11-16T15:56:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Cw3YGm8STE5",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by zeenadhalla",
+ "uploader": "VerticAlign Posture & Ergo",
+ "uploader_id": "197234163",
+ "channel": "zeenadhalla",
+ "upload_date": "20230906",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Cw3YGm8STE5",
+ "like_count": 11,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 17800498,
+  "sha1": "664f4911edc3d3c62dab0e0a18d65cf816e33a50"
+ },
+ "drive_file": {
+  "id": "1e-tTOpzbY_lA0DTBlvxRYTDQebaDF2nA",
+  "name": "SW-2596.mp4",
+  "bytes": 17800498,
+  "link": "https://drive.google.com/file/d/1e-tTOpzbY_lA0DTBlvxRYTDQebaDF2nA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

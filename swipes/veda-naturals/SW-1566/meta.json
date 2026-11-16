@@ -1,0 +1,29 @@
+{
+ "id": "SW-1566",
+ "original_url": "https://instagram.com/reel/DWpgM6CDFKq",
+ "fetched_at": "2026-11-16T15:52:42+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWpgM6CDFKq",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by nutricoachmaria",
+ "uploader": "Nutritionist Maria",
+ "uploader_id": "41404736431",
+ "channel": "nutricoachmaria",
+ "upload_date": "20260402",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWpgM6CDFKq",
+ "like_count": 369524,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1915681,
+  "sha1": "f3f7487b0cfabf7b87070790fcfa1ea3d89c46d1"
+ },
+ "drive_file": {
+  "id": "1dnICOEZD3S3nEsgG5mLsNPr_f6yfFwS5",
+  "name": "SW-1566.mp4",
+  "bytes": 1915681,
+  "link": "https://drive.google.com/file/d/1dnICOEZD3S3nEsgG5mLsNPr_f6yfFwS5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

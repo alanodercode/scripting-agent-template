@@ -1,0 +1,11 @@
+{
+ "id": "SW-0680",
+ "original_url": "https://business.facebook.com/ads/experience/confirmation?is_responsive=0&encrypted_experience_id=Q8DfBAFA4CaHjAi4PmLjHnWnFzZuaGj-dTsgjOqOWFAViblnYEo8KbkCIhPuTUsuMR5EfUe1epfJKgwG",
+ "fetched_at": "2026-11-16T15:49:52+09:00",
+ "http_status": 400,
+ "final_url": "https://business.facebook.com/ads/experience/confirmation?is_responsive=0&encrypted_experience_id=Q8DfBAFA4CaHjAi4PmLjHnWnFzZuaGj-dTsgjOqOWFAViblnYEo8KbkCIhPuTUsuMR5EfUe1epfJKgwG",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: Unsupported URL: https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fbusiness.facebook.com%2Fads%2Fexperience%2Fconfirmation%3Fis_responsive%3D0%26encrypted_experience_id%3DQ8DfBAFA4CaHjAi4PmLjHnWnFzZuaGj-dTsgjOqOWFAViblnYEo8KbkCIhPuTUsuMR5EfUe1epfJKgwG&login_options%5B0%5D=F",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: Unsupported URL: https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fbusiness.facebook.com%2Fads%2Fexperience%2Fconf"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0801",
+ "original_url": "https://instagram.com/p/DJJP2mxALcV",
+ "fetched_at": "2026-11-16T15:50:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DJJP2mxALcV",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by lucier.athletes",
+ "uploader": "LUCIER ATHLETES",
+ "uploader_id": "68750335037",
+ "channel": "lucier.athletes",
+ "upload_date": "20250502",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DJJP2mxALcV",
+ "like_count": 14979,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2602885,
+  "sha1": "a4d86e9673d29c5212e0b4dcb625602902415b7c"
+ },
+ "drive_file": {
+  "id": "1UB57aIkYwNxK4FPnMj3HXIqUokaTuhMX",
+  "name": "SW-0801.mp4",
+  "bytes": 2602885,
+  "link": "https://drive.google.com/file/d/1UB57aIkYwNxK4FPnMj3HXIqUokaTuhMX/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

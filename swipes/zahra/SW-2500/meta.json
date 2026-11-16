@@ -1,0 +1,29 @@
+{
+ "id": "SW-2500",
+ "original_url": "https://instagram.com/p/DStr9jiAK6Y",
+ "fetched_at": "2026-11-16T15:55:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DStr9jiAK6Y",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by keithbennettgolf",
+ "uploader": "Keith Bennett | Arizona Golf Coach",
+ "uploader_id": "4258416",
+ "channel": "keithbennettgolf",
+ "upload_date": "20251226",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DStr9jiAK6Y",
+ "like_count": 4141,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1507489,
+  "sha1": "2ef6b68e38a32dd5858f18d0873d6fcc9be2b647"
+ },
+ "drive_file": {
+  "id": "19IEsRDzBOSigYdom1LdvReWQCS83x_zo",
+  "name": "SW-2500.mp4",
+  "bytes": 1507489,
+  "link": "https://drive.google.com/file/d/19IEsRDzBOSigYdom1LdvReWQCS83x_zo/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

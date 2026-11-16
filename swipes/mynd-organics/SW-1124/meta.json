@@ -1,0 +1,31 @@
+{
+ "id": "SW-1124",
+ "original_url": "https://tiktok.com/@bestfindz321/video/7495864116184337710",
+ "fetched_at": "2026-11-16T15:51:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@bestfindz321/video/7495864116184337710",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Best gummies on the market #tiktokmademebuyit #tiktokshop #eddie #edd...",
+ "uploader": "johnsbestfindz",
+ "uploader_id": "6775333607537214469",
+ "channel": "johnsbestfindz",
+ "duration": 47,
+ "upload_date": "20250421",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@bestfindz321/video/7495864116184337710",
+ "view_count": 774800,
+ "like_count": 13000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5818911,
+  "sha1": "832df59c4fdc2c4c754fff4c568e440ea3b90f6d"
+ },
+ "drive_file": {
+  "id": "1ci8A4kGFIzNnpa0U9XJBY-6VrikHXjLK",
+  "name": "SW-1124.mp4",
+  "bytes": 5818911,
+  "link": "https://drive.google.com/file/d/1ci8A4kGFIzNnpa0U9XJBY-6VrikHXjLK/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

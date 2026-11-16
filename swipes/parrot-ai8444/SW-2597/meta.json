@@ -1,0 +1,29 @@
+{
+ "id": "SW-2597",
+ "original_url": "https://instagram.com/reel/DFTlQEAzQpn",
+ "fetched_at": "2026-11-16T15:56:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DFTlQEAzQpn",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by mmecentral",
+ "uploader": "Memecentral",
+ "uploader_id": "71678768502",
+ "channel": "mmecentral",
+ "upload_date": "20250126",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DFTlQEAzQpn",
+ "like_count": 906,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3137282,
+  "sha1": "3948661700d67919397b29853fa883545ef4b7af"
+ },
+ "drive_file": {
+  "id": "1KotPRZ2c4p1QH4RCot9oslJFQ3E254og",
+  "name": "SW-2597.mp4",
+  "bytes": 3137282,
+  "link": "https://drive.google.com/file/d/1KotPRZ2c4p1QH4RCot9oslJFQ3E254og/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

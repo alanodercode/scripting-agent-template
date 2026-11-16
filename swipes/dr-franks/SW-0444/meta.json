@@ -1,0 +1,31 @@
+{
+ "id": "SW-0444",
+ "original_url": "https://youtube.com/watch?v=KCrqUdnX3uk",
+ "fetched_at": "2026-11-16T15:48:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=KCrqUdnX3uk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "What The Winners Of The Biggest Loser Look Like Now",
+ "uploader": "The List",
+ "uploader_id": "@TheList",
+ "channel": "The List",
+ "duration": 707,
+ "upload_date": "20190306",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=KCrqUdnX3uk",
+ "view_count": 3264417,
+ "like_count": 20083,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 59824837,
+  "sha1": "4f27fa5002ffd2dc16ed36d62f5f162faa7cd5f8"
+ },
+ "drive_file": {
+  "id": "1FM8bYak4JyAZBC2eaCGMoZYNLK9TzYve",
+  "name": "SW-0444.mp4",
+  "bytes": 59824837,
+  "link": "https://drive.google.com/file/d/1FM8bYak4JyAZBC2eaCGMoZYNLK9TzYve/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

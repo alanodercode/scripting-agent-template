@@ -1,0 +1,20 @@
+{
+ "id": "SW-2295",
+ "original_url": "https://youtube.com/shorts/KnPc-P7V53k",
+ "fetched_at": "2026-11-16T15:54:36+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/KnPc-P7V53k",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Showers are too sensitive #shorts",
+ "uploader": "GarrettTheCarrot",
+ "uploader_id": "@GarrettTheCarrot",
+ "channel": "GarrettTheCarrot",
+ "duration": 7,
+ "upload_date": "20230926",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=KnPc-P7V53k",
+ "view_count": 119162482,
+ "like_count": 4412235,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] KnPc-P7V53k: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

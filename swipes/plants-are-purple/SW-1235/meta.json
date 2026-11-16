@@ -1,0 +1,29 @@
+{
+ "id": "SW-1235",
+ "original_url": "https://facebook.com/reel/767843251938846",
+ "fetched_at": "2026-11-16T15:51:48+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/reel/767843251938846",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "1.2M views · 7.5K reactions | I can think of one negative thing about cream makeup but the benefits outweigh that, especially for mature skin #makeupforover40 #antiagingmakeup #matureskinmakeup | Easy, Everyday Makeup",
+ "uploader": "Easy, Everyday Makeup",
+ "uploader_id": "100090896280355",
+ "duration": 64.3,
+ "upload_date": "20240222",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=767843251938846&_rdr",
+ "view_count": 469143,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2790347,
+  "sha1": "8a80b047d137d10a9774852366b630a5aa063f7f"
+ },
+ "drive_file": {
+  "id": "1uNpKv3QZ0mQoF0cQzzIOXk3Y_nP2PKJX",
+  "name": "SW-1235.mp4",
+  "bytes": 2790347,
+  "link": "https://drive.google.com/file/d/1uNpKv3QZ0mQoF0cQzzIOXk3Y_nP2PKJX/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

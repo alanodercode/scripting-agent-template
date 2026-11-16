@@ -1,0 +1,31 @@
+{
+ "id": "SW-0347",
+ "original_url": "https://tiktok.com/@themassageguide/video/7562988902265670943",
+ "fetched_at": "2026-11-16T15:48:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@themassageguide/video/7562988902265670943",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Nobody talks about how much harder it is for men in the massage indus...",
+ "uploader": "themassageguide",
+ "uploader_id": "7560515899498054711",
+ "channel": "theMassageGuide",
+ "duration": 49,
+ "upload_date": "20251019",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@themassageguide/video/7562988902265670943",
+ "view_count": 94000,
+ "like_count": 1543,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2188296,
+  "sha1": "2ceb9c003a2e24f059a2b901eae9a90a1f4ce4e6"
+ },
+ "drive_file": {
+  "id": "1usulwCcyiBy-prMHma8SruJ5cfCSsuuD",
+  "name": "SW-0347.mp4",
+  "bytes": 2188296,
+  "link": "https://drive.google.com/file/d/1usulwCcyiBy-prMHma8SruJ5cfCSsuuD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

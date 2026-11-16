@@ -1,0 +1,29 @@
+{
+ "id": "SW-0015",
+ "original_url": "https://instagram.com/reel/DKxH0gqqLOx",
+ "fetched_at": "2026-11-16T15:47:08+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DKxH0gqqLOx",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ayafit_store",
+ "uploader": "آيــة ستور | تجهيزات رياضية",
+ "uploader_id": "40826748834",
+ "channel": "ayafit_store",
+ "upload_date": "20250611",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DKxH0gqqLOx",
+ "like_count": 16949,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 599626,
+  "sha1": "03fe86eba53ae18017717b66f0438512f4d8373a"
+ },
+ "drive_file": {
+  "id": "1bdLbk_xdlJTrn3acIOz3agiO1jmhg7se",
+  "name": "SW-0015.mp4",
+  "bytes": 599626,
+  "link": "https://drive.google.com/file/d/1bdLbk_xdlJTrn3acIOz3agiO1jmhg7se/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

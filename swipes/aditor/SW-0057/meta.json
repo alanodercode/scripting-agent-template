@@ -1,0 +1,29 @@
+{
+ "id": "SW-0057",
+ "original_url": "https://instagram.com/reel/DbK4ecVguUR",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbK4ecVguUR",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by fuesueeeeee",
+ "uploader": "Fuesue",
+ "uploader_id": "56560691945",
+ "channel": "fuesueeeeee",
+ "upload_date": "20260724",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbK4ecVguUR",
+ "like_count": 24877,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1846239,
+  "sha1": "1b098c209cdadd6bd17f14ba1acf6e0a3a50c0a7"
+ },
+ "drive_file": {
+  "id": "1TwgxEqmZAe2suKkU-kJbiG5TvdTVBbkG",
+  "name": "SW-0057.mp4",
+  "bytes": 1846239,
+  "link": "https://drive.google.com/file/d/1TwgxEqmZAe2suKkU-kJbiG5TvdTVBbkG/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

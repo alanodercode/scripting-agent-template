@@ -1,0 +1,29 @@
+{
+ "id": "SW-1615",
+ "original_url": "https://instagram.com/p/DWRtsvigA91",
+ "fetched_at": "2026-11-16T15:52:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DWRtsvigA91",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by medizinmonitor52",
+ "uploader": "Medizinmonitor",
+ "uploader_id": "63848697263",
+ "channel": "medizinmonitor52",
+ "upload_date": "20260324",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DWRtsvigA91",
+ "like_count": 209,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5603980,
+  "sha1": "b6006dbb33d013e5379939f422654f0e02f05367"
+ },
+ "drive_file": {
+  "id": "1k_O59SCYTUmiuWiFTlDqvRk0oLhjf2IA",
+  "name": "SW-1615.mp4",
+  "bytes": 5603980,
+  "link": "https://drive.google.com/file/d/1k_O59SCYTUmiuWiFTlDqvRk0oLhjf2IA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

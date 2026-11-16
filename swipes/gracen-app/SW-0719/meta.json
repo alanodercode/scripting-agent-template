@@ -1,0 +1,29 @@
+{
+ "id": "SW-0719",
+ "original_url": "https://instagram.com/p/DTSxGP5EsVD",
+ "fetched_at": "2026-11-16T15:49:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DTSxGP5EsVD",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by dennisgorcea",
+ "uploader": "Dennis Gorcea",
+ "uploader_id": "35793859",
+ "channel": "dennisgorcea",
+ "upload_date": "20260109",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DTSxGP5EsVD",
+ "like_count": 220011,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 16117660,
+  "sha1": "2357b2be70f30daa901faa24d14a129ebe2fabe1"
+ },
+ "drive_file": {
+  "id": "1-uDxCipR3ICNQm855XnQVPVGx37PkfC_",
+  "name": "SW-0719.mp4",
+  "bytes": 16117660,
+  "link": "https://drive.google.com/file/d/1-uDxCipR3ICNQm855XnQVPVGx37PkfC_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

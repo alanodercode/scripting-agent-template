@@ -1,0 +1,29 @@
+{
+ "id": "SW-0815",
+ "original_url": "https://instagram.com/reel/DUTuumbEWAN",
+ "fetched_at": "2026-11-16T15:50:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DUTuumbEWAN",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by marcellaortopedista",
+ "uploader": "Marcella Rodrigues OrtoAcademy ®",
+ "uploader_id": "11318931763",
+ "channel": "marcellaortopedista",
+ "upload_date": "20260203",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DUTuumbEWAN",
+ "like_count": 12038,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2302000,
+  "sha1": "f5a15dc59f68b2048a3601b762d87cff4c48b79e"
+ },
+ "drive_file": {
+  "id": "1TDsYig4gAXNX-OxRUCIGINJDof10Jflp",
+  "name": "SW-0815.mp4",
+  "bytes": 2302000,
+  "link": "https://drive.google.com/file/d/1TDsYig4gAXNX-OxRUCIGINJDof10Jflp/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

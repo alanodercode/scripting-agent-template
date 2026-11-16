@@ -1,0 +1,31 @@
+{
+ "id": "SW-2593",
+ "original_url": "https://tiktok.com/@jennlashley_/video/7226413746715987243",
+ "fetched_at": "2026-11-16T15:56:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@jennlashley_/video/7226413746715987243",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Fix Your Back Hump program enrollment closes on May 1st. Only 4 days ...",
+ "uploader": "jennlashley_",
+ "uploader_id": "6765683454283547653",
+ "channel": "Jenn | Posture & Fitness Coach",
+ "duration": 38,
+ "upload_date": "20230426",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@jennlashley_/video/7226413746715987243",
+ "view_count": 220300,
+ "like_count": 10200,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3896097,
+  "sha1": "46994acff5d1b258f98e62dbaf6be88a0839dd6b"
+ },
+ "drive_file": {
+  "id": "1tAbJ8erXWHH0DM_c2RIjvEDB0GSRHVw3",
+  "name": "SW-2593.mp4",
+  "bytes": 3896097,
+  "link": "https://drive.google.com/file/d/1tAbJ8erXWHH0DM_c2RIjvEDB0GSRHVw3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

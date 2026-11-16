@@ -1,0 +1,29 @@
+{
+ "id": "SW-2491",
+ "original_url": "https://instagram.com/p/DQa1k9FAFLf",
+ "fetched_at": "2026-11-16T15:55:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQa1k9FAFLf",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bethennyfrankel",
+ "uploader": "Bethenny Frankel",
+ "uploader_id": "53438387",
+ "channel": "bethennyfrankel",
+ "upload_date": "20251030",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQa1k9FAFLf",
+ "like_count": 3908,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8345614,
+  "sha1": "01a471b984fbef0b630559d59c8a079c9b9c80f6"
+ },
+ "drive_file": {
+  "id": "1GQY3xYWq_m_KxTCDoqzk7lQXb_fd60Ro",
+  "name": "SW-2491.mp4",
+  "bytes": 8345614,
+  "link": "https://drive.google.com/file/d/1GQY3xYWq_m_KxTCDoqzk7lQXb_fd60Ro/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

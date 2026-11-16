@@ -1,0 +1,20 @@
+{
+ "id": "SW-2245",
+ "original_url": "https://youtube.com/watch?v=hPkOcj2gZ4Q",
+ "fetched_at": "2026-11-16T15:54:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=hPkOcj2gZ4Q",
+ "content_type": "text/html; charset=utf-8",
+ "title": "10 Teile, die jeder Mann diesen Sommer braucht",
+ "uploader": "Der Stilberater | Justus Hansen",
+ "uploader_id": "@derstilberater",
+ "channel": "Der Stilberater | Justus Hansen",
+ "duration": 689,
+ "upload_date": "20250511",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=hPkOcj2gZ4Q",
+ "view_count": 139094,
+ "like_count": 4601,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] hPkOcj2gZ4Q: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

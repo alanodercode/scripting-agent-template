@@ -1,0 +1,31 @@
+{
+ "id": "SW-0291",
+ "original_url": "https://youtube.com/watch?v=QiJe2t_fO0w",
+ "fetched_at": "2026-11-16T15:48:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=QiJe2t_fO0w",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Are safety razors better for your skin?",
+ "uploader": "TATARA Razors",
+ "uploader_id": "@tatara.razors",
+ "channel": "TATARA Razors",
+ "duration": 29,
+ "upload_date": "20230824",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=QiJe2t_fO0w",
+ "view_count": 1654838,
+ "like_count": 7515,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1035021,
+  "sha1": "b8ad6c0d359d3004903d6c6e882c5c7754781547"
+ },
+ "drive_file": {
+  "id": "1zovyFic3W7uVfWdq9LwDPVOe_pKDM5JV",
+  "name": "SW-0291.mp4",
+  "bytes": 1035021,
+  "link": "https://drive.google.com/file/d/1zovyFic3W7uVfWdq9LwDPVOe_pKDM5JV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

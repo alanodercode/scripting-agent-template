@@ -1,0 +1,29 @@
+{
+ "id": "SW-0047",
+ "original_url": "https://instagram.com/p/DMxjOM2M1EU",
+ "fetched_at": "2026-11-16T15:47:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMxjOM2M1EU",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by nicohummel_",
+ "uploader": "Nico Hummel",
+ "uploader_id": "399119016",
+ "channel": "nicohummel_",
+ "upload_date": "20250731",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMxjOM2M1EU",
+ "like_count": 0,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1606230,
+  "sha1": "e44f9951fb6c01573f6151144f29c02038f5bde4"
+ },
+ "drive_file": {
+  "id": "1y1bO689UzHtpGMDjr00Lr6mprZuimFMu",
+  "name": "SW-0047.mp4",
+  "bytes": 1606230,
+  "link": "https://drive.google.com/file/d/1y1bO689UzHtpGMDjr00Lr6mprZuimFMu/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

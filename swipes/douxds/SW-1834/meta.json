@@ -1,0 +1,29 @@
+{
+ "id": "SW-1834",
+ "original_url": "https://instagram.com/p/DPuoC2OAqh8",
+ "fetched_at": "2026-11-16T15:53:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DPuoC2OAqh8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by the.pov.show",
+ "uploader": "",
+ "uploader_id": "71834400537",
+ "channel": "the.pov.show",
+ "upload_date": "20251013",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DPuoC2OAqh8",
+ "like_count": 230994,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4553871,
+  "sha1": "e9cb590ea115e60568000dcffc39e0d3874ecb68"
+ },
+ "drive_file": {
+  "id": "1q6u3g0vvZJ4GBpCcwYNLyjMX1Uzxe8I_",
+  "name": "SW-1834.mp4",
+  "bytes": 4553871,
+  "link": "https://drive.google.com/file/d/1q6u3g0vvZJ4GBpCcwYNLyjMX1Uzxe8I_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

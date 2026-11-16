@@ -1,0 +1,20 @@
+{
+ "id": "SW-1783",
+ "original_url": "https://youtube.com/watch?v=NXpdyAWLDas",
+ "fetched_at": "2026-11-16T15:53:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=NXpdyAWLDas",
+ "content_type": "text/html; charset=utf-8",
+ "title": "AI Generated Videos Just Changed Forever",
+ "uploader": "Marques Brownlee",
+ "uploader_id": "@mkbhd",
+ "channel": "Marques Brownlee",
+ "duration": 722,
+ "upload_date": "20240216",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=NXpdyAWLDas",
+ "view_count": 9493761,
+ "like_count": 319769,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] NXpdyAWLDas: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

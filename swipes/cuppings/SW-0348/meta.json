@@ -1,0 +1,31 @@
+{
+ "id": "SW-0348",
+ "original_url": "https://tiktok.com/@themetropolitanspa/video/7435011455851826478",
+ "fetched_at": "2026-11-16T15:48:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@themetropolitanspa/video/7435011455851826478",
+ "content_type": "text/html; charset=utf-8",
+ "title": "l'm a Massage Therapist - of course I love all of my clients! Let's a...",
+ "uploader": "refinerywellness",
+ "uploader_id": "7392020014360986666",
+ "channel": "The Refinery Wellness",
+ "duration": 18,
+ "upload_date": "20241108",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@themetropolitanspa/video/7435011455851826478",
+ "view_count": 164400,
+ "like_count": 2212,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1264550,
+  "sha1": "263ebe01b8fffae4eac27bc02fbd940e41b0d93f"
+ },
+ "drive_file": {
+  "id": "1_eaQbXzLtZXldtpv2Bn8NQvAPHAViqQC",
+  "name": "SW-0348.mp4",
+  "bytes": 1264550,
+  "link": "https://drive.google.com/file/d/1_eaQbXzLtZXldtpv2Bn8NQvAPHAViqQC/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

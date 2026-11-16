@@ -1,0 +1,31 @@
+{
+ "id": "SW-0811",
+ "original_url": "https://youtube.com/watch?v=Y9j3heYZAk8",
+ "fetched_at": "2026-11-16T15:50:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Y9j3heYZAk8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Peter Falls and Hurts His Knee, Family Guy S02E20",
+ "uploader": "A Google User",
+ "uploader_id": "@agoogleuser5976",
+ "channel": "A Google User",
+ "duration": 29,
+ "upload_date": "20140517",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Y9j3heYZAk8",
+ "view_count": 2535900,
+ "like_count": 22900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 843784,
+  "sha1": "6ddcb92dc35469ad6d566b4be16e7cec845c90ab"
+ },
+ "drive_file": {
+  "id": "1V6_AoHUzo-BEP_tnc5gwqguZ5E1jbyya",
+  "name": "SW-0811.mp4",
+  "bytes": 843784,
+  "link": "https://drive.google.com/file/d/1V6_AoHUzo-BEP_tnc5gwqguZ5E1jbyya/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

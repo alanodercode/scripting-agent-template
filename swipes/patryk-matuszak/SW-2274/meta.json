@@ -1,0 +1,29 @@
+{
+ "id": "SW-2274",
+ "original_url": "https://instagram.com/reel/DBeOvifRURf",
+ "fetched_at": "2026-11-16T15:54:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DBeOvifRURf",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by devinjatho",
+ "uploader": "Devin Jatho",
+ "uploader_id": "7310432158",
+ "channel": "devinjatho",
+ "upload_date": "20241023",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DBeOvifRURf",
+ "like_count": 4921,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2228278,
+  "sha1": "6f40bc721eb6d25c531f388c68125379e1424c07"
+ },
+ "drive_file": {
+  "id": "14f-qHKmJePlj8snpKxv4eAi3hRTmfpnl",
+  "name": "SW-2274.mp4",
+  "bytes": 2228278,
+  "link": "https://drive.google.com/file/d/14f-qHKmJePlj8snpKxv4eAi3hRTmfpnl/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

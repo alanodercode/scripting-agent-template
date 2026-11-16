@@ -1,0 +1,29 @@
+{
+ "id": "SW-0565",
+ "original_url": "https://instagram.com/reel/DaKTNcuTrrR",
+ "fetched_at": "2026-11-16T15:49:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DaKTNcuTrrR",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by culinory.pet",
+ "uploader": "ECHO ☀️🇸🇬",
+ "uploader_id": "50053111175",
+ "channel": "culinory.pet",
+ "upload_date": "20260629",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DaKTNcuTrrR",
+ "like_count": 322666,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1816031,
+  "sha1": "5df12f47481526d83d15d7dc18725a980bbedd04"
+ },
+ "drive_file": {
+  "id": "1JNju660WJYpg6EzJ81gTFyYoIDRi9O3x",
+  "name": "SW-0565.mp4",
+  "bytes": 1816031,
+  "link": "https://drive.google.com/file/d/1JNju660WJYpg6EzJ81gTFyYoIDRi9O3x/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

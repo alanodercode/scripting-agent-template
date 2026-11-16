@@ -1,0 +1,10 @@
+{
+ "id": "SW-0142",
+ "original_url": "https://static-2.gethookd.ai/media/ads_media/28474333/515371691_758855246566716_2890515169693974276_n-1.mp4",
+ "fetched_at": "2026-11-16T15:47:32+09:00",
+ "http_status": 0,
+ "final_url": "https://static-2.gethookd.ai/media/ads_media/28474333/515371691_758855246566716_2890515169693974276_n-1.mp4",
+ "content_type": "",
+ "library_status": "LINK_ONLY",
+ "library_note": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1029)>"
+}

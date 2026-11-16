@@ -1,0 +1,29 @@
+{
+ "id": "SW-0219",
+ "original_url": "https://instagram.com/p/DFklpn6A-aN",
+ "fetched_at": "2026-11-16T15:47:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DFklpn6A-aN",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by startup.brandone",
+ "uploader": "Official BRANDONE™",
+ "uploader_id": "64621656258",
+ "channel": "startup.brandone",
+ "upload_date": "20250202",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DFklpn6A-aN",
+ "like_count": 6621,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 794330,
+  "sha1": "1a3c5ae9262bed65ad80cd2f46ccc6d227bfcbfb"
+ },
+ "drive_file": {
+  "id": "1GQ50bkN42uqLYRRou0ZeTsrsikHRR1az",
+  "name": "SW-0219.mp4",
+  "bytes": 794330,
+  "link": "https://drive.google.com/file/d/1GQ50bkN42uqLYRRou0ZeTsrsikHRR1az/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

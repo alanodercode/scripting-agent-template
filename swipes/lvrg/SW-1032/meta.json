@@ -1,0 +1,11 @@
+{
+ "id": "SW-1032",
+ "original_url": "https://facebook.com/apothekengesundheitstipps/posts/pfbid02NfQ41Mxr9D7mXmaq6BGKCGjgUdKnjNFQd2xxFUXofiMqHoAAqRzhn2U9Scz9uqzKl",
+ "fetched_at": "2026-11-16T15:51:03+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/apothekengesundheitstipps/posts/pfbid02NfQ41Mxr9D7mXmaq6BGKCGjgUdKnjNFQd2xxFUXofiMqHoAAqRzhn2U9Scz9uqzKl",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [facebook] pfbid02NfQ41Mxr9D7mXmaq6BGKCGjgUdKnjNFQd2xxFUXofiMqHoAAqRzhn2U9Scz9uqzKl: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [facebook] pfbid02NfQ41Mxr9D7mXmaq6BGKCGjgUdKnjNFQd2xxFUXofiMqHoAAqRzhn2U9Scz9uqzKl: Unable to download webpage: HTTP Error 404: Not Found (caused by <HT"
+}

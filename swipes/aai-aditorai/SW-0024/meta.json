@@ -1,0 +1,29 @@
+{
+ "id": "SW-0024",
+ "original_url": "https://instagram.com/reel/DHyXruYNQnf",
+ "fetched_at": "2026-11-16T15:47:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DHyXruYNQnf",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by 100xengineers",
+ "uploader": "100xEngineers",
+ "uploader_id": "59144133226",
+ "channel": "100xengineers",
+ "upload_date": "20250329",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DHyXruYNQnf",
+ "like_count": 4859,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1545109,
+  "sha1": "ede1de6db43a33ce8e40b36a685f51089de5dbcc"
+ },
+ "drive_file": {
+  "id": "1xKS5jvjlR7oHA5mOA78vSJfyuMqlBCJU",
+  "name": "SW-0024.mp4",
+  "bytes": 1545109,
+  "link": "https://drive.google.com/file/d/1xKS5jvjlR7oHA5mOA78vSJfyuMqlBCJU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

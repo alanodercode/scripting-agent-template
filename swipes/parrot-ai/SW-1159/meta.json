@@ -1,0 +1,29 @@
+{
+ "id": "SW-1159",
+ "original_url": "https://instagram.com/reel/DE5kjkFy69a",
+ "fetched_at": "2026-11-16T15:51:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DE5kjkFy69a",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by techjoyce",
+ "uploader": "TechJoyce",
+ "uploader_id": "52519543083",
+ "channel": "techjoyce",
+ "upload_date": "20250116",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DE5kjkFy69a",
+ "like_count": 151926,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2886191,
+  "sha1": "e444998703833b0c15f6df06d78c02e0771e4418"
+ },
+ "drive_file": {
+  "id": "13siwWUuC2EIy6xF_Bw_3ktmktrQrOAcX",
+  "name": "SW-1159.mp4",
+  "bytes": 2886191,
+  "link": "https://drive.google.com/file/d/13siwWUuC2EIy6xF_Bw_3ktmktrQrOAcX/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

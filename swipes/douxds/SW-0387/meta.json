@@ -1,0 +1,29 @@
+{
+ "id": "SW-0387",
+ "original_url": "https://facebook.com/douxds/videos/1357743418434005",
+ "fetched_at": "2026-11-16T15:48:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/douxds/videos/1357743418434005",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Break Free From Bumps and Dark Marks",
+ "uploader": "douxds",
+ "uploader_id": "100072090439606",
+ "duration": 496.576,
+ "upload_date": "20230811",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/douxds/videos/1357743418434005",
+ "view_count": 28633066,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 19421515,
+  "sha1": "f3670ae0326e333ecfb9f8abab4e3d13a29b59e1"
+ },
+ "drive_file": {
+  "id": "1DvifIQo5Q3MGL6y8Lr9enevOCTsYC_wz",
+  "name": "SW-0387.mp4",
+  "bytes": 19421515,
+  "link": "https://drive.google.com/file/d/1DvifIQo5Q3MGL6y8Lr9enevOCTsYC_wz/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

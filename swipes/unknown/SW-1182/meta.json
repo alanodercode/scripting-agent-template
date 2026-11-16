@@ -1,0 +1,11 @@
+{
+ "id": "SW-1182",
+ "original_url": "https://vm.tiktok.com/ZGdQbUs8w",
+ "fetched_at": "2026-11-16T15:51:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@zach.zlarp/video/7688473585559555350?_r=1&_t=ZG-99yaeaE4hoO",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [TikTok] 7688473585559555350: Your IP address is blocked from accessing this post",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7688473585559555350: Your IP address is blocked from accessing this post"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0051",
+ "original_url": "https://instagram.com/p/DL0L23TOwS8",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DL0L23TOwS8",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by whop",
+ "uploader": "Whop",
+ "uploader_id": "62939081215",
+ "channel": "whop",
+ "upload_date": "20250707",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DL0L23TOwS8",
+ "like_count": 44790,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10404404,
+  "sha1": "f15b34bc87f5d595d18ebae6deab950ddc3e1ef6"
+ },
+ "drive_file": {
+  "id": "12BMtalPNLjEdkzDqYzDtvbeWbicZQbS3",
+  "name": "SW-0051.mp4",
+  "bytes": 10404404,
+  "link": "https://drive.google.com/file/d/12BMtalPNLjEdkzDqYzDtvbeWbicZQbS3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

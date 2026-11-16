@@ -1,0 +1,29 @@
+{
+ "id": "SW-0786",
+ "original_url": "https://instagram.com/p/C60hPTCN27P",
+ "fetched_at": "2026-11-16T15:50:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/C60hPTCN27P",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by douxds",
+ "uploader": "douxds = dudes",
+ "uploader_id": "37459429419",
+ "channel": "douxds",
+ "upload_date": "20240511",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/C60hPTCN27P",
+ "like_count": 12483,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 14455059,
+  "sha1": "a7eeab04eedeb538530f66ffdcaa61e10286a1ea"
+ },
+ "drive_file": {
+  "id": "1g1Uh9dQBN-0BNO8nhjWuN1XOTDuxk4Pd",
+  "name": "SW-0786.mp4",
+  "bytes": 14455059,
+  "link": "https://drive.google.com/file/d/1g1Uh9dQBN-0BNO8nhjWuN1XOTDuxk4Pd/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

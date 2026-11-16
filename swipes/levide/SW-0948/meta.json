@@ -1,0 +1,31 @@
+{
+ "id": "SW-0948",
+ "original_url": "https://youtube.com/shorts/5H9CnTwf4pI",
+ "fetched_at": "2026-11-16T15:50:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/5H9CnTwf4pI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Beginner Exercises to Help with Sitting and Standing Up from the Toilet",
+ "uploader": "Justin Agustin",
+ "uploader_id": "@JustinAgustin",
+ "channel": "Justin Agustin",
+ "duration": 60,
+ "upload_date": "20240510",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=5H9CnTwf4pI",
+ "view_count": 10708,
+ "like_count": 647,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1740241,
+  "sha1": "3acc8d133a0c1d86eaabd28cfc22caeffcd7c484"
+ },
+ "drive_file": {
+  "id": "1TeYF76mUiaNcBviPwoD9czeXcreP-wlg",
+  "name": "SW-0948.mp4",
+  "bytes": 1740241,
+  "link": "https://drive.google.com/file/d/1TeYF76mUiaNcBviPwoD9czeXcreP-wlg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

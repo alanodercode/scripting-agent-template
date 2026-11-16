@@ -1,0 +1,30 @@
+{
+ "id": "SW-0971",
+ "original_url": "https://youtube.com/watch?v=lKgcKsCDcFg",
+ "fetched_at": "2026-11-16T15:50:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=lKgcKsCDcFg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Stunts Cheer",
+ "uploader": "Captain Joz - Topic",
+ "channel": "Captain Joz - Topic",
+ "duration": 145,
+ "upload_date": "20260518",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=lKgcKsCDcFg",
+ "view_count": 5210,
+ "like_count": 74,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7212567,
+  "sha1": "24bc37c6598e0b7427befce9e0cd7668ff924ee7"
+ },
+ "drive_file": {
+  "id": "1fHCQM94QEfU92MTNA3xiIoHCojE3lmz9",
+  "name": "SW-0971.mp4",
+  "bytes": 7212567,
+  "link": "https://drive.google.com/file/d/1fHCQM94QEfU92MTNA3xiIoHCojE3lmz9/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

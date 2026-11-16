@@ -1,0 +1,31 @@
+{
+ "id": "SW-0644",
+ "original_url": "https://tiktok.com/@melisabaniz/video/7554037874124147971",
+ "fetched_at": "2026-11-16T15:49:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@melisabaniz/video/7554037874124147971",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Goldwell ist eine Marke im Friseursalon Niveau und stellt wirklich nu...",
+ "uploader": "melisabaniz",
+ "uploader_id": "6903989828704322561",
+ "channel": "Mi wie Melis",
+ "duration": 39,
+ "upload_date": "20250925",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@melisabaniz/video/7554037874124147971",
+ "view_count": 308300,
+ "like_count": 573,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5399464,
+  "sha1": "38b81c09d4f7e61c373e95ec47f0ddb3668f6466"
+ },
+ "drive_file": {
+  "id": "1pI2Kw13QsE8QuWRI2Xiyb2oZH5zahlFi",
+  "name": "SW-0644.mp4",
+  "bytes": 5399464,
+  "link": "https://drive.google.com/file/d/1pI2Kw13QsE8QuWRI2Xiyb2oZH5zahlFi/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

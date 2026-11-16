@@ -1,0 +1,29 @@
+{
+ "id": "SW-0875",
+ "original_url": "https://instagram.com/p/DLJMwmfsmF7",
+ "fetched_at": "2026-11-16T15:50:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DLJMwmfsmF7",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by contourinsoles",
+ "uploader": "",
+ "uploader_id": "75601121766",
+ "channel": "contourinsoles",
+ "upload_date": "20250621",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DLJMwmfsmF7",
+ "like_count": 65,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1545435,
+  "sha1": "e5877f58d4c3ccbd9b6ef681149c75844bfd0bda"
+ },
+ "drive_file": {
+  "id": "1U5KoV7PhngnJ9YRh5qBaC5cUhodBHmf2",
+  "name": "SW-0875.mp4",
+  "bytes": 1545435,
+  "link": "https://drive.google.com/file/d/1U5KoV7PhngnJ9YRh5qBaC5cUhodBHmf2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

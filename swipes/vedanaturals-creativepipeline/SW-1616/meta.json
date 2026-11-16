@@ -1,0 +1,29 @@
+{
+ "id": "SW-1616",
+ "original_url": "https://instagram.com/p/DZWlSnssXFi",
+ "fetched_at": "2026-11-16T15:52:50+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZWlSnssXFi",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by im8health",
+ "uploader": "IM8",
+ "uploader_id": "65920912445",
+ "channel": "im8health",
+ "upload_date": "20260609",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZWlSnssXFi",
+ "like_count": 698,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6197307,
+  "sha1": "aa2f6e6a236ac6457ef5e16b0ee00347239019fc"
+ },
+ "drive_file": {
+  "id": "1nwG8Fhe53IFbHIaJCUqAGbdCf-_tg5iX",
+  "name": "SW-1616.mp4",
+  "bytes": 6197307,
+  "link": "https://drive.google.com/file/d/1nwG8Fhe53IFbHIaJCUqAGbdCf-_tg5iX/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "SW-0509",
+ "original_url": "https://dropbox.com/scl/fo/5ym4h80kp07btt380one3/AMaR85j-jxpSQ5DRZGZ4994?rlkey=985mcsduu98y82om8ojz0j7ws&st=9nvijdi4&dl=0",
+ "fetched_at": "2026-11-16T15:49:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.dropbox.com/scl/fo/5ym4h80kp07btt380one3/AMaR85j-jxpSQ5DRZGZ4994?rlkey=985mcsduu98y82om8ojz0j7ws&st=9nvijdi4&dl=0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "AMaR85j-jxpSQ5DRZGZ4994",
+ "extractor": "Dropbox",
+ "webpage_url": "https://dropbox.com/scl/fo/5ym4h80kp07btt380one3/AMaR85j-jxpSQ5DRZGZ4994?rlkey=985mcsduu98y82om8ojz0j7ws&st=9nvijdi4&dl=0",
+ "local_file": {
+  "name": "statics.zip",
+  "bytes": 10076458,
+  "sha1": "5d3f37891447b73fd2319ab20a4b6dcd9374bb9f"
+ },
+ "drive_file": {
+  "id": "117vIGVo3m0w-diFCZAQ5La5YmjXwwzY6",
+  "name": "SW-0509.zip",
+  "bytes": 10076458,
+  "link": "https://drive.google.com/file/d/117vIGVo3m0w-diFCZAQ5La5YmjXwwzY6/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

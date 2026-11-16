@@ -1,0 +1,31 @@
+{
+ "id": "SW-0921",
+ "original_url": "https://tiktok.com/@iomilifestyle/video/7174270493883649326",
+ "fetched_at": "2026-11-16T15:50:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@iomilifestyle/video/7174270493883649326",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How we fit a whole semester of knowledge onto a piece of paper. DM us...",
+ "uploader": "iomilifestyle",
+ "uploader_id": "7107721167410955310",
+ "channel": "Ioana & Michelle",
+ "duration": 14,
+ "upload_date": "20221207",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@iomilifestyle/video/7174270493883649326",
+ "view_count": 1600000,
+ "like_count": 119700,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2975731,
+  "sha1": "3699b7acb3d4851137f8a290be0c7fdae0121568"
+ },
+ "drive_file": {
+  "id": "1d0erAUN9HgM5n2fHcsLEPZiblaumzWKw",
+  "name": "SW-0921.mp4",
+  "bytes": 2975731,
+  "link": "https://drive.google.com/file/d/1d0erAUN9HgM5n2fHcsLEPZiblaumzWKw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

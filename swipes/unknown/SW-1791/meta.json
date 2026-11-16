@@ -1,0 +1,20 @@
+{
+ "id": "SW-1791",
+ "original_url": "https://youtube.com/watch?v=qVVMLDE5CIc",
+ "fetched_at": "2026-11-16T15:53:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=qVVMLDE5CIc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Meine Editor zu Liegestützen zwingen",
+ "uploader": "alanoderso",
+ "uploader_id": "@alanoderso",
+ "channel": "alanoderso",
+ "duration": 423,
+ "upload_date": "20250602",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=qVVMLDE5CIc",
+ "view_count": 231,
+ "like_count": 16,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] qVVMLDE5CIc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

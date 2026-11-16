@@ -1,0 +1,29 @@
+{
+ "id": "SW-2437",
+ "original_url": "https://instagram.com/reel/C-zbxRkCYLT",
+ "fetched_at": "2026-11-16T15:55:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C-zbxRkCYLT",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by serozerov",
+ "uploader": "Sergey Ozerov",
+ "uploader_id": "30012014950",
+ "channel": "serozerov",
+ "upload_date": "20240818",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C-zbxRkCYLT",
+ "like_count": 5444,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1293346,
+  "sha1": "c312e1898e77fa0294fa0d738706f80dfb1c2e4d"
+ },
+ "drive_file": {
+  "id": "1KYagJXXtG7iW9riY2aXj3sfO4OcmkqSZ",
+  "name": "SW-2437.mp4",
+  "bytes": 1293346,
+  "link": "https://drive.google.com/file/d/1KYagJXXtG7iW9riY2aXj3sfO4OcmkqSZ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

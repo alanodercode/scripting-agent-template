@@ -1,0 +1,29 @@
+{
+ "id": "SW-0807",
+ "original_url": "https://instagram.com/p/DCpyQpKgUVQ",
+ "fetched_at": "2026-11-16T15:50:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DCpyQpKgUVQ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by oxybio.co",
+ "uploader": "OxyBio",
+ "uploader_id": "60627910967",
+ "channel": "oxybio.co",
+ "upload_date": "20241122",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DCpyQpKgUVQ",
+ "like_count": 5238,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2261593,
+  "sha1": "463d0e49ca495f5f6c25a383d233419e7d10f272"
+ },
+ "drive_file": {
+  "id": "1YaQNq46BWUlQTl4saEeiti_jmAGa5m5_",
+  "name": "SW-0807.mp4",
+  "bytes": 2261593,
+  "link": "https://drive.google.com/file/d/1YaQNq46BWUlQTl4saEeiti_jmAGa5m5_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-1745",
+ "original_url": "https://youtube.com/shorts/LoPC-N-KSzA",
+ "fetched_at": "2026-11-16T15:53:08+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/LoPC-N-KSzA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "GÖNRGY und  @montanablack bringen drei neue Sorten auf den Markt. 🍓👀 #kaufland #HierBinIchRichtig",
+ "uploader": "Kaufland",
+ "uploader_id": "@kaufland",
+ "channel": "Kaufland",
+ "duration": 73,
+ "upload_date": "20250220",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=LoPC-N-KSzA",
+ "view_count": 740147,
+ "like_count": 11055,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13536252,
+  "sha1": "9781e768b7e8b2400ad51e9ace11abb45d748642"
+ },
+ "drive_file": {
+  "id": "1XNFVRgOPd3V3AMHBE9y10eUNkdpWkbLS",
+  "name": "SW-1745.mp4",
+  "bytes": 13536252,
+  "link": "https://drive.google.com/file/d/1XNFVRgOPd3V3AMHBE9y10eUNkdpWkbLS/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

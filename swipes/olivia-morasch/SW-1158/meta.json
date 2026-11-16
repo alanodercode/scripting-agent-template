@@ -1,0 +1,10 @@
+{
+ "id": "SW-1158",
+ "original_url": "https://drive.google.com/drive/folders/1vOYDmm8S4M5up92WKZjZoi65t8dkQtDS",
+ "fetched_at": "2026-11-16T15:51:24+09:00",
+ "http_status": 200,
+ "final_url": "https://accounts.google.com/v3/signin/identifier?continue=https://drive.google.com/drive/folders/1vOYDmm8S4M5up92WKZjZoi65t8dkQtDS&followup=https://drive.google.com/drive/folders/1vOYDmm8S4M5up92WKZjZoi65t8dkQtDS&osid=1&passive=1209600&service=wise&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S-1708577235:1794811884716099",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "Drive folder URL (not a single downloadable ad)"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0266",
+ "original_url": "https://tiktok.com/@talking_objects_/video/7596476692080725270",
+ "fetched_at": "2026-11-16T15:47:56+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@talking_objects_/video/7596476692080725270",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Don’t Leave Me Wet 🪒 #TalkingRazor #BathroomHabits #DryYourRazor #fyp...",
+ "uploader": "talking_objects_",
+ "uploader_id": "7494373304988779542",
+ "channel": "Daily Memes",
+ "duration": 8,
+ "upload_date": "20260117",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@talking_objects_/video/7596476692080725270",
+ "view_count": 1816,
+ "like_count": 49,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1084010,
+  "sha1": "6ccf44fe414ff0e1e0f08039ed274212cfea9864"
+ },
+ "drive_file": {
+  "id": "17G656MuZnl93EBwDyXMpFdtbQoUMh9WW",
+  "name": "SW-0266.mp4",
+  "bytes": 1084010,
+  "link": "https://drive.google.com/file/d/17G656MuZnl93EBwDyXMpFdtbQoUMh9WW/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0249",
+ "original_url": "https://tiktok.com/@get.big.fitness/video/7552934856729103646",
+ "fetched_at": "2026-11-16T15:47:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@get.big.fitness/video/7552934856729103646",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Big Vibes! #funny #workout #sexybalddudelookinginthemirrornamedKawmai...",
+ "uploader": "get.big.fitness",
+ "uploader_id": "6865194545279173638",
+ "channel": "Kawmaine",
+ "duration": 17,
+ "upload_date": "20250922",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@get.big.fitness/video/7552934856729103646",
+ "view_count": 393,
+ "like_count": 15,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1017210,
+  "sha1": "c9ac3e2e73cc47173618df4cf0a0f141e971edec"
+ },
+ "drive_file": {
+  "id": "1eeUsbBdFNbT9ubqt2v8fqkV59yovKa0w",
+  "name": "SW-0249.mp4",
+  "bytes": 1017210,
+  "link": "https://drive.google.com/file/d/1eeUsbBdFNbT9ubqt2v8fqkV59yovKa0w/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

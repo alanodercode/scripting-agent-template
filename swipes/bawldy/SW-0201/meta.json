@@ -1,0 +1,31 @@
+{
+ "id": "SW-0201",
+ "original_url": "https://youtube.com/shorts/ImpFAxZR2w8",
+ "fetched_at": "2026-11-16T15:47:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/ImpFAxZR2w8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Bald head shave treatment 🧼🧽 to prevent irritation. NO RAZOR BUMPS #barber #shaving #razorbumps",
+ "uploader": "Barber Style Directory",
+ "uploader_id": "@BarberStyleDirectory",
+ "channel": "Barber Style Directory",
+ "duration": 21,
+ "upload_date": "20230324",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ImpFAxZR2w8",
+ "view_count": 1536710,
+ "like_count": 26501,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2275413,
+  "sha1": "0daf3534da935bbdf763953cc72119ad024182aa"
+ },
+ "drive_file": {
+  "id": "1kae4hNECF_BaDxSJ1KMV9X4lQIoUFhDM",
+  "name": "SW-0201.mp4",
+  "bytes": 2275413,
+  "link": "https://drive.google.com/file/d/1kae4hNECF_BaDxSJ1KMV9X4lQIoUFhDM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

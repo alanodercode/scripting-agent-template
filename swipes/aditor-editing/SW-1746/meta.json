@@ -1,0 +1,29 @@
+{
+ "id": "SW-1746",
+ "original_url": "https://instagram.com/p/DHHDFkuPfE4",
+ "fetched_at": "2026-11-16T15:53:08+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DHHDFkuPfE4",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by lumalabsai",
+ "uploader": "Luma",
+ "uploader_id": "53875741778",
+ "channel": "lumalabsai",
+ "upload_date": "20250312",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DHHDFkuPfE4",
+ "like_count": 1257,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 771399,
+  "sha1": "851fec83f0f68b37839944096c3895827787d571"
+ },
+ "drive_file": {
+  "id": "19-AgX2SbM__JqKjzr1YF5Efg6CkaGp7y",
+  "name": "SW-1746.mp4",
+  "bytes": 771399,
+  "link": "https://drive.google.com/file/d/19-AgX2SbM__JqKjzr1YF5Efg6CkaGp7y/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

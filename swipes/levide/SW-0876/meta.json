@@ -1,0 +1,29 @@
+{
+ "id": "SW-0876",
+ "original_url": "https://instagram.com/p/DM7oPYUAtT7",
+ "fetched_at": "2026-11-16T15:50:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DM7oPYUAtT7",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by betty_55holland",
+ "uploader": "Betty M Holland",
+ "uploader_id": "72990662584",
+ "channel": "betty_55holland",
+ "upload_date": "20250804",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DM7oPYUAtT7",
+ "like_count": 1287,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1377347,
+  "sha1": "61c8156ba805a9f2281e637276a453cac49abc67"
+ },
+ "drive_file": {
+  "id": "1sedEJoj8eh008NcELr1rg-j45q59Retg",
+  "name": "SW-0876.mp4",
+  "bytes": 1377347,
+  "link": "https://drive.google.com/file/d/1sedEJoj8eh008NcELr1rg-j45q59Retg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

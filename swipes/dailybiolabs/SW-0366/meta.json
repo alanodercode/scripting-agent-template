@@ -1,0 +1,31 @@
+{
+ "id": "SW-0366",
+ "original_url": "https://tiktok.com/@aplussocials/video/7528396437827210527",
+ "fetched_at": "2026-11-16T15:48:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@aplussocials/video/7528396437827210527",
+ "content_type": "text/html; charset=utf-8",
+ "title": "These are the top 10 essential video styles you need to have in your ...",
+ "uploader": "aplussocials",
+ "uploader_id": "7233203755502617646",
+ "channel": "Anna | UGC coach | A+ Socials",
+ "duration": 66,
+ "upload_date": "20250718",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@aplussocials/video/7528396437827210527",
+ "view_count": 47300,
+ "like_count": 3304,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6862235,
+  "sha1": "ff6e67bc12a7a0043ae848601cab5afbb0e92296"
+ },
+ "drive_file": {
+  "id": "11YC14V9vIMmcb9WfWSK9RR33gem15yEH",
+  "name": "SW-0366.mp4",
+  "bytes": 6862235,
+  "link": "https://drive.google.com/file/d/11YC14V9vIMmcb9WfWSK9RR33gem15yEH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

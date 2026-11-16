@@ -1,0 +1,30 @@
+{
+ "id": "SW-0379",
+ "original_url": "https://x.com/i/status/2081824095549981183",
+ "fetched_at": "2026-11-16T15:48:22+09:00",
+ "http_status": 200,
+ "final_url": "https://x.com/BrunoF566/status/2081824095549981183",
+ "content_type": "text/html; charset=UTF-8",
+ "title": "Bruno - I found a Claude skill that plans my entire AI ad before I even open ... #1",
+ "uploader": "Bruno",
+ "uploader_id": "BrunoF566",
+ "duration": 20.0,
+ "upload_date": "20260727",
+ "extractor": "twitter",
+ "webpage_url": "https://x.com/i/status/2081824095549981183",
+ "view_count": 59988,
+ "like_count": 808,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3091511,
+  "sha1": "15e919a6f460681cd7c39474229ba11ceba6ee6f"
+ },
+ "drive_file": {
+  "id": "1XiTQ5kMCQRI2p3A93_FDpiN5-LDv26PM",
+  "name": "SW-0379.mp4",
+  "bytes": 3091511,
+  "link": "https://drive.google.com/file/d/1XiTQ5kMCQRI2p3A93_FDpiN5-LDv26PM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

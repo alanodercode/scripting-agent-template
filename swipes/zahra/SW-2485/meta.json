@@ -1,0 +1,29 @@
+{
+ "id": "SW-2485",
+ "original_url": "https://instagram.com/p/DMGY3CWg7UZ",
+ "fetched_at": "2026-11-16T15:55:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMGY3CWg7UZ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by koasmith",
+ "uploader": "Koa Smith",
+ "uploader_id": "10177633",
+ "channel": "koasmith",
+ "upload_date": "20250714",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMGY3CWg7UZ",
+ "like_count": 172,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4467391,
+  "sha1": "803e8d64a5997b26ff366ad0559af8d5b8ae0907"
+ },
+ "drive_file": {
+  "id": "1WUEd-EgYs382IuEVAZIDTSRndSyMRHkU",
+  "name": "SW-2485.mp4",
+  "bytes": 4467391,
+  "link": "https://drive.google.com/file/d/1WUEd-EgYs382IuEVAZIDTSRndSyMRHkU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

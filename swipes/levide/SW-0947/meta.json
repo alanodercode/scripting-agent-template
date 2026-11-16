@@ -1,0 +1,31 @@
+{
+ "id": "SW-0947",
+ "original_url": "https://youtube.com/shorts/1YoZPny9xzY",
+ "fetched_at": "2026-11-16T15:50:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/1YoZPny9xzY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Secret Power of Synovial Fluid Revealed!",
+ "uploader": "PulseGenix",
+ "uploader_id": "@PulseGenix",
+ "channel": "PulseGenix",
+ "duration": 35,
+ "upload_date": "20250626",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=1YoZPny9xzY",
+ "view_count": 7709,
+ "like_count": 88,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1043945,
+  "sha1": "bc3d6d8b57898834e1e6656c41bf9d6384eca73c"
+ },
+ "drive_file": {
+  "id": "1mpnFkVGxacyIAbZP5zkgcseFnlzyOCEZ",
+  "name": "SW-0947.mp4",
+  "bytes": 1043945,
+  "link": "https://drive.google.com/file/d/1mpnFkVGxacyIAbZP5zkgcseFnlzyOCEZ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

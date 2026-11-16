@@ -1,0 +1,20 @@
+{
+ "id": "SW-0063",
+ "original_url": "https://youtube.com/watch?v=L5sNq0HpHuE",
+ "fetched_at": "2026-11-16T15:47:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=L5sNq0HpHuE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Her Voice 🥰",
+ "uploader": "YORnime",
+ "uploader_id": "@yornime6548",
+ "channel": "YORnime",
+ "duration": 20,
+ "upload_date": "20220708",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=L5sNq0HpHuE",
+ "view_count": 27856468,
+ "like_count": 1012889,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] L5sNq0HpHuE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authe"
+}

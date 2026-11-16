@@ -1,0 +1,31 @@
+{
+ "id": "SW-0936",
+ "original_url": "https://tiktok.com/@rizzwkai/video/7574875065754471735",
+ "fetched_at": "2026-11-16T15:50:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@rizzwkai/video/7574875065754471735",
+ "content_type": "text/html; charset=utf-8",
+ "title": "3 things that make you look weird and awkward in front of females 3 t...",
+ "uploader": "rizzwkai",
+ "uploader_id": "7153912859866104878",
+ "channel": "RizzWKai",
+ "duration": 117,
+ "upload_date": "20251120",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@rizzwkai/video/7574875065754471735",
+ "view_count": 641100,
+ "like_count": 27600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 18435978,
+  "sha1": "571d7ae2c90674cebfcbecad651c740c293267e5"
+ },
+ "drive_file": {
+  "id": "1buJjbzs1EJGeDWOORED9d65m9j5bDCGf",
+  "name": "SW-0936.mp4",
+  "bytes": 18435978,
+  "link": "https://drive.google.com/file/d/1buJjbzs1EJGeDWOORED9d65m9j5bDCGf/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

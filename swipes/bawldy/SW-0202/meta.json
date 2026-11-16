@@ -1,0 +1,31 @@
+{
+ "id": "SW-0202",
+ "original_url": "https://youtube.com/shorts/mOZoezIZm_o",
+ "fetched_at": "2026-11-16T15:47:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/mOZoezIZm_o",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to check if your girlfriend cheating",
+ "uploader": "How",
+ "uploader_id": "@how7831",
+ "channel": "How",
+ "duration": 14,
+ "upload_date": "20210803",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=mOZoezIZm_o",
+ "view_count": 682653,
+ "like_count": 1993,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1174010,
+  "sha1": "0b3ddb4ef17fac19fd04e8249634bcd0393bdfda"
+ },
+ "drive_file": {
+  "id": "1ozCnMTAP_ZAmm0lR-WtXNHZKlSxVEPUB",
+  "name": "SW-0202.mp4",
+  "bytes": 1174010,
+  "link": "https://drive.google.com/file/d/1ozCnMTAP_ZAmm0lR-WtXNHZKlSxVEPUB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "SW-2144",
+ "original_url": "https://drive.google.com/file/d/1064YUKAZrRr_xSBzaFlk1SiI2cyNf6mY",
+ "fetched_at": "2026-11-16T15:53:51+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/file/d/1064YUKAZrRr_xSBzaFlk1SiI2cyNf6mY/edit",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LINK_ONLY",
+ "library_note": "file larger than 80MB cap (277MB)"
+}

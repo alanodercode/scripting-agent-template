@@ -1,0 +1,21 @@
+{
+ "id": "SW-1596",
+ "original_url": "https://medias.trendtrack.io/facebook/video/4edc225afca6e312b2c38916e872c4f8d306e30dd64f3091605fbaa80ff8e813.mp4",
+ "fetched_at": "2026-11-16T15:52:47+09:00",
+ "http_status": 200,
+ "final_url": "https://s3.eu-central-003.backblazeb2.com/trendtrack-medias/facebook/video/4edc225afca6e312b2c38916e872c4f8d306e30dd64f3091605fbaa80ff8e813.mp4",
+ "content_type": "video/mp4",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7352506,
+  "sha1": "82d7614311b91b884279e9b2ac90c1c633d91c3f"
+ },
+ "drive_file": {
+  "id": "1sAHAoSt4zkp9Gp1_dZMe5wD-npsXZdZr",
+  "name": "SW-1596.mp4",
+  "bytes": 7352506,
+  "link": "https://drive.google.com/file/d/1sAHAoSt4zkp9Gp1_dZMe5wD-npsXZdZr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

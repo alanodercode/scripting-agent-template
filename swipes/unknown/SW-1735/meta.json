@@ -1,0 +1,31 @@
+{
+ "id": "SW-1735",
+ "original_url": "https://youtube.com/watch?v=hEbwpDJIzlE",
+ "fetched_at": "2026-11-16T15:53:07+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=hEbwpDJIzlE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to Speed Up Audio/Video without Changing Pitch in Premiere Pro",
+ "uploader": "James Prince EN",
+ "uploader_id": "@JamesPrinceEN",
+ "channel": "James Prince EN",
+ "duration": 247,
+ "upload_date": "20220608",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=hEbwpDJIzlE",
+ "view_count": 245441,
+ "like_count": 5532,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 48408886,
+  "sha1": "9565b17d32a1783ef6256f16a4d4f64dcc333617"
+ },
+ "drive_file": {
+  "id": "1romGBIOFORjy3f9359tytA8a-1tZpdRX",
+  "name": "SW-1735.mp4",
+  "bytes": 48408886,
+  "link": "https://drive.google.com/file/d/1romGBIOFORjy3f9359tytA8a-1tZpdRX/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

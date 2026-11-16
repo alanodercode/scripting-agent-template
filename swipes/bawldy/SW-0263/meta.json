@@ -1,0 +1,31 @@
+{
+ "id": "SW-0263",
+ "original_url": "https://tiktok.com/@shahzada.muhammad.ali/video/7596775435715841287",
+ "fetched_at": "2026-11-16T15:47:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@shahzada.muhammad.ali/video/7596775435715841287",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Health care tips for healthy hair stop greying of hair in early age. ...",
+ "uploader": "shahzada.muhammad.ali",
+ "uploader_id": "7313540869703894022",
+ "channel": "Shahzada Muhammad Ali",
+ "duration": 31,
+ "upload_date": "20260118",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@shahzada.muhammad.ali/video/7596775435715841287",
+ "view_count": 3100000,
+ "like_count": 134700,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1585748,
+  "sha1": "77988d138870a3264798c6b54a5ab11c8d8e48db"
+ },
+ "drive_file": {
+  "id": "1XDo_cDy0QqEqm_DBcX78aaieLY1rw9BL",
+  "name": "SW-0263.mp4",
+  "bytes": 1585748,
+  "link": "https://drive.google.com/file/d/1XDo_cDy0QqEqm_DBcX78aaieLY1rw9BL/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

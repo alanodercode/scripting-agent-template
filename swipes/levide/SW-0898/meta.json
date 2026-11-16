@@ -1,0 +1,29 @@
+{
+ "id": "SW-0898",
+ "original_url": "https://instagram.com/reel/DXVNknVj8PH",
+ "fetched_at": "2026-11-16T15:50:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DXVNknVj8PH",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drjeffkimball.ortho",
+ "uploader": "Dr. Jeff Kimball, MD",
+ "uploader_id": "37730327605",
+ "channel": "drjeffkimball.ortho",
+ "upload_date": "20260419",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DXVNknVj8PH",
+ "like_count": 7401,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 573024,
+  "sha1": "a494ecc51707be1078b4c068e6960f32f13dbaa5"
+ },
+ "drive_file": {
+  "id": "1XnwIxBg2_hFOg91snIuIQ3lUwGfbIf11",
+  "name": "SW-0898.mp4",
+  "bytes": 573024,
+  "link": "https://drive.google.com/file/d/1XnwIxBg2_hFOg91snIuIQ3lUwGfbIf11/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

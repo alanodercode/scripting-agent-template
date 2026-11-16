@@ -1,0 +1,11 @@
+{
+ "id": "SW-0770",
+ "original_url": "https://facebook.com/100090576283833/posts/639619632400574",
+ "fetched_at": "2026-11-16T15:50:07+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/100090576283833/posts/639619632400574",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [facebook] 639619632400574: This video is only available for registered users. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp failed: ERROR: [facebook] 639619632400574: Cannot parse data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issu"
+}

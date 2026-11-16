@@ -1,0 +1,29 @@
+{
+ "id": "SW-1299",
+ "original_url": "https://instagram.com/reel/DVvBkS2DqL5",
+ "fetched_at": "2026-11-16T15:52:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DVvBkS2DqL5",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by chatvideopro",
+ "uploader": "Chat Video Pro",
+ "uploader_id": "76081811882",
+ "channel": "chatvideopro",
+ "upload_date": "20260311",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DVvBkS2DqL5",
+ "like_count": 2844,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4286950,
+  "sha1": "4f2b944115eb32ea10fd70d16ed58881950a65ea"
+ },
+ "drive_file": {
+  "id": "1NK8eHTJQ9j26I-JrUuZSB6vcbGW7L_we",
+  "name": "SW-1299.mp4",
+  "bytes": 4286950,
+  "link": "https://drive.google.com/file/d/1NK8eHTJQ9j26I-JrUuZSB6vcbGW7L_we/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

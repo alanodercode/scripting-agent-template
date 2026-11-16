@@ -1,0 +1,29 @@
+{
+ "id": "SW-2558",
+ "original_url": "https://instagram.com/reel/CtzGPz1rIAY",
+ "fetched_at": "2026-11-16T15:55:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CtzGPz1rIAY",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by almost30podcast",
+ "uploader": "ALMOST 30 PODCAST™️",
+ "uploader_id": "3172190566",
+ "channel": "almost30podcast",
+ "upload_date": "20230622",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CtzGPz1rIAY",
+ "like_count": 3,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 12620420,
+  "sha1": "7425fc6752dcf63c31b42b54842cdceb3893beae"
+ },
+ "drive_file": {
+  "id": "1Icr5B1bSgD6jX0FyhUDQB1qETc5n4Mp-",
+  "name": "SW-2558.mp4",
+  "bytes": 12620420,
+  "link": "https://drive.google.com/file/d/1Icr5B1bSgD6jX0FyhUDQB1qETc5n4Mp-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

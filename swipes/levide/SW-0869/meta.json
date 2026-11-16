@@ -1,0 +1,29 @@
+{
+ "id": "SW-0869",
+ "original_url": "https://instagram.com/p/DHeSBFjMvfs",
+ "fetched_at": "2026-11-16T15:50:27+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DHeSBFjMvfs",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by shield.mens",
+ "uploader": "Shield Labs",
+ "uploader_id": "59690807976",
+ "channel": "shield.mens",
+ "upload_date": "20250321",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DHeSBFjMvfs",
+ "like_count": 10019,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3464202,
+  "sha1": "3a573c8762651fad759a9f81466d062164fff143"
+ },
+ "drive_file": {
+  "id": "1vEEyDxvvsqrtqVEpWVmdd09YhwFG-u6w",
+  "name": "SW-0869.mp4",
+  "bytes": 3464202,
+  "link": "https://drive.google.com/file/d/1vEEyDxvvsqrtqVEpWVmdd09YhwFG-u6w/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

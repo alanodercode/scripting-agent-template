@@ -1,0 +1,29 @@
+{
+ "id": "SW-1347",
+ "original_url": "https://facebook.com/terrahealthproducts/videos/481857908186493",
+ "fetched_at": "2026-11-16T15:52:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/terrahealthproducts/videos/481857908186493",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "The Master Antioxidant Taking Over Social Media",
+ "uploader": "Terra Health Essentials",
+ "uploader_id": "100039988214497",
+ "duration": 13.44,
+ "upload_date": "20240927",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/terrahealthproducts/videos/481857908186493",
+ "view_count": 12370,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2140911,
+  "sha1": "903f1685fb509f0bc73bbb8a372e1862380cc7a9"
+ },
+ "drive_file": {
+  "id": "19Wrqy4MrMAwiTznXqE9U1bMi68T6IjAh",
+  "name": "SW-1347.mp4",
+  "bytes": 2140911,
+  "link": "https://drive.google.com/file/d/19Wrqy4MrMAwiTznXqE9U1bMi68T6IjAh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

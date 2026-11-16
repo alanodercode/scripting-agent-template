@@ -1,0 +1,31 @@
+{
+ "id": "SW-1693",
+ "original_url": "https://youtube.com/watch?v=DbuS0s4ywoQ",
+ "fetched_at": "2026-11-16T15:53:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=DbuS0s4ywoQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Seedance 2 Just Changed AI UGC Ads (Full Breakdown)",
+ "uploader": "Sirio",
+ "uploader_id": "@SirioBerati",
+ "channel": "Sirio",
+ "duration": 1474,
+ "upload_date": "20260404",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=DbuS0s4ywoQ",
+ "view_count": 37518,
+ "like_count": 1836,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 75655957,
+  "sha1": "fd07cff2a3b0faf2c575d4fc367bd386bd554e44"
+ },
+ "drive_file": {
+  "id": "1M1VxPKFdNqx4ySlp4ARMZgMltBVAJHcz",
+  "name": "SW-1693.mp4",
+  "bytes": 75655957,
+  "link": "https://drive.google.com/file/d/1M1VxPKFdNqx4ySlp4ARMZgMltBVAJHcz/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

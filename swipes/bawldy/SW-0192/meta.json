@@ -1,0 +1,29 @@
+{
+ "id": "SW-0192",
+ "original_url": "https://instagram.com/reel/DR7ZU4vjj7T",
+ "fetched_at": "2026-11-16T15:47:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DR7ZU4vjj7T",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ocon.mp3",
+ "uploader": "ocon",
+ "uploader_id": "3115911840",
+ "channel": "ocon.mp3",
+ "upload_date": "20251206",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DR7ZU4vjj7T",
+ "like_count": 236754,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3431128,
+  "sha1": "cc1a063ce59c776829fc94a886c5ec65e360f658"
+ },
+ "drive_file": {
+  "id": "1zedUq-CAZt-MpG4bWxWS-mixAlX9AwJw",
+  "name": "SW-0192.mp4",
+  "bytes": 3431128,
+  "link": "https://drive.google.com/file/d/1zedUq-CAZt-MpG4bWxWS-mixAlX9AwJw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

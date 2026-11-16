@@ -1,0 +1,19 @@
+{
+ "id": "SW-2306",
+ "original_url": "https://youtube.com/watch?v=LwaIy4gP6hA",
+ "fetched_at": "2026-11-16T15:54:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=LwaIy4gP6hA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Lavender Buds",
+ "uploader": "MF DOOM",
+ "channel": "MF DOOM",
+ "duration": 185,
+ "upload_date": "20161122",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=LwaIy4gP6hA",
+ "view_count": 4052358,
+ "like_count": 82871,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] LwaIy4gP6hA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

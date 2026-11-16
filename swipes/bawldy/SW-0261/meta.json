@@ -1,0 +1,31 @@
+{
+ "id": "SW-0261",
+ "original_url": "https://tiktok.com/@rocco24481/video/7515372814539476255",
+ "fetched_at": "2026-11-16T15:47:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@rocco24481/video/7515372814539476255",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#tiktokshop #shavingtips #razorcut #fyp #shaving #trimmer ",
+ "uploader": "rocco24481",
+ "uploader_id": "7485693661688562731",
+ "channel": "user9922000618160",
+ "duration": 20,
+ "upload_date": "20250613",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@rocco24481/video/7515372814539476255",
+ "view_count": 254700,
+ "like_count": 1154,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2327157,
+  "sha1": "5ca4dd61debfdf46b7391e5d713a48e18c0ba537"
+ },
+ "drive_file": {
+  "id": "1R28fdyWyJBtmSzQwhXaK9zO272bdRFQH",
+  "name": "SW-0261.mp4",
+  "bytes": 2327157,
+  "link": "https://drive.google.com/file/d/1R28fdyWyJBtmSzQwhXaK9zO272bdRFQH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

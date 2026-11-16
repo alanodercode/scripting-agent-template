@@ -1,0 +1,10 @@
+{
+ "id": "SW-0328",
+ "original_url": "https://app.tryatria.com/ad/a56b6fa60d3934306ad6dd84167935a77",
+ "fetched_at": "2026-11-16T15:48:10+09:00",
+ "http_status": 200,
+ "final_url": "https://app.tryatria.com/ad/a56b6fa60d3934306ad6dd84167935a77",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "atria not downloadable without login"
+}

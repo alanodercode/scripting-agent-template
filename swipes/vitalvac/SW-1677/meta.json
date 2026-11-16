@@ -1,0 +1,16 @@
+{
+ "id": "SW-1677",
+ "original_url": "https://facebook.com/ads/library/?id=1944518649601887",
+ "fetched_at": "2026-11-16T15:52:58+09:00",
+ "http_status": 403,
+ "final_url": "https://www.facebook.com/ads/library/?id=1944518649601887",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Extra Support Where You Need It Most👇",
+ "uploader": "Lumelle",
+ "uploader_id": "1054067134449750",
+ "extractor": "facebook:ads",
+ "webpage_url": "https://facebook.com/ads/library/?id=1944518649601887",
+ "like_count": 500,
+ "library_status": "LOGIN_WALL",
+ "library_note": "Meta Ad Library video not downloaded (login/no public file)"
+}

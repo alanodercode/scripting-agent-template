@@ -1,0 +1,29 @@
+{
+ "id": "SW-2444",
+ "original_url": "https://instagram.com/p/DK_rSz2AO5G",
+ "fetched_at": "2026-11-16T15:55:20+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DK_rSz2AO5G",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by aditor.ai",
+ "uploader": "Alan Simon - Ai Ads for eCom",
+ "uploader_id": "44527587345",
+ "channel": "aditor.ai",
+ "upload_date": "20250617",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DK_rSz2AO5G",
+ "like_count": 20,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2317110,
+  "sha1": "ed59fa728cc51fdb3d90170e88ad3b6daef51e5f"
+ },
+ "drive_file": {
+  "id": "1d4FpxW9D1KEHSQFcnAV1tDPAE51uaP2n",
+  "name": "SW-2444.mp4",
+  "bytes": 2317110,
+  "link": "https://drive.google.com/file/d/1d4FpxW9D1KEHSQFcnAV1tDPAE51uaP2n/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0236",
+ "original_url": "https://instagram.com/reel/DZb-WLisQHl",
+ "fetched_at": "2026-11-16T15:47:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DZb-WLisQHl",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bahman.ahmaddii",
+ "uploader": "بهمن احمدی",
+ "uploader_id": "4113133007",
+ "channel": "bahman.ahmaddii",
+ "upload_date": "20260611",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DZb-WLisQHl",
+ "like_count": 70047,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1597770,
+  "sha1": "a2d0a7e2919334b92894b8436e12088058f91310"
+ },
+ "drive_file": {
+  "id": "1DcGddnVjssCrfFuXHwaiqA8WiFJPewUP",
+  "name": "SW-0236.mp4",
+  "bytes": 1597770,
+  "link": "https://drive.google.com/file/d/1DcGddnVjssCrfFuXHwaiqA8WiFJPewUP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

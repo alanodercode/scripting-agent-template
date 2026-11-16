@@ -1,0 +1,11 @@
+{
+ "id": "SW-2339",
+ "original_url": "https://youtube.com/@LeveragedEditsbyBrettFul-qu4xu/videos",
+ "fetched_at": "2026-11-16T15:54:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/@LeveragedEditsbyBrettFul-qu4xu/videos",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube:tab] @LeveragedEditsbyBrettFul-qu4xu: This channel does not have a videos tab",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [youtube:tab] @LeveragedEditsbyBrettFul-qu4xu: This channel does not have a videos tab"
+}

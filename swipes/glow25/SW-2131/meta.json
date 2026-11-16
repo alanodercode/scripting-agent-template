@@ -1,0 +1,29 @@
+{
+ "id": "SW-2131",
+ "original_url": "https://instagram.com/reel/C74BLozNaVh",
+ "fetched_at": "2026-11-16T15:53:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C74BLozNaVh",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by katja_burkard_official",
+ "uploader": "Katja Burkard",
+ "uploader_id": "1994005793",
+ "channel": "katja_burkard_official",
+ "upload_date": "20240606",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C74BLozNaVh",
+ "like_count": 1603,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3689089,
+  "sha1": "c2feba7ea17fa039488a814e232199dddc052483"
+ },
+ "drive_file": {
+  "id": "113sTYGtAMztUL9QAa-iE8wFyOgo1wHQg",
+  "name": "SW-2131.mp4",
+  "bytes": 3689089,
+  "link": "https://drive.google.com/file/d/113sTYGtAMztUL9QAa-iE8wFyOgo1wHQg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

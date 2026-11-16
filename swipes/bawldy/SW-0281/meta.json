@@ -1,0 +1,31 @@
+{
+ "id": "SW-0281",
+ "original_url": "https://youtube.com/shorts/kwffKKXmRX8",
+ "fetched_at": "2026-11-16T15:48:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/kwffKKXmRX8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Hulk roar",
+ "uploader": "Putnam Farm",
+ "uploader_id": "@sgs101268",
+ "channel": "Putnam Farm",
+ "duration": 6,
+ "upload_date": "20150918",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=kwffKKXmRX8",
+ "view_count": 119399,
+ "like_count": 230,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 555594,
+  "sha1": "30cdd6369e5e6f457395609944bb68b1408ec04e"
+ },
+ "drive_file": {
+  "id": "15fhZQWb0s6ILCfpUk6aXZPq2fczuX-DP",
+  "name": "SW-0281.mp4",
+  "bytes": 555594,
+  "link": "https://drive.google.com/file/d/15fhZQWb0s6ILCfpUk6aXZPq2fczuX-DP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

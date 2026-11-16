@@ -1,0 +1,29 @@
+{
+ "id": "SW-0195",
+ "original_url": "https://instagram.com/reel/DTD3ml5DyeD",
+ "fetched_at": "2026-11-16T15:47:39+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DTD3ml5DyeD",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by wockkingdaggerr",
+ "uploader": "Dagger 🗡️",
+ "uploader_id": "64733189777",
+ "channel": "wockkingdaggerr",
+ "upload_date": "20260103",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DTD3ml5DyeD",
+ "like_count": 151834,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4272912,
+  "sha1": "4844a8b4415ef09a5a3adb845c3e27bc790e26e6"
+ },
+ "drive_file": {
+  "id": "1wCZD1N01lO4d-_za1bKgeAlU8tQSrZvn",
+  "name": "SW-0195.mp4",
+  "bytes": 4272912,
+  "link": "https://drive.google.com/file/d/1wCZD1N01lO4d-_za1bKgeAlU8tQSrZvn/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

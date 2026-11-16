@@ -1,0 +1,29 @@
+{
+ "id": "SW-0840",
+ "original_url": "https://instagram.com/p/DLIHTZrAqJY",
+ "fetched_at": "2026-11-16T15:50:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DLIHTZrAqJY",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drjoshlevitt",
+ "uploader": "Dr. Josh Levitt",
+ "uploader_id": "39226599286",
+ "channel": "drjoshlevitt",
+ "upload_date": "20250620",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DLIHTZrAqJY",
+ "like_count": 5005,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9222296,
+  "sha1": "6ba494dc1c15560c9bdf5d94f013122315d5788f"
+ },
+ "drive_file": {
+  "id": "1NzVs3izCRKrZjThOTYJ2CT0woe8GXLF5",
+  "name": "SW-0840.mp4",
+  "bytes": 9222296,
+  "link": "https://drive.google.com/file/d/1NzVs3izCRKrZjThOTYJ2CT0woe8GXLF5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

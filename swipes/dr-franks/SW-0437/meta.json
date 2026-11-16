@@ -1,0 +1,31 @@
+{
+ "id": "SW-0437",
+ "original_url": "https://youtube.com/watch?v=F2btwUXNXh0",
+ "fetched_at": "2026-11-16T15:48:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=F2btwUXNXh0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I counted every calorie for 30 days",
+ "uploader": "Matt D'Avella",
+ "uploader_id": "@mattdavella",
+ "channel": "Matt D'Avella",
+ "duration": 764,
+ "upload_date": "20190917",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=F2btwUXNXh0",
+ "view_count": 1950741,
+ "like_count": 63869,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 30609888,
+  "sha1": "fe1ac0c1ae6be548bc9807bc8fd3be4229bc748b"
+ },
+ "drive_file": {
+  "id": "1qCWr_UOLGgnp3N8zOVgyiuycI7YeNJ4k",
+  "name": "SW-0437.mp4",
+  "bytes": 30609888,
+  "link": "https://drive.google.com/file/d/1qCWr_UOLGgnp3N8zOVgyiuycI7YeNJ4k/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

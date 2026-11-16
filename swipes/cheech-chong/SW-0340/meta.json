@@ -1,0 +1,31 @@
+{
+ "id": "SW-0340",
+ "original_url": "https://youtube.com/watch?v=X1y4mPTgUEE",
+ "fetched_at": "2026-11-16T15:48:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=X1y4mPTgUEE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Nugenix Total-T Commercial (Frank Thomas, Doug Flutie) (12/2022)",
+ "uploader": "Allard Ave Commercials",
+ "uploader_id": "@allardavecommercials",
+ "channel": "Allard Ave Commercials",
+ "duration": 60,
+ "upload_date": "20221229",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=X1y4mPTgUEE",
+ "view_count": 71460,
+ "like_count": 152,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10261107,
+  "sha1": "6ac8afcd47e161bbec2070460bb9be5a3d25dc83"
+ },
+ "drive_file": {
+  "id": "1C5iEqQWyVrI_tbND99WC87WnTmaPDVQf",
+  "name": "SW-0340.mp4",
+  "bytes": 10261107,
+  "link": "https://drive.google.com/file/d/1C5iEqQWyVrI_tbND99WC87WnTmaPDVQf/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

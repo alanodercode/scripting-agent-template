@@ -1,0 +1,29 @@
+{
+ "id": "SW-0692",
+ "original_url": "https://instagram.com/p/C74X8I9Nh3v",
+ "fetched_at": "2026-11-16T15:49:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/C74X8I9Nh3v",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by glow25.de",
+ "uploader": "Glow25® | The Collagen Company",
+ "uploader_id": "45309417502",
+ "channel": "glow25.de",
+ "upload_date": "20240606",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/C74X8I9Nh3v",
+ "like_count": 291,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3625306,
+  "sha1": "085f15df82d0200ebe499da59ca429e6a27dc0b8"
+ },
+ "drive_file": {
+  "id": "1od4KvCs8Ry3Px1xGnGYlHiuSOHVFRbNa",
+  "name": "SW-0692.mp4",
+  "bytes": 3625306,
+  "link": "https://drive.google.com/file/d/1od4KvCs8Ry3Px1xGnGYlHiuSOHVFRbNa/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

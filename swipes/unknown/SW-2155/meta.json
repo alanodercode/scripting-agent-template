@@ -1,0 +1,20 @@
+{
+ "id": "SW-2155",
+ "original_url": "https://youtube.com/watch?v=AnmYgmYL7M4",
+ "fetched_at": "2026-11-16T15:53:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=AnmYgmYL7M4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to Easily Sync Trello and Asana with Automated 2-Way Updates",
+ "uploader": "Unito",
+ "uploader_id": "@Unitoio",
+ "channel": "Unito",
+ "duration": 246,
+ "upload_date": "20230816",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=AnmYgmYL7M4",
+ "view_count": 2619,
+ "like_count": 11,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] AnmYgmYL7M4: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

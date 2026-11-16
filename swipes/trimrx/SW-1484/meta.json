@@ -1,0 +1,11 @@
+{
+ "id": "SW-1484",
+ "original_url": "https://trimrx.com/try/sf-lp1",
+ "fetched_at": "2026-11-16T15:52:33+09:00",
+ "http_status": 200,
+ "final_url": "https://trimrx.com/try/sf-lp1",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [generic] sf-lp1: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTPError 429: Too Many Requests>)",
+ "library_status": "LOGIN_WALL",
+ "library_note": "x not downloadable without login"
+}

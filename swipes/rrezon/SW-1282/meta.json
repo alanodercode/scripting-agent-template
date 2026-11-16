@@ -1,0 +1,31 @@
+{
+ "id": "SW-1282",
+ "original_url": "https://tiktok.com/@tomsmithhd/video/7152893253350673669",
+ "fetched_at": "2026-11-16T15:51:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@tomsmithhd/video/7152893253350673669",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Do you struggle getting your hairdye to properly cover your greys?",
+ "uploader": "tomsmithhd",
+ "uploader_id": "6818961841772577798",
+ "channel": "Tom Smith",
+ "duration": 52,
+ "upload_date": "20221010",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@tomsmithhd/video/7152893253350673669",
+ "view_count": 71600,
+ "like_count": 927,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6260829,
+  "sha1": "531b3333eb48295da60d794669458f43ab496f21"
+ },
+ "drive_file": {
+  "id": "1xSoRgLDT-yPBlSpClz14FCAn9zMK-0Vy",
+  "name": "SW-1282.mp4",
+  "bytes": 6260829,
+  "link": "https://drive.google.com/file/d/1xSoRgLDT-yPBlSpClz14FCAn9zMK-0Vy/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

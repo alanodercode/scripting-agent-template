@@ -1,0 +1,29 @@
+{
+ "id": "SW-1468",
+ "original_url": "https://instagram.com/reel/DYXAI3Tj_bA",
+ "fetched_at": "2026-11-16T15:52:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYXAI3Tj_bA",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by pinestrawamerica",
+ "uploader": "Pinestraw America",
+ "uploader_id": "64394917602",
+ "channel": "pinestrawamerica",
+ "upload_date": "20260515",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYXAI3Tj_bA",
+ "like_count": 227644,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1931051,
+  "sha1": "f2644f006a79c5b032e01078e8e7f1b5b82e5ab0"
+ },
+ "drive_file": {
+  "id": "1lVkK23Ij1KMVapuyZrTswPEvte4uIALO",
+  "name": "SW-1468.mp4",
+  "bytes": 1931051,
+  "link": "https://drive.google.com/file/d/1lVkK23Ij1KMVapuyZrTswPEvte4uIALO/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

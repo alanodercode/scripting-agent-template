@@ -1,0 +1,31 @@
+{
+ "id": "SW-1743",
+ "original_url": "https://youtube.com/watch?v=NXcL28xykDk",
+ "fetched_at": "2026-11-16T15:53:08+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=NXcL28xykDk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to Send Money to India Fast and Cheap! 🇮🇳 Wise Money Transfers",
+ "uploader": "Wise",
+ "uploader_id": "@Wise",
+ "channel": "Wise",
+ "duration": 260,
+ "upload_date": "20231108",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=NXcL28xykDk",
+ "view_count": 121152,
+ "like_count": 946,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 46802679,
+  "sha1": "54cd20d5b4ad68279ceced182ffae8994a416b92"
+ },
+ "drive_file": {
+  "id": "15L8dQ0YdVi7-ecSAvNbq_yKpuuNE5BSA",
+  "name": "SW-1743.mp4",
+  "bytes": 46802679,
+  "link": "https://drive.google.com/file/d/15L8dQ0YdVi7-ecSAvNbq_yKpuuNE5BSA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

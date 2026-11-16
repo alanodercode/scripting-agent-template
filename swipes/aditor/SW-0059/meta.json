@@ -1,0 +1,29 @@
+{
+ "id": "SW-0059",
+ "original_url": "https://instagram.com/reel/Dd6SM2YztMp",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Dd6SM2YztMp",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by arikuschnir",
+ "uploader": "Ari Kuschnir",
+ "uploader_id": "26886483",
+ "channel": "arikuschnir",
+ "upload_date": "20260930",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Dd6SM2YztMp",
+ "like_count": 14595,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3683497,
+  "sha1": "347f77715968b15a95c40861252ced1a212b3399"
+ },
+ "drive_file": {
+  "id": "1wqY5kUtNTIWqeYqDD7euqMbPs2ZzRJCy",
+  "name": "SW-0059.mp4",
+  "bytes": 3683497,
+  "link": "https://drive.google.com/file/d/1wqY5kUtNTIWqeYqDD7euqMbPs2ZzRJCy/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

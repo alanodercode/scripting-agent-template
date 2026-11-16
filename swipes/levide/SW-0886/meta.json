@@ -1,0 +1,29 @@
+{
+ "id": "SW-0886",
+ "original_url": "https://instagram.com/p/Db7BRFXs7Pb",
+ "fetched_at": "2026-11-16T15:50:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/Db7BRFXs7Pb",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by reliefknee",
+ "uploader": "ReliefKnee",
+ "uploader_id": "79725861955",
+ "channel": "reliefknee",
+ "upload_date": "20260812",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/Db7BRFXs7Pb",
+ "like_count": 5,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 840644,
+  "sha1": "1f5cbd136ed772956c0c2a1b263b77e277656d33"
+ },
+ "drive_file": {
+  "id": "1liW5XG297FdwEa8vbzIqQqZEAYbEKxeg",
+  "name": "SW-0886.mp4",
+  "bytes": 840644,
+  "link": "https://drive.google.com/file/d/1liW5XG297FdwEa8vbzIqQqZEAYbEKxeg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

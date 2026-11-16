@@ -1,0 +1,29 @@
+{
+ "id": "SW-0880",
+ "original_url": "https://instagram.com/p/DZnKuBogIYh",
+ "fetched_at": "2026-11-16T15:50:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZnKuBogIYh",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by hyperfocus.hq",
+ "uploader": "Hyperfocus HQ 🧠🧠",
+ "uploader_id": "39084648201",
+ "channel": "hyperfocus.hq",
+ "upload_date": "20260615",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZnKuBogIYh",
+ "like_count": 57839,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2489688,
+  "sha1": "81a4d7e10ce7d7002beb11ebd4979935b18015cb"
+ },
+ "drive_file": {
+  "id": "1ow58HjVYi3vL1eP10FBI6m-UpEg33MA2",
+  "name": "SW-0880.mp4",
+  "bytes": 2489688,
+  "link": "https://drive.google.com/file/d/1ow58HjVYi3vL1eP10FBI6m-UpEg33MA2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

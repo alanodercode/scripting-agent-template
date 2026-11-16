@@ -1,0 +1,31 @@
+{
+ "id": "SW-0378",
+ "original_url": "https://youtube.com/watch?v=0o8n9YJW_M4",
+ "fetched_at": "2026-11-16T15:48:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=0o8n9YJW_M4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Everyone's Making AI UGC Ads Wrong",
+ "uploader": "Ads with Cami",
+ "uploader_id": "@adswithcami",
+ "channel": "Ads with Cami",
+ "duration": 617,
+ "upload_date": "20260804",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=0o8n9YJW_M4",
+ "view_count": 6198,
+ "like_count": 229,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 61097555,
+  "sha1": "a45708dc9490e20422f923a0efb05e6680a4a2d3"
+ },
+ "drive_file": {
+  "id": "1DGVPLHHlRWuxTh7MievPpLxfIIlTH4hN",
+  "name": "SW-0378.mp4",
+  "bytes": 61097555,
+  "link": "https://drive.google.com/file/d/1DGVPLHHlRWuxTh7MievPpLxfIIlTH4hN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

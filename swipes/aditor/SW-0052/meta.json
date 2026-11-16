@@ -1,0 +1,31 @@
+{
+ "id": "SW-0052",
+ "original_url": "https://youtube.com/watch?v=3lAWyxNBkvc",
+ "fetched_at": "2026-11-16T15:47:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=3lAWyxNBkvc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How we made a $100,000 ad with only Ai tools",
+ "uploader": "Brett Malinowski",
+ "uploader_id": "@TheBrettWay",
+ "channel": "Brett Malinowski",
+ "duration": 574,
+ "upload_date": "20250722",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=3lAWyxNBkvc",
+ "view_count": 21213,
+ "like_count": 958,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 70757733,
+  "sha1": "24585459cbe995b4d8f47e8a2441c94c23611fba"
+ },
+ "drive_file": {
+  "id": "1XNDmIvg3gnK3XqTQf93tkZk1OSM5N0-7",
+  "name": "SW-0052.mp4",
+  "bytes": 70757733,
+  "link": "https://drive.google.com/file/d/1XNDmIvg3gnK3XqTQf93tkZk1OSM5N0-7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

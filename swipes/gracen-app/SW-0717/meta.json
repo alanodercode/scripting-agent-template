@@ -1,0 +1,29 @@
+{
+ "id": "SW-0717",
+ "original_url": "https://instagram.com/p/DTLrx8_jOoy",
+ "fetched_at": "2026-11-16T15:49:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DTLrx8_jOoy",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by overcomer.app",
+ "uploader": "Overcomer - Quit Porn",
+ "uploader_id": "65074947987",
+ "channel": "overcomer.app",
+ "upload_date": "20260106",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DTLrx8_jOoy",
+ "like_count": 252,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 641876,
+  "sha1": "413e2fa25d6ea1f0963dd5aed4f83027ae93157a"
+ },
+ "drive_file": {
+  "id": "1GzFyG9_30cPo-hDI7XlXJ5hkPxoOkFLr",
+  "name": "SW-0717.mp4",
+  "bytes": 641876,
+  "link": "https://drive.google.com/file/d/1GzFyG9_30cPo-hDI7XlXJ5hkPxoOkFLr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

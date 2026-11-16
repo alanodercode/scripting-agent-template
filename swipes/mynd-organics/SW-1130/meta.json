@@ -1,0 +1,31 @@
+{
+ "id": "SW-1130",
+ "original_url": "https://tiktok.com/@pssqes/video/7589505305206066445",
+ "fetched_at": "2026-11-16T15:51:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@pssqes/video/7589505305206066445",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I’ve tried melatonin, prescriptions, and everything in between. These...",
+ "uploader": "pssqes",
+ "uploader_id": "6812214804712424453",
+ "channel": "Brittany | SAHM | Entrepreneur",
+ "duration": 55,
+ "upload_date": "20251230",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@pssqes/video/7589505305206066445",
+ "view_count": 323800,
+ "like_count": 981,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5349391,
+  "sha1": "5a967574679c25d590ef6d24833c3d084bfe145a"
+ },
+ "drive_file": {
+  "id": "1_PjZUcVY4zqk69A7LPiNhoSlmDjl9tjA",
+  "name": "SW-1130.mp4",
+  "bytes": 5349391,
+  "link": "https://drive.google.com/file/d/1_PjZUcVY4zqk69A7LPiNhoSlmDjl9tjA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

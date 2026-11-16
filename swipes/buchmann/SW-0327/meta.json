@@ -1,0 +1,31 @@
+{
+ "id": "SW-0327",
+ "original_url": "https://tiktok.com/@andilawley/video/7583002312784891149",
+ "fetched_at": "2026-11-16T15:48:10+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@andilawley/video/7583002312784891149",
+ "content_type": "text/html; charset=utf-8",
+ "title": "they were calling out to each other, “holy, holy, holy is the lord of...",
+ "uploader": "andilawley",
+ "uploader_id": "7264647457752286250",
+ "channel": "ANDREA ★",
+ "duration": 59,
+ "upload_date": "20251212",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@andilawley/video/7583002312784891149",
+ "view_count": 265900,
+ "like_count": 76400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5354019,
+  "sha1": "606fd64d76ed29382a62decc28f6f495a11df933"
+ },
+ "drive_file": {
+  "id": "1_1Wmt4tINEgxMUQMvWnWm1E40PfJ-jCf",
+  "name": "SW-0327.mp4",
+  "bytes": 5354019,
+  "link": "https://drive.google.com/file/d/1_1Wmt4tINEgxMUQMvWnWm1E40PfJ-jCf/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0901",
+ "original_url": "https://instagram.com/reel/DYuc_RqBjAJ",
+ "fetched_at": "2026-11-16T15:50:34+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYuc_RqBjAJ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by tailoredfit",
+ "uploader": "Coach Milad and Ryan ▪️Fitness and Nutrition Coach",
+ "uploader_id": "11305657966",
+ "channel": "tailoredfit",
+ "upload_date": "20260524",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYuc_RqBjAJ",
+ "like_count": 4047,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2803477,
+  "sha1": "1f12e2b2ab5f55858180d692fec0c9e372397813"
+ },
+ "drive_file": {
+  "id": "1vuC_uTFAeR-4wbxzXAB3vu-q8jx6ruI5",
+  "name": "SW-0901.mp4",
+  "bytes": 2803477,
+  "link": "https://drive.google.com/file/d/1vuC_uTFAeR-4wbxzXAB3vu-q8jx6ruI5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

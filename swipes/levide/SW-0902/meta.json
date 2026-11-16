@@ -1,0 +1,29 @@
+{
+ "id": "SW-0902",
+ "original_url": "https://instagram.com/reel/DZNknH3KMol",
+ "fetched_at": "2026-11-16T15:50:34+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DZNknH3KMol",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ohun_solijonov",
+ "uploader": "ohunjon travmatolog",
+ "uploader_id": "9508857869",
+ "channel": "ohun_solijonov",
+ "upload_date": "20260605",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DZNknH3KMol",
+ "like_count": 4877,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7962656,
+  "sha1": "9afe6cec3bf76cca10cfab48423ece941e9e7a12"
+ },
+ "drive_file": {
+  "id": "1sdfLgWcrKkvEuxVJ_gRPiMTAkuU1m3_m",
+  "name": "SW-0902.mp4",
+  "bytes": 7962656,
+  "link": "https://drive.google.com/file/d/1sdfLgWcrKkvEuxVJ_gRPiMTAkuU1m3_m/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

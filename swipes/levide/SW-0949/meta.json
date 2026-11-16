@@ -1,0 +1,31 @@
+{
+ "id": "SW-0949",
+ "original_url": "https://youtube.com/shorts/MA5DKW_5Zc4",
+ "fetched_at": "2026-11-16T15:50:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/MA5DKW_5Zc4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "“99% Don’t Know This Toilet Hack — Stand Up Without Falling!”#gadgets#shorts",
+ "uploader": "Silas@",
+ "uploader_id": "@LisaLiu-u5o",
+ "channel": "Silas@",
+ "duration": 14,
+ "upload_date": "20250801",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=MA5DKW_5Zc4",
+ "view_count": 3039,
+ "like_count": 14,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 779796,
+  "sha1": "30bdbeb1b03885373aa5d668e3b6c8ac9241e4a0"
+ },
+ "drive_file": {
+  "id": "1U0gGBHWYYTswUl68XtsMPstlkW2F56Fl",
+  "name": "SW-0949.mp4",
+  "bytes": 779796,
+  "link": "https://drive.google.com/file/d/1U0gGBHWYYTswUl68XtsMPstlkW2F56Fl/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

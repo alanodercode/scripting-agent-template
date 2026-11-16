@@ -1,0 +1,29 @@
+{
+ "id": "SW-0227",
+ "original_url": "https://instagram.com/p/Db8DoA0PzoB",
+ "fetched_at": "2026-11-16T15:47:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/Db8DoA0PzoB",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by laoqiao666",
+ "uploader": "理发师老桥",
+ "uploader_id": "69071730654",
+ "channel": "laoqiao666",
+ "upload_date": "20260812",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/Db8DoA0PzoB",
+ "like_count": 164941,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1660133,
+  "sha1": "e8f93edcbdd6847eff9c2d607a6746b937d85fb4"
+ },
+ "drive_file": {
+  "id": "1eHNMFNuIXSgB2F2NXM2n22kfvAyXkG3U",
+  "name": "SW-0227.mp4",
+  "bytes": 1660133,
+  "link": "https://drive.google.com/file/d/1eHNMFNuIXSgB2F2NXM2n22kfvAyXkG3U/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0300",
+ "original_url": "https://tiktok.com/@stellarhealth/video/7303705015670017311",
+ "fetched_at": "2026-11-16T15:48:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@stellarhealth/video/7303705015670017311",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Natural Healing is the BEST WAY ❤️🌱 #multimineral #supplements ",
+ "uploader": "stellarhealth",
+ "uploader_id": "7261323767170843690",
+ "channel": "Stellar Health",
+ "duration": 50,
+ "upload_date": "20231121",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@stellarhealth/video/7303705015670017311",
+ "view_count": 12500000,
+ "like_count": 532500,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8756842,
+  "sha1": "ce765e803af33d15e0bf70662b3ed8f308ce60ba"
+ },
+ "drive_file": {
+  "id": "1yB9bebVmLyZn1YhN18QVWLuWvlnxvAXC",
+  "name": "SW-0300.mp4",
+  "bytes": 8756842,
+  "link": "https://drive.google.com/file/d/1yB9bebVmLyZn1YhN18QVWLuWvlnxvAXC/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

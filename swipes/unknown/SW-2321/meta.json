@@ -1,0 +1,20 @@
+{
+ "id": "SW-2321",
+ "original_url": "https://youtube.com/watch?v=ORLmOA6HQiw",
+ "fetched_at": "2026-11-16T15:54:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=ORLmOA6HQiw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Missing (Todd Terry Club Mix) - Everything But The Girl  [Slowed Reverb]",
+ "uploader": "Alonso Diaź",
+ "uploader_id": "@AlonsoDiaź_14",
+ "channel": "Alonso Diaź",
+ "duration": 330,
+ "upload_date": "20240923",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ORLmOA6HQiw",
+ "view_count": 4453980,
+ "like_count": 45086,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ORLmOA6HQiw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

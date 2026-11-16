@@ -1,0 +1,29 @@
+{
+ "id": "SW-0868",
+ "original_url": "https://instagram.com/p/DE4OXLPMG0Z",
+ "fetched_at": "2026-11-16T15:50:27+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DE4OXLPMG0Z",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by getflytex",
+ "uploader": "FLYTEX",
+ "uploader_id": "63926529804",
+ "channel": "getflytex",
+ "upload_date": "20250116",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DE4OXLPMG0Z",
+ "like_count": 73,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 391653,
+  "sha1": "8da5560ed03684aeb343fb63141ae77b6a96a726"
+ },
+ "drive_file": {
+  "id": "1OO_tzAu3y1CTQkxyElQEq-kloytB_cLY",
+  "name": "SW-0868.mp4",
+  "bytes": 391653,
+  "link": "https://drive.google.com/file/d/1OO_tzAu3y1CTQkxyElQEq-kloytB_cLY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

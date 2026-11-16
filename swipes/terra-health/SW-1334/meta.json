@@ -1,0 +1,31 @@
+{
+ "id": "SW-1334",
+ "original_url": "https://youtube.com/watch?v=aIugV7pR_qc",
+ "fetched_at": "2026-11-16T15:52:07+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=aIugV7pR_qc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to Pronounce Liposomal",
+ "uploader": "Pronunciation Guide",
+ "uploader_id": "@pronunciationguide6437",
+ "channel": "Pronunciation Guide",
+ "duration": 18,
+ "upload_date": "20150529",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=aIugV7pR_qc",
+ "view_count": 24047,
+ "like_count": 15,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 247325,
+  "sha1": "15a736b0508b682e5ac749758126a37338c66aaa"
+ },
+ "drive_file": {
+  "id": "1bmZk2923WFs88z9NalS8TLS-7bi9zMSW",
+  "name": "SW-1334.mp4",
+  "bytes": 247325,
+  "link": "https://drive.google.com/file/d/1bmZk2923WFs88z9NalS8TLS-7bi9zMSW/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

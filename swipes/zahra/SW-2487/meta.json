@@ -1,0 +1,29 @@
+{
+ "id": "SW-2487",
+ "original_url": "https://instagram.com/p/DPHpyzRgAXi",
+ "fetched_at": "2026-11-16T15:55:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DPHpyzRgAXi",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by somanypossibilities",
+ "uploader": "Shane Heath",
+ "uploader_id": "319531234",
+ "channel": "somanypossibilities",
+ "upload_date": "20250927",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DPHpyzRgAXi",
+ "like_count": 3980,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5188914,
+  "sha1": "7f65cb50721dcf135ec8149cef6ed81c196aac8e"
+ },
+ "drive_file": {
+  "id": "1qeI61B5CsGF2GyApnfb9P79lHhdckrrT",
+  "name": "SW-2487.mp4",
+  "bytes": 5188914,
+  "link": "https://drive.google.com/file/d/1qeI61B5CsGF2GyApnfb9P79lHhdckrrT/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

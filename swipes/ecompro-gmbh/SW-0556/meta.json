@@ -1,0 +1,31 @@
+{
+ "id": "SW-0556",
+ "original_url": "https://tiktok.com/@bumpsandbottles/video/7412782390050852142",
+ "fetched_at": "2026-11-16T15:49:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@bumpsandbottles/video/7412782390050852142",
+ "content_type": "text/html; charset=utf-8",
+ "title": "If you've got a little one that loves trains this is the Tumble Train...",
+ "uploader": "prettypretendplay",
+ "uploader_id": "6810467081072346117",
+ "channel": "Pretty Pretend Play",
+ "duration": 15,
+ "upload_date": "20240909",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@bumpsandbottles/video/7412782390050852142",
+ "view_count": 1300000,
+ "like_count": 26600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5635524,
+  "sha1": "8f32eb205e7b312b85a7625804a4bf2c7205578c"
+ },
+ "drive_file": {
+  "id": "1CZcVbfnwVHkcsCfoxwR7d6zIm8zs8hvI",
+  "name": "SW-0556.mp4",
+  "bytes": 5635524,
+  "link": "https://drive.google.com/file/d/1CZcVbfnwVHkcsCfoxwR7d6zIm8zs8hvI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

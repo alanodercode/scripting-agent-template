@@ -1,0 +1,29 @@
+{
+ "id": "SW-1707",
+ "original_url": "https://instagram.com/p/DLXjugkAtZ5",
+ "fetched_at": "2026-11-16T15:53:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DLXjugkAtZ5",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by netto_marken_discount",
+ "uploader": "Netto Marken-Discount",
+ "uploader_id": "5434523207",
+ "channel": "netto_marken_discount",
+ "upload_date": "20250626",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DLXjugkAtZ5",
+ "like_count": 3784,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1890954,
+  "sha1": "fab3cbf287581cf93fe6a45a8882b0fca6ff62e3"
+ },
+ "drive_file": {
+  "id": "1jbiSMxCgvc9ptAJSdOWXZxrK0r0dHKVw",
+  "name": "SW-1707.mp4",
+  "bytes": 1890954,
+  "link": "https://drive.google.com/file/d/1jbiSMxCgvc9ptAJSdOWXZxrK0r0dHKVw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

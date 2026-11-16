@@ -1,0 +1,19 @@
+{
+ "id": "SW-2475",
+ "original_url": "https://youtube.com/watch?v=LMhbjyN1ru8",
+ "fetched_at": "2026-11-16T15:55:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=LMhbjyN1ru8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ich zahle gar nix",
+ "uploader": "Coup - Topic",
+ "channel": "Coup - Topic",
+ "duration": 173,
+ "upload_date": "20170226",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=LMhbjyN1ru8",
+ "view_count": 771040,
+ "like_count": 5672,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] LMhbjyN1ru8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0753",
+ "original_url": "https://tiktok.com/@buenavidawellnesss/video/7536974372037233951",
+ "fetched_at": "2026-11-16T15:50:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@buenavidawellnesss/video/7536974372037233951",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Daily morning affirmations ✨ #morningaffirmations #affirmationsforwom...",
+ "uploader": "buenavidawellnesss",
+ "uploader_id": "7233878976446366762",
+ "channel": "Buena Vida Wellness",
+ "duration": 15,
+ "upload_date": "20250810",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@buenavidawellnesss/video/7536974372037233951",
+ "view_count": 58900,
+ "like_count": 1476,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1115509,
+  "sha1": "6ab64c4f5ce58fa2294f0e50b8064f60bb627c6d"
+ },
+ "drive_file": {
+  "id": "12kyMgezzzqYho-u2yw6iLGKZzDJxvStB",
+  "name": "SW-0753.mp4",
+  "bytes": 1115509,
+  "link": "https://drive.google.com/file/d/12kyMgezzzqYho-u2yw6iLGKZzDJxvStB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

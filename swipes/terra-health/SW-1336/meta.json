@@ -1,0 +1,29 @@
+{
+ "id": "SW-1336",
+ "original_url": "https://facebook.com/terrahealthproducts/videos/934953891984995",
+ "fetched_at": "2026-11-16T15:52:07+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/terrahealthproducts/videos/934953891984995",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Fight Inflammation Naturally w/ Liposomal Curcumin",
+ "uploader": "Terra Health Essentials",
+ "uploader_id": "100039988214497",
+ "duration": 51.371,
+ "upload_date": "20241005",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/terrahealthproducts/videos/934953891984995",
+ "view_count": 73587,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 25359757,
+  "sha1": "ff9e44aa0d1003cbac88b7f0cf4ac05603bc82fa"
+ },
+ "drive_file": {
+  "id": "1ZIAY-Zyr4CHq_ByxZ4DwwjajpUzdSocC",
+  "name": "SW-1336.mp4",
+  "bytes": 25359757,
+  "link": "https://drive.google.com/file/d/1ZIAY-Zyr4CHq_ByxZ4DwwjajpUzdSocC/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

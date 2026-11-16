@@ -1,0 +1,31 @@
+{
+ "id": "SW-0956",
+ "original_url": "https://youtube.com/shorts/wwlhSD1Ne5M",
+ "fetched_at": "2026-11-16T15:50:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/wwlhSD1Ne5M",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to sleep with knee pain - Side Sleep Position",
+ "uploader": "WeShape",
+ "uploader_id": "@WeShape",
+ "channel": "WeShape",
+ "duration": 58,
+ "upload_date": "20250314",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=wwlhSD1Ne5M",
+ "view_count": 44486,
+ "like_count": 1561,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2662613,
+  "sha1": "02fdaeebf79be6b2da933218d6ba5477299599d5"
+ },
+ "drive_file": {
+  "id": "1jF8aOYJUwxOjDlV52WpwainbE73hUT6B",
+  "name": "SW-0956.mp4",
+  "bytes": 2662613,
+  "link": "https://drive.google.com/file/d/1jF8aOYJUwxOjDlV52WpwainbE73hUT6B/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

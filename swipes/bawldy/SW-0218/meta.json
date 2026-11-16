@@ -1,0 +1,29 @@
+{
+ "id": "SW-0218",
+ "original_url": "https://instagram.com/p/DECWWQpMisE",
+ "fetched_at": "2026-11-16T15:47:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DECWWQpMisE",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ryzesuperfoods",
+ "uploader": "RYZE | #1 Bestselling Mushroom Coffee",
+ "uploader_id": "13723188166",
+ "channel": "ryzesuperfoods",
+ "upload_date": "20241226",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DECWWQpMisE",
+ "like_count": 28084,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8790440,
+  "sha1": "66c1713aec583e5b968a04f1783c95fed3de334a"
+ },
+ "drive_file": {
+  "id": "11Q15nCKlL1zblkDm2dsZJGU2xPbzUUVM",
+  "name": "SW-0218.mp4",
+  "bytes": 8790440,
+  "link": "https://drive.google.com/file/d/11Q15nCKlL1zblkDm2dsZJGU2xPbzUUVM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-2484",
+ "original_url": "https://instagram.com/p/DL7y2NjArZX",
+ "fetched_at": "2026-11-16T15:55:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DL7y2NjArZX",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by drinkmudwtr",
+ "uploader": "MUD\\WTR",
+ "uploader_id": "7386982701",
+ "channel": "drinkmudwtr",
+ "upload_date": "20250710",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DL7y2NjArZX",
+ "like_count": 24581,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7208182,
+  "sha1": "926b04be172739921b2a49018ae392c5b2e88078"
+ },
+ "drive_file": {
+  "id": "1_A_0qCtvsBj5oKnLMXSRjBUik3wNHOI7",
+  "name": "SW-2484.mp4",
+  "bytes": 7208182,
+  "link": "https://drive.google.com/file/d/1_A_0qCtvsBj5oKnLMXSRjBUik3wNHOI7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

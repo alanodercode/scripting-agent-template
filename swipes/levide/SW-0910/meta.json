@@ -1,0 +1,29 @@
+{
+ "id": "SW-0910",
+ "original_url": "https://instagram.com/reel/DbJ0o8sKbxZ",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbJ0o8sKbxZ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by blackhillsbuilds",
+ "uploader": "Wesley Erickson",
+ "uploader_id": "25694097952",
+ "channel": "blackhillsbuilds",
+ "upload_date": "20260723",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbJ0o8sKbxZ",
+ "like_count": 33112,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2185591,
+  "sha1": "9a6fee8303fdfe781c98437c92c0cb1f8b37fd72"
+ },
+ "drive_file": {
+  "id": "1AHWHRLIZsVesJdxvNAPs8BrdTN-JU9aR",
+  "name": "SW-0910.mp4",
+  "bytes": 2185591,
+  "link": "https://drive.google.com/file/d/1AHWHRLIZsVesJdxvNAPs8BrdTN-JU9aR/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

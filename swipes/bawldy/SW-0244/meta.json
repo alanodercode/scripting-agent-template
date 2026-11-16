@@ -1,0 +1,31 @@
+{
+ "id": "SW-0244",
+ "original_url": "https://tiktok.com/@da_baald_pause/video/7451730706914528558",
+ "fetched_at": "2026-11-16T15:47:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@da_baald_pause/video/7451730706914528558",
+ "content_type": "text/html; charset=utf-8",
+ "title": "“Da Bald Pause” is the internet’s latest meme sensation, born from th...",
+ "uploader": "da_baald_pause",
+ "uploader_id": "7449123319103996970",
+ "channel": "da_baald_pause",
+ "duration": 7,
+ "upload_date": "20241223",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@da_baald_pause/video/7451730706914528558",
+ "view_count": 56900,
+ "like_count": 90,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 147895,
+  "sha1": "a7bc34c59a6adce1e472920dd0ac6817bc256dec"
+ },
+ "drive_file": {
+  "id": "1ZAQSZCLRllXSjHlg_022nezRNOKy7b6F",
+  "name": "SW-0244.mp4",
+  "bytes": 147895,
+  "link": "https://drive.google.com/file/d/1ZAQSZCLRllXSjHlg_022nezRNOKy7b6F/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

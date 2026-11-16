@@ -1,0 +1,20 @@
+{
+ "id": "SW-1775",
+ "original_url": "https://youtube.com/shorts/KiJX7agcIns",
+ "fetched_at": "2026-11-16T15:53:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/KiJX7agcIns",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Riser Sound (An Actually Good One)",
+ "uploader": "Soundspace Sound Effects",
+ "uploader_id": "@soundspacesoundeffects560",
+ "channel": "Soundspace Sound Effects",
+ "duration": 3,
+ "upload_date": "20241106",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=KiJX7agcIns",
+ "view_count": 700826,
+ "like_count": 4056,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] KiJX7agcIns: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

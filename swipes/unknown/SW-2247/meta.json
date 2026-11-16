@@ -1,0 +1,20 @@
+{
+ "id": "SW-2247",
+ "original_url": "https://youtube.com/watch?v=FaQN8vn85Gw",
+ "fetched_at": "2026-11-16T15:54:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=FaQN8vn85Gw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "9 Kleidungsstücke, 9 Outfits: Die Basisgarderobe | Stylingtipps für Männer",
+ "uploader": "Der Stilberater | Justus Hansen",
+ "uploader_id": "@derstilberater",
+ "channel": "Der Stilberater | Justus Hansen",
+ "duration": 595,
+ "upload_date": "20230723",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=FaQN8vn85Gw",
+ "view_count": 277173,
+ "like_count": 9889,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] FaQN8vn85Gw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

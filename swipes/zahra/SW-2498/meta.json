@@ -1,0 +1,29 @@
+{
+ "id": "SW-2498",
+ "original_url": "https://instagram.com/p/DSrKy5OABTa",
+ "fetched_at": "2026-11-16T15:55:36+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DSrKy5OABTa",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by itssimplyjordan",
+ "uploader": "Jordan Eisenhardt",
+ "uploader_id": "71466745760",
+ "channel": "itssimplyjordan",
+ "upload_date": "20251225",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DSrKy5OABTa",
+ "like_count": 1339,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1696413,
+  "sha1": "86ded71635a221b4f98c07ecbf797f189317b805"
+ },
+ "drive_file": {
+  "id": "1wV3SHFQwJSElBY_i_wOzbJGkV1pfuRB-",
+  "name": "SW-2498.mp4",
+  "bytes": 1696413,
+  "link": "https://drive.google.com/file/d/1wV3SHFQwJSElBY_i_wOzbJGkV1pfuRB-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

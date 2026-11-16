@@ -1,0 +1,29 @@
+{
+ "id": "SW-0092",
+ "original_url": "https://instagram.com/reel/DIXB67gTjPF",
+ "fetched_at": "2026-11-16T15:47:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DIXB67gTjPF",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by treysmith",
+ "uploader": "Trey Smith",
+ "uploader_id": "259066076",
+ "channel": "treysmith",
+ "upload_date": "20250412",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DIXB67gTjPF",
+ "like_count": 1554391,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3238718,
+  "sha1": "95cdb36f9f2de655cd3d96e3ec63b2d10c169c5a"
+ },
+ "drive_file": {
+  "id": "19h_9qaFqjzuThWTEDKDwyWa9b1eEQ9v7",
+  "name": "SW-0092.mp4",
+  "bytes": 3238718,
+  "link": "https://drive.google.com/file/d/19h_9qaFqjzuThWTEDKDwyWa9b1eEQ9v7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,10 @@
+{
+ "id": "SW-0603",
+ "original_url": "https://swipekit.app/block/edc03e25-34cd-4e69-b465-7180d3187f00",
+ "fetched_at": "2026-11-16T15:49:37+09:00",
+ "http_status": 200,
+ "final_url": "https://swipekit.app/block/edc03e25-34cd-4e69-b465-7180d3187f00",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "swipekit not downloadable without login"
+}

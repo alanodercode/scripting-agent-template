@@ -1,0 +1,20 @@
+{
+ "id": "SW-0637",
+ "original_url": "https://tiktok.com/@fima.yentumi/video/7617857459662753056",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@fima.yentumi/video/7617857459662753056",
+ "content_type": "text/html; charset=utf-8",
+ "title": "TikTok video #7617857459662753056",
+ "uploader": "fima.yentumi",
+ "uploader_id": "7272821499194049568",
+ "channel": "Fima Yentumi",
+ "duration": 86,
+ "upload_date": "20260316",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@fima.yentumi/video/7617857459662753056",
+ "view_count": 34300,
+ "like_count": 185,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [generic] 7617857459662753056: Unable to download webpage: HTTPSConnectionPool(host='www.tiktok.com', port=443): Read timed out. (read timeout=15.0) (cau"
+}

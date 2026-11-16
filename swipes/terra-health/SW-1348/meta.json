@@ -1,0 +1,29 @@
+{
+ "id": "SW-1348",
+ "original_url": "https://facebook.com/terrahealthproducts/videos/923758122909273",
+ "fetched_at": "2026-11-16T15:52:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/terrahealthproducts/videos/923758122909273",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Cool The Burn🔥",
+ "uploader": "Terra Health Essentials",
+ "uploader_id": "100039988214497",
+ "duration": 40.92,
+ "upload_date": "20240920",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/terrahealthproducts/videos/923758122909273",
+ "view_count": 90042,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 995626,
+  "sha1": "90005e92e1ce421d6506cbc6a634b2db7ec4ef67"
+ },
+ "drive_file": {
+  "id": "1DwlaC5WRgd_rQ3Y_r8zXNNtragXheixN",
+  "name": "SW-1348.mp4",
+  "bytes": 995626,
+  "link": "https://drive.google.com/file/d/1DwlaC5WRgd_rQ3Y_r8zXNNtragXheixN/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0190",
+ "original_url": "https://youtube.com/shorts/ap0AJ4_5VAA",
+ "fetched_at": "2026-11-16T15:47:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/ap0AJ4_5VAA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Parable of the Lion and the Dragon | The Gentlemen #thegentlemen #gentleman #shorts #fyp #movie",
+ "uploader": "Best Movie Moments and Clips",
+ "uploader_id": "@bestmoviemomentsandclips",
+ "channel": "Best Movie Moments and Clips",
+ "duration": 59,
+ "upload_date": "20230508",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ap0AJ4_5VAA",
+ "view_count": 242768,
+ "like_count": 8245,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 36603133,
+  "sha1": "db9a2fd6c79c548b9eaaa465408091437fe4651b"
+ },
+ "drive_file": {
+  "id": "1fugWGnrfdv8rgF6cuH1bybkI2hXo_p2Y",
+  "name": "SW-0190.mp4",
+  "bytes": 36603133,
+  "link": "https://drive.google.com/file/d/1fugWGnrfdv8rgF6cuH1bybkI2hXo_p2Y/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

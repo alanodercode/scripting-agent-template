@@ -1,0 +1,31 @@
+{
+ "id": "SW-0632",
+ "original_url": "https://tiktok.com/@a.l.i.k.i7/video/7588377872251899168",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@a.l.i.k.i7/video/7588377872251899168",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Werbung ✨ den Juicy Bomb Cup gibt es ab einem Einkaufswert von 20€ gr...",
+ "uploader": "a.l.i.k.i7",
+ "uploader_id": "7345373578340123681",
+ "channel": "A L I K I 🤓",
+ "duration": 33,
+ "upload_date": "20251227",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@a.l.i.k.i7/video/7588377872251899168",
+ "view_count": 486500,
+ "like_count": 1997,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6529355,
+  "sha1": "b64ddbf06f193342bba5ac2c484e0b86e18021f7"
+ },
+ "drive_file": {
+  "id": "1xSfsTAtL6J2EP-f6pDr2GWG46TdEr4Q2",
+  "name": "SW-0632.mp4",
+  "bytes": 6529355,
+  "link": "https://drive.google.com/file/d/1xSfsTAtL6J2EP-f6pDr2GWG46TdEr4Q2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0932",
+ "original_url": "https://tiktok.com/@premiumhealth_/video/7587588543174692118",
+ "fetched_at": "2026-11-16T15:50:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@premiumhealth_/video/7587588543174692118",
+ "content_type": "text/html; charset=utf-8",
+ "title": "5 Signs of too much sugar in the body and if you ignore them. They ca...",
+ "uploader": "premiumhealth_",
+ "uploader_id": "7507396886551151638",
+ "channel": "premiumhealth_",
+ "duration": 62,
+ "upload_date": "20251225",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@premiumhealth_/video/7587588543174692118",
+ "view_count": 3700000,
+ "like_count": 68800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5505605,
+  "sha1": "cda26a89f60b3f3315a3f9ffaf75e3209758f2ad"
+ },
+ "drive_file": {
+  "id": "1SwjL6En0m_ml7qZfJh002_x12BrrUGhK",
+  "name": "SW-0932.mp4",
+  "bytes": 5505605,
+  "link": "https://drive.google.com/file/d/1SwjL6En0m_ml7qZfJh002_x12BrrUGhK/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

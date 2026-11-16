@@ -1,0 +1,31 @@
+{
+ "id": "SW-0645",
+ "original_url": "https://tiktok.com/@melisabaniz/video/7619050459403242785",
+ "fetched_at": "2026-11-16T15:49:44+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@melisabaniz/video/7619050459403242785",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Das ist deine Lösung! #goldwell #scalpspecialist #shampoo #haarpflege...",
+ "uploader": "melisabaniz",
+ "uploader_id": "6903989828704322561",
+ "channel": "Mi wie Melis",
+ "duration": 21,
+ "upload_date": "20260319",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@melisabaniz/video/7619050459403242785",
+ "view_count": 554700,
+ "like_count": 757,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4588378,
+  "sha1": "1830b0ae872bcbf5e47fd7d7940f4435b8c97105"
+ },
+ "drive_file": {
+  "id": "1yvtYi01wRAIVonbz0VwrEmjJ3a_Y27tV",
+  "name": "SW-0645.mp4",
+  "bytes": 4588378,
+  "link": "https://drive.google.com/file/d/1yvtYi01wRAIVonbz0VwrEmjJ3a_Y27tV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

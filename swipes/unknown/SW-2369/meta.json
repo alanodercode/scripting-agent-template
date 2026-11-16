@@ -1,0 +1,20 @@
+{
+ "id": "SW-2369",
+ "original_url": "https://youtube.com/watch?v=vSXBdcuX7RU",
+ "fetched_at": "2026-11-16T15:55:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=vSXBdcuX7RU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Breaking Bad but in Germany (Brechend Schlecht)",
+ "uploader": "Schlantologie",
+ "uploader_id": "@schlantologie",
+ "channel": "Schlantologie",
+ "duration": 87,
+ "upload_date": "20240923",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=vSXBdcuX7RU",
+ "view_count": 266835,
+ "like_count": 8860,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] vSXBdcuX7RU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0286",
+ "original_url": "https://youtube.com/watch?v=DGzB9-_S21c",
+ "fetched_at": "2026-11-16T15:48:02+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=DGzB9-_S21c",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Look to my coming",
+ "uploader": "Joseph Cashell",
+ "uploader_id": "@JosephCashell",
+ "channel": "Joseph Cashell",
+ "duration": 8,
+ "upload_date": "20130801",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=DGzB9-_S21c",
+ "view_count": 68284,
+ "like_count": 467,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1812145,
+  "sha1": "751143e37c713c81fb3c38993b82c29dc753c31a"
+ },
+ "drive_file": {
+  "id": "1dLJLw6SG6psWrqYCAInp0KwTfpeT3z4j",
+  "name": "SW-0286.mp4",
+  "bytes": 1812145,
+  "link": "https://drive.google.com/file/d/1dLJLw6SG6psWrqYCAInp0KwTfpeT3z4j/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

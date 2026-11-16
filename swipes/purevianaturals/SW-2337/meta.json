@@ -1,0 +1,29 @@
+{
+ "id": "SW-2337",
+ "original_url": "https://instagram.com/p/DQNMI8HAGOO",
+ "fetched_at": "2026-11-16T15:54:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQNMI8HAGOO",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by purevianaturalofficial",
+ "uploader": "Purevia Naturals",
+ "uploader_id": "73868235785",
+ "channel": "purevianaturalofficial",
+ "upload_date": "20251024",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQNMI8HAGOO",
+ "like_count": 144,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3635557,
+  "sha1": "027602bc5884ebf3e9d4bfb39702008d87fb3686"
+ },
+ "drive_file": {
+  "id": "1dk_DbtnBkZEzCZIGkjqz_QAqQcPuFABw",
+  "name": "SW-2337.mp4",
+  "bytes": 3635557,
+  "link": "https://drive.google.com/file/d/1dk_DbtnBkZEzCZIGkjqz_QAqQcPuFABw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

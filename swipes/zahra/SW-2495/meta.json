@@ -1,0 +1,29 @@
+{
+ "id": "SW-2495",
+ "original_url": "https://instagram.com/p/DSVtzIPgFnN",
+ "fetched_at": "2026-11-16T15:55:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DSVtzIPgFnN",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by mikerobbinss",
+ "uploader": "Mike Robbins",
+ "uploader_id": "1327112245",
+ "channel": "mikerobbinss",
+ "upload_date": "20251216",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DSVtzIPgFnN",
+ "like_count": 853,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1810195,
+  "sha1": "dd69517261b76592dc4449c502eff2c268c36dc4"
+ },
+ "drive_file": {
+  "id": "1Q9Tpi6nbDTMBSC7UGbVD5wtMYv_oDcnI",
+  "name": "SW-2495.mp4",
+  "bytes": 1810195,
+  "link": "https://drive.google.com/file/d/1Q9Tpi6nbDTMBSC7UGbVD5wtMYv_oDcnI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

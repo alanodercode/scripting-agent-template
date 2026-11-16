@@ -1,0 +1,21 @@
+{
+ "id": "SW-1980",
+ "original_url": "https://drive.google.com/file/d/1CejYGCpxPEM5sL77w2pPKzL5OaHtcVfK",
+ "fetched_at": "2026-11-16T15:53:36+09:00",
+ "http_status": 401,
+ "final_url": "https://drive.google.com/file/d/1CejYGCpxPEM5sL77w2pPKzL5OaHtcVfK/edit",
+ "content_type": "text/html; charset=utf-8",
+ "local_file": {
+  "name": "image.png",
+  "bytes": 459336,
+  "sha1": "8a6ed2ab14fb8916ca961bf3d6e492ab6475dfb0"
+ },
+ "drive_file": {
+  "id": "1z-CddGBOnLPs9jqrUsvwhj21YqGbSBbr",
+  "name": "SW-1980.png",
+  "bytes": 459336,
+  "link": "https://drive.google.com/file/d/1z-CddGBOnLPs9jqrUsvwhj21YqGbSBbr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

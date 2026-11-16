@@ -1,0 +1,20 @@
+{
+ "id": "SW-1758",
+ "original_url": "https://youtube.com/watch?v=SRyr2JZV9Vs",
+ "fetched_at": "2026-11-16T15:53:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=SRyr2JZV9Vs",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Love sound effect",
+ "uploader": "Clipsareart",
+ "uploader_id": "@Clipsareart",
+ "channel": "Clipsareart",
+ "duration": 2,
+ "upload_date": "20220206",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=SRyr2JZV9Vs",
+ "view_count": 759307,
+ "like_count": 9446,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] SRyr2JZV9Vs: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0121",
+ "original_url": "https://instagram.com/reel/DX1KSbKuIVw",
+ "fetched_at": "2026-11-16T15:47:28+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DX1KSbKuIVw",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by jaysbarber1",
+ "uploader": "💈JAY’S BARBER 💈 💇‍♀️💇‍♂️",
+ "uploader_id": "204610828",
+ "channel": "jaysbarber1",
+ "upload_date": "20260502",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DX1KSbKuIVw",
+ "like_count": 97063,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13748034,
+  "sha1": "f28c498f9ecf9747bfface9c553f9cfcf4d72f76"
+ },
+ "drive_file": {
+  "id": "1DvbKhAihFxMfF1p3U3gprraZ4Q3X2wM3",
+  "name": "SW-0121.mp4",
+  "bytes": 13748034,
+  "link": "https://drive.google.com/file/d/1DvbKhAihFxMfF1p3U3gprraZ4Q3X2wM3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

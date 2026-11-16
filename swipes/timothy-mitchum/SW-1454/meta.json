@@ -1,0 +1,29 @@
+{
+ "id": "SW-1454",
+ "original_url": "https://instagram.com/p/DbjM_t4MLt5",
+ "fetched_at": "2026-11-16T15:52:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DbjM_t4MLt5",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by simon_szalinski",
+ "uploader": "Simon Szalinski",
+ "uploader_id": "56779114188",
+ "channel": "simon_szalinski",
+ "upload_date": "20260802",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DbjM_t4MLt5",
+ "like_count": 13,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2815360,
+  "sha1": "471f22cb14897f737d317253a44f9f3af365ab03"
+ },
+ "drive_file": {
+  "id": "1JI_QlBF_OdTGNDZ-eNmw6Rixe3SKCUaD",
+  "name": "SW-1454.mp4",
+  "bytes": 2815360,
+  "link": "https://drive.google.com/file/d/1JI_QlBF_OdTGNDZ-eNmw6Rixe3SKCUaD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

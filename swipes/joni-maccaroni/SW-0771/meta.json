@@ -1,0 +1,31 @@
+{
+ "id": "SW-0771",
+ "original_url": "https://youtube.com/watch?v=RupHazHFWcw",
+ "fetched_at": "2026-11-16T15:50:07+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=RupHazHFWcw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I Tested MiniMax H3 — Is It Better Than Seedance 2.5?",
+ "uploader": "Yaroflasher",
+ "uploader_id": "@yaroflasher",
+ "channel": "Yaroflasher",
+ "duration": 632,
+ "upload_date": "20260826",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=RupHazHFWcw",
+ "view_count": 95622,
+ "like_count": 1585,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 34647592,
+  "sha1": "52b363ede9695c9152efe6b55202c462e6d07e51"
+ },
+ "drive_file": {
+  "id": "1K8t_i9sZduLxlxOcybZ1s4xDdqtLiFok",
+  "name": "SW-0771.mp4",
+  "bytes": 34647592,
+  "link": "https://drive.google.com/file/d/1K8t_i9sZduLxlxOcybZ1s4xDdqtLiFok/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

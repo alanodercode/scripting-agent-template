@@ -1,0 +1,20 @@
+{
+ "id": "SW-2313",
+ "original_url": "https://youtube.com/watch?v=05dH69hvPYg",
+ "fetched_at": "2026-11-16T15:54:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=05dH69hvPYg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "WizTheMc, bees & honey - Show Me Love (Lyrics)",
+ "uploader": "Chill Only",
+ "uploader_id": "@ChillOnly",
+ "channel": "Chill Only",
+ "duration": 177,
+ "upload_date": "20250207",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=05dH69hvPYg",
+ "view_count": 1214489,
+ "like_count": 10217,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 05dH69hvPYg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

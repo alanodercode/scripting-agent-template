@@ -1,0 +1,31 @@
+{
+ "id": "SW-0253",
+ "original_url": "https://tiktok.com/@michael575658/video/7568392206508248351",
+ "fetched_at": "2026-11-16T15:47:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@michael575658/video/7568392206508248351",
+ "content_type": "text/html; charset=utf-8",
+ "title": "3 Reasons to Discover Sydney's New Hairstyle#sydneysweeney #celebrity...",
+ "uploader": "michael575658",
+ "uploader_id": "7393263462313411630",
+ "channel": "Lucas Hernandez",
+ "duration": 69,
+ "upload_date": "20251103",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@michael575658/video/7568392206508248351",
+ "view_count": 35100,
+ "like_count": 1680,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9243535,
+  "sha1": "7acd16547ef9231db394a109d1bd85adcaa90c00"
+ },
+ "drive_file": {
+  "id": "1CX5s2f3JIvzqYgVr1O1PDLtToxUKnZ7m",
+  "name": "SW-0253.mp4",
+  "bytes": 9243535,
+  "link": "https://drive.google.com/file/d/1CX5s2f3JIvzqYgVr1O1PDLtToxUKnZ7m/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

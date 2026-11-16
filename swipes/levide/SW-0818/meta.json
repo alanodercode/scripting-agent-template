@@ -1,0 +1,29 @@
+{
+ "id": "SW-0818",
+ "original_url": "https://instagram.com/reel/DYrVND9jXF5",
+ "fetched_at": "2026-11-16T15:50:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYrVND9jXF5",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by anatomymuscles",
+ "uploader": "anatomy muscles",
+ "uploader_id": "41594388194",
+ "channel": "anatomymuscles",
+ "upload_date": "20260523",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYrVND9jXF5",
+ "like_count": 2897,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 438012,
+  "sha1": "9962918120970d42b340f10b4c23c8ac899cd928"
+ },
+ "drive_file": {
+  "id": "1aCg0MWn4IyWf4vTvnaNXgYhb7cduU72e",
+  "name": "SW-0818.mp4",
+  "bytes": 438012,
+  "link": "https://drive.google.com/file/d/1aCg0MWn4IyWf4vTvnaNXgYhb7cduU72e/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

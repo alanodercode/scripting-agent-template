@@ -1,0 +1,31 @@
+{
+ "id": "SW-0647",
+ "original_url": "https://tiktok.com/@nahla_elsebae/video/7621905060464741665",
+ "fetched_at": "2026-11-16T15:49:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@nahla_elsebae/video/7621905060464741665",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#nahla_elsebae #influencer #virale ",
+ "uploader": "nahla_elsebae",
+ "uploader_id": "6923961725016851462",
+ "channel": "nahla elsebae",
+ "duration": 80,
+ "upload_date": "20260327",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@nahla_elsebae/video/7621905060464741665",
+ "view_count": 507100,
+ "like_count": 2287,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10683440,
+  "sha1": "a996b9f99a582943712d65d3d9053ac0afe67585"
+ },
+ "drive_file": {
+  "id": "1xeuTuBW4krieoWreODUbTPdf29f9JTIF",
+  "name": "SW-0647.mp4",
+  "bytes": 10683440,
+  "link": "https://drive.google.com/file/d/1xeuTuBW4krieoWreODUbTPdf29f9JTIF/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

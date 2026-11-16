@@ -1,0 +1,21 @@
+{
+ "id": "SW-2184",
+ "original_url": "https://drive.google.com/file/d/1txg8pOCSpdF6AR8qdBiwT7lCOJWq-knD",
+ "fetched_at": "2026-11-16T15:53:57+09:00",
+ "http_status": 200,
+ "final_url": "https://drive.google.com/file/d/1txg8pOCSpdF6AR8qdBiwT7lCOJWq-knD/edit",
+ "content_type": "text/html; charset=utf-8",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6259918,
+  "sha1": "4af07e71e2b781272de484083a31fd19e2ac66f9"
+ },
+ "drive_file": {
+  "id": "1cnQIIw8wB2hHzasZO_XJHzt68RUxencr",
+  "name": "SW-2184.mp4",
+  "bytes": 6259918,
+  "link": "https://drive.google.com/file/d/1cnQIIw8wB2hHzasZO_XJHzt68RUxencr/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

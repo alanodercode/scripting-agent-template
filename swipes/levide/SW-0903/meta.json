@@ -1,0 +1,29 @@
+{
+ "id": "SW-0903",
+ "original_url": "https://instagram.com/reel/DZNokhcpuNU",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DZNokhcpuNU",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by medohhealth",
+ "uploader": "Medoh",
+ "uploader_id": "54973875334",
+ "channel": "medohhealth",
+ "upload_date": "20260605",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DZNokhcpuNU",
+ "like_count": 9765,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9367058,
+  "sha1": "3b354c3355b55f325ecc7353dd76651f166e2c42"
+ },
+ "drive_file": {
+  "id": "1lHAPc6-NjooDzFuzcahIC41nmbnoUKPv",
+  "name": "SW-0903.mp4",
+  "bytes": 9367058,
+  "link": "https://drive.google.com/file/d/1lHAPc6-NjooDzFuzcahIC41nmbnoUKPv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

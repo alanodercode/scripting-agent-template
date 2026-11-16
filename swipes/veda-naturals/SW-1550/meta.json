@@ -1,0 +1,29 @@
+{
+ "id": "SW-1550",
+ "original_url": "https://instagram.com/p/DMGStO3sA3x",
+ "fetched_at": "2026-11-16T15:52:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMGStO3sA3x",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by homevital_de",
+ "uploader": "HomeVital | Gesundheit für Zuhause",
+ "uploader_id": "66963530822",
+ "channel": "homevital_de",
+ "upload_date": "20250714",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMGStO3sA3x",
+ "like_count": 155,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 139893,
+  "sha1": "3df7f6af27bc055685bca0ef4803bbc795378d57"
+ },
+ "drive_file": {
+  "id": "1Al2jZ6fpDr8jEjsIIcxF8edGoKv6_QGt",
+  "name": "SW-1550.mp4",
+  "bytes": 139893,
+  "link": "https://drive.google.com/file/d/1Al2jZ6fpDr8jEjsIIcxF8edGoKv6_QGt/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

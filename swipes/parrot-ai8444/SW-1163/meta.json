@@ -1,0 +1,31 @@
+{
+ "id": "SW-1163",
+ "original_url": "https://tiktok.com/@johnrusanov/video/7331138908484324651",
+ "fetched_at": "2026-11-16T15:51:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@johnrusanov/video/7331138908484324651",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How many did you get correct? @gauthofficial #gauth #ai #college #sch...",
+ "uploader": "johnrusanov",
+ "uploader_id": "6621263891958611974",
+ "channel": "John Rusanov",
+ "duration": 115,
+ "upload_date": "20240204",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@johnrusanov/video/7331138908484324651",
+ "view_count": 164000000,
+ "like_count": 2600000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 18363211,
+  "sha1": "6b2be38be9470628546c9eae23429d0bee735c15"
+ },
+ "drive_file": {
+  "id": "1HqgR6G72448z6cmX6WU5RnOeuPDFssAl",
+  "name": "SW-1163.mp4",
+  "bytes": 18363211,
+  "link": "https://drive.google.com/file/d/1HqgR6G72448z6cmX6WU5RnOeuPDFssAl/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

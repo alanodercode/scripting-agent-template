@@ -1,0 +1,29 @@
+{
+ "id": "SW-0877",
+ "original_url": "https://instagram.com/p/DMGahhSgtCy",
+ "fetched_at": "2026-11-16T15:50:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMGahhSgtCy",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by smallsforcats",
+ "uploader": "Smalls",
+ "uploader_id": "4254929696",
+ "channel": "smallsforcats",
+ "upload_date": "20250714",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMGahhSgtCy",
+ "like_count": 5668,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1596877,
+  "sha1": "628e1fbb7983a58df1b4b8158339e1ba69699fc9"
+ },
+ "drive_file": {
+  "id": "1dzaIua1srR014TjXJtIkMYyLa9wFthom",
+  "name": "SW-0877.mp4",
+  "bytes": 1596877,
+  "link": "https://drive.google.com/file/d/1dzaIua1srR014TjXJtIkMYyLa9wFthom/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

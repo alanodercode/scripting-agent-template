@@ -1,0 +1,29 @@
+{
+ "id": "SW-2397",
+ "original_url": "https://instagram.com/p/DMfTx_ssts3",
+ "fetched_at": "2026-11-16T15:55:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMfTx_ssts3",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by source.werbeartikel",
+ "uploader": "SOURCE Werbeartikel",
+ "uploader_id": "57612468152",
+ "channel": "source.werbeartikel",
+ "upload_date": "20250724",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMfTx_ssts3",
+ "like_count": 2855,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1213638,
+  "sha1": "b2045beecb9eabf6e5c8111d1ffa78a8b18ffbce"
+ },
+ "drive_file": {
+  "id": "1kTwNNRqa22hg2ro3Tbo4-JTHs5PW5EpM",
+  "name": "SW-2397.mp4",
+  "bytes": 1213638,
+  "link": "https://drive.google.com/file/d/1kTwNNRqa22hg2ro3Tbo4-JTHs5PW5EpM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

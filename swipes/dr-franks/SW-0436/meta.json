@@ -1,0 +1,20 @@
+{
+ "id": "SW-0436",
+ "original_url": "https://youtube.com/watch?v=o3wJ-jzZqBw",
+ "fetched_at": "2026-11-16T15:48:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=o3wJ-jzZqBw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Nutty Professor Official Trailer #1 - Eddie Murphy Movie (1996) HD",
+ "uploader": "Rotten Tomatoes Classic Trailers",
+ "uploader_id": "@RottenTomatoesCLASSICTRAILERS",
+ "channel": "Rotten Tomatoes Classic Trailers",
+ "duration": 108,
+ "upload_date": "20120110",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=o3wJ-jzZqBw",
+ "view_count": 831298,
+ "like_count": 3196,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] o3wJ-jzZqBw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authe"
+}

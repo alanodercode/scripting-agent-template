@@ -1,0 +1,29 @@
+{
+ "id": "SW-0228",
+ "original_url": "https://instagram.com/reel/C-TLqwESqLr",
+ "fetched_at": "2026-11-16T15:47:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C-TLqwESqLr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by manscaped",
+ "uploader": "MANSCAPED®",
+ "uploader_id": "4233275888",
+ "channel": "manscaped",
+ "upload_date": "20240805",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C-TLqwESqLr",
+ "like_count": 437134,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1558454,
+  "sha1": "f956b9882dd21b0896c63ac72fdf786af1b9396c"
+ },
+ "drive_file": {
+  "id": "1_GCTcqe2TJshFtPj0BlkGT9bfdtC30Xq",
+  "name": "SW-0228.mp4",
+  "bytes": 1558454,
+  "link": "https://drive.google.com/file/d/1_GCTcqe2TJshFtPj0BlkGT9bfdtC30Xq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

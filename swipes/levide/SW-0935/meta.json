@@ -1,0 +1,31 @@
+{
+ "id": "SW-0935",
+ "original_url": "https://tiktok.com/@reliefjack/video/7580446841620253983",
+ "fetched_at": "2026-11-16T15:50:42+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@reliefjack/video/7580446841620253983",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Litterly the best gift🤯 #kneepain ",
+ "uploader": "reliefjack",
+ "uploader_id": "7510605438234264606",
+ "channel": "reliefjack",
+ "duration": 11,
+ "upload_date": "20251205",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@reliefjack/video/7580446841620253983",
+ "view_count": 1800000,
+ "like_count": 34000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1843970,
+  "sha1": "0b3c72733bff5edc5899025bbaada938024cb91b"
+ },
+ "drive_file": {
+  "id": "1K0wgMixXhSVMLanhUqLW-0RzFH0JmpiB",
+  "name": "SW-0935.mp4",
+  "bytes": 1843970,
+  "link": "https://drive.google.com/file/d/1K0wgMixXhSVMLanhUqLW-0RzFH0JmpiB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

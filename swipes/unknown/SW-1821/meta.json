@@ -1,0 +1,13 @@
+{
+ "id": "SW-1821",
+ "original_url": "https://dropbox.com/scl/fo/vuzvorykpsjkvxc4r7iqq/h?rlkey=xktbxfhjdnpg24mykx2y9zduo&dl=0",
+ "fetched_at": "2026-11-16T15:53:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.dropbox.com/scl/fo/vuzvorykpsjkvxc4r7iqq/h?rlkey=xktbxfhjdnpg24mykx2y9zduo&dl=0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "h",
+ "extractor": "Dropbox",
+ "webpage_url": "https://dropbox.com/scl/fo/vuzvorykpsjkvxc4r7iqq/h?rlkey=xktbxfhjdnpg24mykx2y9zduo&dl=0",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Dropbox folder/file not downloaded (login/ACL)"
+}

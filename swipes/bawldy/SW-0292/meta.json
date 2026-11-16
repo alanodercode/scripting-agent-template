@@ -1,0 +1,30 @@
+{
+ "id": "SW-0292",
+ "original_url": "https://youtube.com/watch?v=Rb25w4ZO1X0",
+ "fetched_at": "2026-11-16T15:48:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Rb25w4ZO1X0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "ZZ Top - La Grange (Instrumental)",
+ "uploader": "Justin Pettry",
+ "uploader_id": "@Jrpettry1983",
+ "channel": "Justin Pettry",
+ "duration": 233,
+ "upload_date": "20240518",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Rb25w4ZO1X0",
+ "view_count": 38203,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5792324,
+  "sha1": "afcc66fb0e89bdbf3e8dd9d32dfa9818c565001d"
+ },
+ "drive_file": {
+  "id": "1a2PpPDaRQbqHVGtj2PNCEmFZN7llcmjX",
+  "name": "SW-0292.mp4",
+  "bytes": 5792324,
+  "link": "https://drive.google.com/file/d/1a2PpPDaRQbqHVGtj2PNCEmFZN7llcmjX/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

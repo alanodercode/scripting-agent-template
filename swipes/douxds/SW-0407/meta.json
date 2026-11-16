@@ -1,0 +1,29 @@
+{
+ "id": "SW-0407",
+ "original_url": "https://instagram.com/p/DBiyIF8AiMk",
+ "fetched_at": "2026-11-16T15:48:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DBiyIF8AiMk",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by diewithoutregretss",
+ "uploader": "Jude Fredman | Coach & Founder",
+ "uploader_id": "50669660382",
+ "channel": "diewithoutregretss",
+ "upload_date": "20241025",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DBiyIF8AiMk",
+ "like_count": 60627,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1550208,
+  "sha1": "59532566ba79ff4b810c3b2b95349fb6c5f0dee1"
+ },
+ "drive_file": {
+  "id": "1DC-Wdd8PyU6CsbgioEfItdvedF7a_mbm",
+  "name": "SW-0407.mp4",
+  "bytes": 1550208,
+  "link": "https://drive.google.com/file/d/1DC-Wdd8PyU6CsbgioEfItdvedF7a_mbm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

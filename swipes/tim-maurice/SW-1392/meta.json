@@ -1,0 +1,31 @@
+{
+ "id": "SW-1392",
+ "original_url": "https://tiktok.com/@source_werbeartikel/video/7499068906737388822",
+ "fetched_at": "2026-11-16T15:52:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@source_werbeartikel/video/7499068906737388822",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Meine besten Werbeartikel für den Amerika Urlaub 🇺🇸🏖️  | Part 6 Was a...",
+ "uploader": "source_werbeartikel",
+ "uploader_id": "7439644722060117025",
+ "channel": "SOURCE Werbeartikel",
+ "duration": 28,
+ "upload_date": "20250430",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@source_werbeartikel/video/7499068906737388822",
+ "view_count": 1219,
+ "like_count": 52,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3957605,
+  "sha1": "2fc8bcdb85f72b5c658f8301470bee25662e117f"
+ },
+ "drive_file": {
+  "id": "1NLZr2Mz6HyufN15AbyE5Kxr5x3MoKjKY",
+  "name": "SW-1392.mp4",
+  "bytes": 3957605,
+  "link": "https://drive.google.com/file/d/1NLZr2Mz6HyufN15AbyE5Kxr5x3MoKjKY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

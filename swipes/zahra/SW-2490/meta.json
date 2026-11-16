@@ -1,0 +1,29 @@
+{
+ "id": "SW-2490",
+ "original_url": "https://instagram.com/p/DQUAPU1AIuX",
+ "fetched_at": "2026-11-16T15:55:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQUAPU1AIuX",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by harmlessharvest",
+ "uploader": "Harmless Harvest",
+ "uploader_id": "46817912",
+ "channel": "harmlessharvest",
+ "upload_date": "20251027",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQUAPU1AIuX",
+ "like_count": 746,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1866496,
+  "sha1": "2772ff4d35d9c475a24e37eebb68ed803067fa58"
+ },
+ "drive_file": {
+  "id": "1KN1w06hJCkcGCMo6DAjAcsQoqJjD9_B4",
+  "name": "SW-2490.mp4",
+  "bytes": 1866496,
+  "link": "https://drive.google.com/file/d/1KN1w06hJCkcGCMo6DAjAcsQoqJjD9_B4/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

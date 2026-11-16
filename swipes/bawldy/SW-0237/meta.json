@@ -1,0 +1,29 @@
+{
+ "id": "SW-0237",
+ "original_url": "https://instagram.com/reel/DanPUH7JjZf",
+ "fetched_at": "2026-11-16T15:47:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DanPUH7JjZf",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by samuraigockey",
+ "uploader": "SAMURAI GOCKEY🇯🇵naoto sohma",
+ "uploader_id": "38322665433",
+ "channel": "samuraigockey",
+ "upload_date": "20260710",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DanPUH7JjZf",
+ "like_count": 62516,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 16390147,
+  "sha1": "324ad4292b8fe7a69966f54e3ea9615829aa948a"
+ },
+ "drive_file": {
+  "id": "1euuoKjCv76aFv16pvwiUfiKnc2D3WEyT",
+  "name": "SW-0237.mp4",
+  "bytes": 16390147,
+  "link": "https://drive.google.com/file/d/1euuoKjCv76aFv16pvwiUfiKnc2D3WEyT/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

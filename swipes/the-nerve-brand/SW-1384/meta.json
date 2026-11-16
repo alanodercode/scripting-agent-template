@@ -1,0 +1,29 @@
+{
+ "id": "SW-1384",
+ "original_url": "https://facebook.com/Neuropathyblog/videos/1176948474166174?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/Neuropathyblog/videos/1176948474166174?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "My Relief From Neuropathy",
+ "uploader": "Hannah Specter",
+ "uploader_id": "100083092554161",
+ "duration": 298.831,
+ "upload_date": "20250606",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/Neuropathyblog/videos/1176948474166174?extid=CL-UNK-UNK-UNK-IOS_GK0T-GK1C&mibextid=wwXIfr",
+ "view_count": 1994237,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13245334,
+  "sha1": "e8a527ca9d1be01a16692f26097baf9ba3b34432"
+ },
+ "drive_file": {
+  "id": "1Eidal1h6Xx6PJ5TYOH8ZFanLdorpUexL",
+  "name": "SW-1384.mp4",
+  "bytes": 13245334,
+  "link": "https://drive.google.com/file/d/1Eidal1h6Xx6PJ5TYOH8ZFanLdorpUexL/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

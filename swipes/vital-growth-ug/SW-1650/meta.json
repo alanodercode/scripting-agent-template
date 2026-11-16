@@ -1,0 +1,31 @@
+{
+ "id": "SW-1650",
+ "original_url": "https://youtube.com/watch?v=XO77YuyMOek",
+ "fetched_at": "2026-11-16T15:52:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=XO77YuyMOek",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Up (2009) - \"Married Life\" Opening Scene",
+ "uploader": "Genesis Oasis",
+ "uploader_id": "@GenesisOasis",
+ "channel": "Genesis Oasis",
+ "duration": 262,
+ "upload_date": "20200701",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=XO77YuyMOek",
+ "view_count": 1667450,
+ "like_count": 24512,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 34406662,
+  "sha1": "d2753eeaae921115e1f87afa09e4c61b61d9bccf"
+ },
+ "drive_file": {
+  "id": "1zKLch7SvR-TzpevNJM-UxC-0TmhUPnrM",
+  "name": "SW-1650.mp4",
+  "bytes": 34406662,
+  "link": "https://drive.google.com/file/d/1zKLch7SvR-TzpevNJM-UxC-0TmhUPnrM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

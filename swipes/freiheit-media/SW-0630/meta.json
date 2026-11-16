@@ -1,0 +1,31 @@
+{
+ "id": "SW-0630",
+ "original_url": "https://youtube.com/watch?v=4Rpi1ZMKy74",
+ "fetched_at": "2026-11-16T15:49:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=4Rpi1ZMKy74",
+ "content_type": "text/html; charset=utf-8",
+ "title": "IKEA Open it. Live it ! (Veo3 AI spec ad)",
+ "uploader": "Eric jung",
+ "uploader_id": "@ericjung1001",
+ "channel": "Eric jung",
+ "duration": 12,
+ "upload_date": "20250622",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=4Rpi1ZMKy74",
+ "view_count": 58090,
+ "like_count": 398,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 482482,
+  "sha1": "68c55484179cd733cecf8b790fcf8a9c283c7c26"
+ },
+ "drive_file": {
+  "id": "1nvJDiGmEiyIlAtShvJ7RigapucihOY_3",
+  "name": "SW-0630.mp4",
+  "bytes": 482482,
+  "link": "https://drive.google.com/file/d/1nvJDiGmEiyIlAtShvJ7RigapucihOY_3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

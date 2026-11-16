@@ -1,0 +1,29 @@
+{
+ "id": "SW-0027",
+ "original_url": "https://instagram.com/reel/DEU1LbwxhF0",
+ "fetched_at": "2026-11-16T15:47:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DEU1LbwxhF0",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by solarity.studio",
+ "uploader": "Seb 👋",
+ "uploader_id": "62804501366",
+ "channel": "solarity.studio",
+ "upload_date": "20250102",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DEU1LbwxhF0",
+ "like_count": 47562,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1106777,
+  "sha1": "8d59a67ed74fdb8f7b845e20860a5382a877591a"
+ },
+ "drive_file": {
+  "id": "1T4RJuxrJnXyPEAWJgQ_NO2gdHeecRb4B",
+  "name": "SW-0027.mp4",
+  "bytes": 1106777,
+  "link": "https://drive.google.com/file/d/1T4RJuxrJnXyPEAWJgQ_NO2gdHeecRb4B/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

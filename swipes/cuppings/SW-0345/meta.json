@@ -1,0 +1,31 @@
+{
+ "id": "SW-0345",
+ "original_url": "https://tiktok.com/@malietherapeuticmispa/video/7522304588804853023",
+ "fetched_at": "2026-11-16T15:48:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@malietherapeuticmispa/video/7522304588804853023",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The stretch is top five one of my favorite techniques I have In my to...",
+ "uploader": "malietherapeuticmispa",
+ "uploader_id": "7342953384133297182",
+ "channel": "Rach | LMT + Esthetician",
+ "duration": 61,
+ "upload_date": "20250702",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@malietherapeuticmispa/video/7522304588804853023",
+ "view_count": 18800000,
+ "like_count": 972900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3800037,
+  "sha1": "be22f68e6fdd207f3f930adfc573497a80ab6e46"
+ },
+ "drive_file": {
+  "id": "1r6kVPYPYShxlzWKtNxosiymwnDKdXU3A",
+  "name": "SW-0345.mp4",
+  "bytes": 3800037,
+  "link": "https://drive.google.com/file/d/1r6kVPYPYShxlzWKtNxosiymwnDKdXU3A/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

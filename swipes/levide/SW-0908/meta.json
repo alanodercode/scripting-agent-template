@@ -1,0 +1,11 @@
+{
+ "id": "SW-0908",
+ "original_url": "https://instagram.com/reel/DbDESQ1xMgS",
+ "fetched_at": "2026-11-16T15:50:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbDESQ1xMgS",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [Instagram] DbDESQ1xMgS: This content isn't available to everyone: It can't be seen by certain audiences.",
+ "library_status": "LOGIN_WALL",
+ "library_note": "Instagram audience-restricted (\"This content isn't available to everyone\"); not confirmed deleted"
+}

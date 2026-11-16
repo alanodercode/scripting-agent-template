@@ -1,0 +1,29 @@
+{
+ "id": "SW-0341",
+ "original_url": "https://instagram.com/reel/DI2MYEMi5gE",
+ "fetched_at": "2026-11-16T15:48:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DI2MYEMi5gE",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by hellopersonality",
+ "uploader": "Personality",
+ "uploader_id": "7175909700",
+ "channel": "hellopersonality",
+ "upload_date": "20250424",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DI2MYEMi5gE",
+ "like_count": 12773,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1133611,
+  "sha1": "5b1f1d6028b3ec8ea2d4bc819f64a2750a9d90e6"
+ },
+ "drive_file": {
+  "id": "1H1efnCOKNqG-prXlvRQEgY-_ddMCuA3C",
+  "name": "SW-0341.mp4",
+  "bytes": 1133611,
+  "link": "https://drive.google.com/file/d/1H1efnCOKNqG-prXlvRQEgY-_ddMCuA3C/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

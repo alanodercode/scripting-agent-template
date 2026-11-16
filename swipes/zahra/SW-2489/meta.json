@@ -1,0 +1,29 @@
+{
+ "id": "SW-2489",
+ "original_url": "https://instagram.com/p/DQTOsZegEsd",
+ "fetched_at": "2026-11-16T15:55:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQTOsZegEsd",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by petamurgatroyd",
+ "uploader": "Peta Murgatroyd",
+ "uploader_id": "17339813",
+ "channel": "petamurgatroyd",
+ "upload_date": "20251027",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQTOsZegEsd",
+ "like_count": 4887,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1238021,
+  "sha1": "28eb230edf18dafb802ab1aa5fefd2ec0354db84"
+ },
+ "drive_file": {
+  "id": "1kKTht9fFMW70F5aXeDOF0a8GvnPlRcMa",
+  "name": "SW-2489.mp4",
+  "bytes": 1238021,
+  "link": "https://drive.google.com/file/d/1kKTht9fFMW70F5aXeDOF0a8GvnPlRcMa/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

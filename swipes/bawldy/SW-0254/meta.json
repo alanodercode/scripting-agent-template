@@ -1,0 +1,31 @@
+{
+ "id": "SW-0254",
+ "original_url": "https://tiktok.com/@mrtangsjca/video/7426177111347514654",
+ "fetched_at": "2026-11-16T15:47:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@mrtangsjca/video/7426177111347514654",
+ "content_type": "text/html; charset=utf-8",
+ "title": "BALDYYYYYY #bald #teacher #teachersoftiktok ",
+ "uploader": "mrtang32",
+ "uploader_id": "6782281337594364934",
+ "channel": "mrtang32",
+ "duration": 13,
+ "upload_date": "20241016",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@mrtangsjca/video/7426177111347514654",
+ "view_count": 5200000,
+ "like_count": 622500,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3582275,
+  "sha1": "09e40e32e2123c6a4cf5c7d0d22fb19ce426bee8"
+ },
+ "drive_file": {
+  "id": "1gs7sWi725AKKOnNi_uMX3C0wzNARe3zw",
+  "name": "SW-0254.mp4",
+  "bytes": 3582275,
+  "link": "https://drive.google.com/file/d/1gs7sWi725AKKOnNi_uMX3C0wzNARe3zw/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-2594",
+ "original_url": "https://tiktok.com/@jennlashley_/video/7245000175939308843",
+ "fetched_at": "2026-11-16T15:56:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@jennlashley_/video/7245000175939308843",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Ready to Fix Your Posture?👀 Join the Posture Alignment Academy to lea...",
+ "uploader": "jennlashley_",
+ "uploader_id": "6765683454283547653",
+ "channel": "Jenn | Posture & Fitness Coach",
+ "duration": 90,
+ "upload_date": "20230615",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@jennlashley_/video/7245000175939308843",
+ "view_count": 697500,
+ "like_count": 29800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7746571,
+  "sha1": "d2b1fb1590e947437e6d71ebb95da8da6107e74f"
+ },
+ "drive_file": {
+  "id": "1VIl4d6CvUoJr3Ra0bL2ivOLnWi_PwMXg",
+  "name": "SW-2594.mp4",
+  "bytes": 7746571,
+  "link": "https://drive.google.com/file/d/1VIl4d6CvUoJr3Ra0bL2ivOLnWi_PwMXg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

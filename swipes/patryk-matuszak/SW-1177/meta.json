@@ -1,0 +1,31 @@
+{
+ "id": "SW-1177",
+ "original_url": "https://tiktok.com/@sports_central___/video/7263358317861408042",
+ "fetched_at": "2026-11-16T15:51:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@sports_central___/video/7263358317861408042",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#nba #funny #diamondtester #fake #ring #basketball ",
+ "uploader": "sports_central___",
+ "uploader_id": "7259933051081196586",
+ "channel": "Daily Sports Content!",
+ "duration": 24,
+ "upload_date": "20230804",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@sports_central___/video/7263358317861408042",
+ "view_count": 1500000,
+ "like_count": 64600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2359455,
+  "sha1": "19597ebadb59c60c6a656d54a30ad03227491554"
+ },
+ "drive_file": {
+  "id": "14__pxVtUc6X5iXXZXQcxPVnv7WVf6LOV",
+  "name": "SW-1177.mp4",
+  "bytes": 2359455,
+  "link": "https://drive.google.com/file/d/14__pxVtUc6X5iXXZXQcxPVnv7WVf6LOV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

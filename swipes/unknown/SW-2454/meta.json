@@ -1,0 +1,20 @@
+{
+ "id": "SW-2454",
+ "original_url": "https://youtube.com/watch?v=f7V1AIQ9hEk",
+ "fetched_at": "2026-11-16T15:55:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=f7V1AIQ9hEk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "ich glaube, ich habe lernen mit AI geknackt (hier sind meine prompts)",
+ "uploader": "Alan",
+ "uploader_id": "@alandenkt",
+ "channel": "Alan",
+ "duration": 941,
+ "upload_date": "20260311",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=f7V1AIQ9hEk",
+ "view_count": 28,
+ "like_count": 2,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] f7V1AIQ9hEk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

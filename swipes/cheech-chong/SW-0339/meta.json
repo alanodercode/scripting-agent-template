@@ -1,0 +1,31 @@
+{
+ "id": "SW-0339",
+ "original_url": "https://tiktok.com/@abbybaffoe/video/7387425165300305182",
+ "fetched_at": "2026-11-16T15:48:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@abbybaffoe/video/7387425165300305182",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The flight gummies are flight gummying a little too hard 😅",
+ "uploader": "abbybaffoe",
+ "uploader_id": "6808287613826319366",
+ "channel": "Abby Baffoe",
+ "duration": 8,
+ "upload_date": "20240703",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@abbybaffoe/video/7387425165300305182",
+ "view_count": 1900000,
+ "like_count": 252000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1513719,
+  "sha1": "973e9e849e06d250fa02570dc6bb7cbc2cdddb5d"
+ },
+ "drive_file": {
+  "id": "1A-dMUojyVAbViSZhPL8P5dgTOX83Pjlh",
+  "name": "SW-0339.mp4",
+  "bytes": 1513719,
+  "link": "https://drive.google.com/file/d/1A-dMUojyVAbViSZhPL8P5dgTOX83Pjlh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

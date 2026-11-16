@@ -1,0 +1,29 @@
+{
+ "id": "SW-1200",
+ "original_url": "https://instagram.com/reel/DYSZ_THzHTi",
+ "fetched_at": "2026-11-16T15:51:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYSZ_THzHTi",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by kitchenkillalisa",
+ "uploader": "Lisa Arce",
+ "uploader_id": "67981914977",
+ "channel": "kitchenkillalisa",
+ "upload_date": "20260513",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYSZ_THzHTi",
+ "like_count": 150768,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3816486,
+  "sha1": "171e22cf4571e3a6c0d9def4300f58fa61c0a564"
+ },
+ "drive_file": {
+  "id": "1OVEHkTptIpNtpad6cr_eEbS4VgmvSiYY",
+  "name": "SW-1200.mp4",
+  "bytes": 3816486,
+  "link": "https://drive.google.com/file/d/1OVEHkTptIpNtpad6cr_eEbS4VgmvSiYY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

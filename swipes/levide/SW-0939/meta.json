@@ -1,0 +1,31 @@
+{
+ "id": "SW-0939",
+ "original_url": "https://tiktok.com/@splashofgoodness/video/7386638740497665285",
+ "fetched_at": "2026-11-16T15:50:43+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@splashofgoodness/video/7386638740497665285",
+ "content_type": "text/html; charset=utf-8",
+ "title": "GINGER SHOTS 5 ways! If you juice ginger and lemon, you made yourself...",
+ "uploader": "splashofgoodness",
+ "uploader_id": "6884019203025241094",
+ "channel": "splashofgoodness",
+ "duration": 22,
+ "upload_date": "20240701",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@splashofgoodness/video/7386638740497665285",
+ "view_count": 1900000,
+ "like_count": 24900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2765976,
+  "sha1": "3c9f9ec265a3f9e2c51c65010fa0d99c175ecade"
+ },
+ "drive_file": {
+  "id": "17BFxZCQo4ivgWV2pAfb7UW4EZySF0eni",
+  "name": "SW-0939.mp4",
+  "bytes": 2765976,
+  "link": "https://drive.google.com/file/d/17BFxZCQo4ivgWV2pAfb7UW4EZySF0eni/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

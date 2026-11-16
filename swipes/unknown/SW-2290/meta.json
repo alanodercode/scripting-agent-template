@@ -1,0 +1,20 @@
+{
+ "id": "SW-2290",
+ "original_url": "https://youtube.com/watch?v=ipf7ifVSeDU",
+ "fetched_at": "2026-11-16T15:54:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=ipf7ifVSeDU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Relaxing Meadow with Ambient Nature Sounds, Wildflowers, and Mountain View - 8 Hours",
+ "uploader": "Calmed By Nature",
+ "uploader_id": "@CalmedByNature",
+ "channel": "Calmed By Nature",
+ "duration": 29008,
+ "upload_date": "20200517",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ipf7ifVSeDU",
+ "view_count": 6689357,
+ "like_count": 62135,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ipf7ifVSeDU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

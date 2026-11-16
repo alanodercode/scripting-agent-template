@@ -1,0 +1,20 @@
+{
+ "id": "SW-2325",
+ "original_url": "https://youtube.com/watch?v=2f7ZkImNHFo",
+ "fetched_at": "2026-11-16T15:54:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=2f7ZkImNHFo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Never hit Claudes Usage Limit Again",
+ "uploader": "Dubibubi",
+ "uploader_id": "@Dubibubiii",
+ "channel": "Dubibubi",
+ "duration": 524,
+ "upload_date": "20260415",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=2f7ZkImNHFo",
+ "view_count": 1001520,
+ "like_count": 31247,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 2f7ZkImNHFo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

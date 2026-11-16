@@ -1,0 +1,31 @@
+{
+ "id": "SW-0001",
+ "original_url": "https://tiktok.com/t/ZTMedP4gb",
+ "fetched_at": "2026-11-16T15:47:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@/video/7551073166714522911?_r=1&_d=secCgYIASAHKAESPgo83hGxZ1WFViGpftv%2Fp0SSpruMqJ2GUtrCbKxl2f4uli8lVD%2BfYYmtRzljQlk4bpbFeaXFIXCeHkxzuzkKGgA%3D&u_code=ef4d7fh6g22ea0&share_item_id=7551073166714522911&timestamp=1758221709&utm_campaign=client_share&utm_source=short_fallback&share_app_id=1233",
+ "content_type": "text/html; charset=utf-8",
+ "title": "@Val can’t fight us all 😮‍💨  #dwts #jennajohnson ",
+ "uploader": "itsanxhela",
+ "uploader_id": "6806001177533760517",
+ "channel": "itsanxhela",
+ "duration": 8,
+ "upload_date": "20250917",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@/video/7551073166714522911?_r=1&_d=secCgYIASAHKAESPgo83MZ3kk2P42ScDlW1C2mZq3XWaYyXsKYQGtksvdwpNGCO3DHVnYqU38ky2%2F0ziJKrwKqd9IVRjH1tNHdZGgA%3D&u_code=ef4d7fh6g22ea0&share_item_id=7551073166714522911&timestamp=1758221709&utm_campaign=client_share&utm_source=short_fallback&share_app_id=1233",
+ "view_count": 6100000,
+ "like_count": 234800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1122291,
+  "sha1": "207e1a9bb0cfe98da1103a6c780eb19d668016c1"
+ },
+ "drive_file": {
+  "id": "1-omTajBo0Z_f6rS2ws3mRifnDmzuHY-p",
+  "name": "SW-0001.mp4",
+  "bytes": 1122291,
+  "link": "https://drive.google.com/file/d/1-omTajBo0Z_f6rS2ws3mRifnDmzuHY-p/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

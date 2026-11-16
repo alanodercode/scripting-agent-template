@@ -1,0 +1,32 @@
+{
+ "id": "SW-2315",
+ "original_url": "https://youtube.com/watch?v=FTNDsLuo8o0",
+ "fetched_at": "2026-11-16T15:54:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=FTNDsLuo8o0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Check Your Balls",
+ "uploader": "Hamza",
+ "uploader_id": "@Hamza97",
+ "channel": "Hamza",
+ "duration": 1434,
+ "upload_date": "20250914",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=FTNDsLuo8o0",
+ "view_count": 87941,
+ "like_count": 3665,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 106255481,
+  "sha1": "8a72a0688e04109bf458efeba52770f921cd73b6"
+ },
+ "drive_file": {
+  "id": "1qe2lDDZ5oHd1ITYky6by8InEFdgtexpu",
+  "name": "SW-2315.mp4",
+  "bytes": 94867327,
+  "link": "https://drive.google.com/file/d/1qe2lDDZ5oHd1ITYky6by8InEFdgtexpu/view",
+  "note": "H.264 re-encode of local original (original >100MB upload limit)"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive (H.264 re-encode: original >100MB upload limit)"
+}

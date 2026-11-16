@@ -1,0 +1,31 @@
+{
+ "id": "SW-0077",
+ "original_url": "https://tiktok.com/@adoseofwellness/video/7597949779921980703",
+ "fetched_at": "2026-11-16T15:47:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@adoseofwellness/video/7597949779921980703",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Your body burns through magnesium when you’re stressed. Low magnesium...",
+ "uploader": "adoseofwellness",
+ "uploader_id": "7146065312429081646",
+ "channel": "Riva | PharmD 🌱",
+ "duration": 122,
+ "upload_date": "20260121",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@adoseofwellness/video/7597949779921980703",
+ "view_count": 9600000,
+ "like_count": 73800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 10332689,
+  "sha1": "723364dd5ec11a8f4322a13ea8c4603a4383dbf4"
+ },
+ "drive_file": {
+  "id": "1Z5jfGiC9_25PXKv8ruRMCzlwYYSyCYHU",
+  "name": "SW-0077.mp4",
+  "bytes": 10332689,
+  "link": "https://drive.google.com/file/d/1Z5jfGiC9_25PXKv8ruRMCzlwYYSyCYHU/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

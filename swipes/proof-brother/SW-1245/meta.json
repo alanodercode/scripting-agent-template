@@ -1,0 +1,31 @@
+{
+ "id": "SW-1245",
+ "original_url": "https://youtube.com/shorts/W9d4R9pFR3o",
+ "fetched_at": "2026-11-16T15:51:50+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/W9d4R9pFR3o",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How a bong works #science #bong #420",
+ "uploader": "Stoner scientist",
+ "uploader_id": "@stoner-science",
+ "channel": "Stoner scientist",
+ "duration": 24,
+ "upload_date": "20230329",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=W9d4R9pFR3o",
+ "view_count": 2645594,
+ "like_count": 85369,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 552886,
+  "sha1": "64a5cb3287a450bf363ef3b475268fb9138e8fda"
+ },
+ "drive_file": {
+  "id": "1Z_vSt4vbzSpMC5bdKasymOP5TAO16cCB",
+  "name": "SW-1245.mp4",
+  "bytes": 552886,
+  "link": "https://drive.google.com/file/d/1Z_vSt4vbzSpMC5bdKasymOP5TAO16cCB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

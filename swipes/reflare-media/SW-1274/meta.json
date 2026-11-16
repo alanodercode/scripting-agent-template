@@ -1,0 +1,29 @@
+{
+ "id": "SW-1274",
+ "original_url": "https://instagram.com/reel/DTDnR7ejBUq",
+ "fetched_at": "2026-11-16T15:51:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DTDnR7ejBUq",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by louisbakerstroud",
+ "uploader": "Louis Baker-Stroud | Online PT",
+ "uploader_id": "21993339847",
+ "channel": "louisbakerstroud",
+ "upload_date": "20260103",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DTDnR7ejBUq",
+ "like_count": 101874,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9037115,
+  "sha1": "90fcf3c3af1e6ac5b785eccb6150af77d915b291"
+ },
+ "drive_file": {
+  "id": "1H3Vr1eetSEbG7ZPz7k8_AaLCY3uFJK4I",
+  "name": "SW-1274.mp4",
+  "bytes": 9037115,
+  "link": "https://drive.google.com/file/d/1H3Vr1eetSEbG7ZPz7k8_AaLCY3uFJK4I/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

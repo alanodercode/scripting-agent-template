@@ -1,0 +1,31 @@
+{
+ "id": "SW-1748",
+ "original_url": "https://youtube.com/watch?v=FwPX3PV9vGo",
+ "fetched_at": "2026-11-16T15:53:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=FwPX3PV9vGo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Joe Rogan and Miley Cyrus Meme",
+ "uploader": "RoMemz",
+ "uploader_id": "@romemz4764",
+ "channel": "RoMemz",
+ "duration": 9,
+ "upload_date": "20210926",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=FwPX3PV9vGo",
+ "view_count": 5376618,
+ "like_count": 166917,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 863983,
+  "sha1": "aba5eff2c5b7517617a8f4f0a55cf57394565cdd"
+ },
+ "drive_file": {
+  "id": "1X4XjBjyI0wQoSGpzpez5fMIGw7kbB-if",
+  "name": "SW-1748.mp4",
+  "bytes": 863983,
+  "link": "https://drive.google.com/file/d/1X4XjBjyI0wQoSGpzpez5fMIGw7kbB-if/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

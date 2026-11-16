@@ -1,0 +1,29 @@
+{
+ "id": "SW-0792",
+ "original_url": "https://instagram.com/p/DNbgkWmApYe",
+ "fetched_at": "2026-11-16T15:50:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DNbgkWmApYe",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by dr.kegelformenshealth3041",
+ "uploader": "Dr. Kegel: For Men’s Health &",
+ "uploader_id": "64062626921",
+ "channel": "dr.kegelformenshealth3041",
+ "upload_date": "20250816",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DNbgkWmApYe",
+ "like_count": 161,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3765759,
+  "sha1": "6c806eeb0766502e6a5f40c70e801f6e9f18bc31"
+ },
+ "drive_file": {
+  "id": "1b-_ag-1aBH3Tbf8IhiNj7MaPnwLaLW6d",
+  "name": "SW-0792.mp4",
+  "bytes": 3765759,
+  "link": "https://drive.google.com/file/d/1b-_ag-1aBH3Tbf8IhiNj7MaPnwLaLW6d/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

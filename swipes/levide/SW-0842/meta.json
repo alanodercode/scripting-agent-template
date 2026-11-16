@@ -1,0 +1,31 @@
+{
+ "id": "SW-0842",
+ "original_url": "https://youtube.com/shorts/NTiY3Toq_Kw",
+ "fetched_at": "2026-11-16T15:50:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/NTiY3Toq_Kw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "ASMR🌈 SOUND EFFECTS  FORK SCRATCHING A Plate #shorts #asmr #trending #viral #sounds",
+ "uploader": "Simply lng ako vlog",
+ "uploader_id": "@simplylngakovlog222",
+ "channel": "Simply lng ako vlog",
+ "duration": 14,
+ "upload_date": "20221025",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=NTiY3Toq_Kw",
+ "view_count": 226788,
+ "like_count": 1885,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 384113,
+  "sha1": "4113e75143d61d46fb1d83c893923295d560ffb4"
+ },
+ "drive_file": {
+  "id": "1D_xNLn-T3BQ3aKxm9-iyIZwhMg9E0672",
+  "name": "SW-0842.mp4",
+  "bytes": 384113,
+  "link": "https://drive.google.com/file/d/1D_xNLn-T3BQ3aKxm9-iyIZwhMg9E0672/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

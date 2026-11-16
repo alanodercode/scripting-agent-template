@@ -1,0 +1,31 @@
+{
+ "id": "SW-0957",
+ "original_url": "https://youtube.com/shorts/yZBJG6shknY",
+ "fetched_at": "2026-11-16T15:50:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/yZBJG6shknY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Fluid in the Knee",
+ "uploader": "Matthew Harb, M.D",
+ "uploader_id": "@MatthewHarbMD",
+ "channel": "Matthew Harb, M.D",
+ "duration": 13,
+ "upload_date": "20220421",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=yZBJG6shknY",
+ "view_count": 773100,
+ "like_count": 5545,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 380656,
+  "sha1": "ac72faf57b7fb0eebb0ede483512fe783204bd2e"
+ },
+ "drive_file": {
+  "id": "1NoUGr5NA0t5A15jtbeYc_SpSqbWaQ4N1",
+  "name": "SW-0957.mp4",
+  "bytes": 380656,
+  "link": "https://drive.google.com/file/d/1NoUGr5NA0t5A15jtbeYc_SpSqbWaQ4N1/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

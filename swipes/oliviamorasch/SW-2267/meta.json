@@ -1,0 +1,29 @@
+{
+ "id": "SW-2267",
+ "original_url": "https://instagram.com/reel/DVAsbDpDo3H",
+ "fetched_at": "2026-11-16T15:54:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DVAsbDpDo3H",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by magbo.ttle",
+ "uploader": "MagBottle",
+ "uploader_id": "79827455822",
+ "channel": "magbo.ttle",
+ "upload_date": "20260221",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DVAsbDpDo3H",
+ "like_count": 38786,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2270034,
+  "sha1": "0c743bb43e79111be263f2282556d546caed1ff2"
+ },
+ "drive_file": {
+  "id": "1sVWJ8t4WIx-t5cs_rAZk0NaVhHxzeLqD",
+  "name": "SW-2267.mp4",
+  "bytes": 2270034,
+  "link": "https://drive.google.com/file/d/1sVWJ8t4WIx-t5cs_rAZk0NaVhHxzeLqD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

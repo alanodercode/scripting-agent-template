@@ -1,0 +1,29 @@
+{
+ "id": "SW-0787",
+ "original_url": "https://instagram.com/p/DGN14JngQCb",
+ "fetched_at": "2026-11-16T15:50:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DGN14JngQCb",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by larineco_",
+ "uploader": "",
+ "uploader_id": "70442905401",
+ "channel": "larineco_",
+ "upload_date": "20250218",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DGN14JngQCb",
+ "like_count": 8475,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1522606,
+  "sha1": "b158508fc4f30eb780342ffeba3b95a216a38cc6"
+ },
+ "drive_file": {
+  "id": "1YqdXBw6R-iKNq7wEYayjggj10NdOd_JP",
+  "name": "SW-0787.mp4",
+  "bytes": 1522606,
+  "link": "https://drive.google.com/file/d/1YqdXBw6R-iKNq7wEYayjggj10NdOd_JP/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

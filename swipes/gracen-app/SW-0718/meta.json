@@ -1,0 +1,29 @@
+{
+ "id": "SW-0718",
+ "original_url": "https://instagram.com/p/DTEVDsAiffk",
+ "fetched_at": "2026-11-16T15:49:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DTEVDsAiffk",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by mariacamilaherreraa",
+ "uploader": "maria herrera",
+ "uploader_id": "68775756633",
+ "channel": "mariacamilaherreraa",
+ "upload_date": "20260103",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DTEVDsAiffk",
+ "like_count": 166115,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 15645440,
+  "sha1": "7c7a481c53158ed6502ec1ab435328f1cf859180"
+ },
+ "drive_file": {
+  "id": "1AmDTqQtLx8bmqAh9ZJDjdElaPSbaP-t0",
+  "name": "SW-0718.mp4",
+  "bytes": 15645440,
+  "link": "https://drive.google.com/file/d/1AmDTqQtLx8bmqAh9ZJDjdElaPSbaP-t0/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

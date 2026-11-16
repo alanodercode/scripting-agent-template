@@ -1,0 +1,29 @@
+{
+ "id": "SW-0505",
+ "original_url": "https://facebook.com/elevatediscoveria/videos/1287310185220982",
+ "fetched_at": "2026-11-16T15:49:13+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/elevatediscoveria/videos/1287310185220982",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Christmas Sale 🎄50% OFF",
+ "uploader": "ElevateDiscoveria",
+ "uploader_id": "100095262235501",
+ "duration": 66.369,
+ "upload_date": "20231207",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/elevatediscoveria/videos/1287310185220982",
+ "view_count": 2407,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2167585,
+  "sha1": "2144d33439ad23661bc6c3748a168099eb490d41"
+ },
+ "drive_file": {
+  "id": "10zvXbaNo7tqaEXGmV1Q03kB4CZHi2zkR",
+  "name": "SW-0505.mp4",
+  "bytes": 2167585,
+  "link": "https://drive.google.com/file/d/10zvXbaNo7tqaEXGmV1Q03kB4CZHi2zkR/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0234",
+ "original_url": "https://instagram.com/reel/DYK06N4PDBg",
+ "fetched_at": "2026-11-16T15:47:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DYK06N4PDBg",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by trueshortking",
+ "uploader": "Sam Hunter | NATURAL BODYBUILDER | FUTURE IFBB PRO",
+ "uploader_id": "22095379450",
+ "channel": "trueshortking",
+ "upload_date": "20260510",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DYK06N4PDBg",
+ "like_count": 41885,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 847372,
+  "sha1": "32e61a87c9b19bd9c25312fab27285d1a1b570d6"
+ },
+ "drive_file": {
+  "id": "1OGfJ7ZcRQC31TGzPUSuiJKxUU8sLxN9-",
+  "name": "SW-0234.mp4",
+  "bytes": 847372,
+  "link": "https://drive.google.com/file/d/1OGfJ7ZcRQC31TGzPUSuiJKxUU8sLxN9-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

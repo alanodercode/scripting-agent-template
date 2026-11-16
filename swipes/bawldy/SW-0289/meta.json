@@ -1,0 +1,11 @@
+{
+ "id": "SW-0289",
+ "original_url": "https://youtube.com/watch?v=PXkao90BXrU",
+ "fetched_at": "2026-11-16T15:48:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=PXkao90BXrU",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] PXkao90BXrU: Video unavailable",
+ "library_status": "DEAD",
+ "library_note": "ERROR: [youtube] PXkao90BXrU: This video is not available"
+}

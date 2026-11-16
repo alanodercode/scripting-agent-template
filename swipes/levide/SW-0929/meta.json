@@ -1,0 +1,31 @@
+{
+ "id": "SW-0929",
+ "original_url": "https://tiktok.com/@mytrendyvault/video/7566486501853252895",
+ "fetched_at": "2026-11-16T15:50:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@mytrendyvault/video/7566486501853252895",
+ "content_type": "text/html; charset=utf-8",
+ "title": "This knee massager has brought so much joy into his life these past f...",
+ "uploader": "sebby.tv",
+ "uploader_id": "7249028062938186798",
+ "channel": "Sebastian",
+ "duration": 12,
+ "upload_date": "20251029",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@mytrendyvault/video/7566486501853252895",
+ "view_count": 4200000,
+ "like_count": 50100,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3048166,
+  "sha1": "829ab6cc16e1fa37906e8a962f69946d8aeb98c7"
+ },
+ "drive_file": {
+  "id": "1-0WoG2Ze3M4ugCYIlRKpqF57jk7qcPXv",
+  "name": "SW-0929.mp4",
+  "bytes": 3048166,
+  "link": "https://drive.google.com/file/d/1-0WoG2Ze3M4ugCYIlRKpqF57jk7qcPXv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

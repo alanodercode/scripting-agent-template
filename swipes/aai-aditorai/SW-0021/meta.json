@@ -1,0 +1,29 @@
+{
+ "id": "SW-0021",
+ "original_url": "https://instagram.com/reel/DDsyampvZcM",
+ "fetched_at": "2026-11-16T15:47:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DDsyampvZcM",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by heysirio",
+ "uploader": "Sirio Berati",
+ "uploader_id": "66358111114",
+ "channel": "heysirio",
+ "upload_date": "20241218",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DDsyampvZcM",
+ "like_count": 7611,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2146608,
+  "sha1": "531e95939e45ec97edb9be5a4779bc815850827a"
+ },
+ "drive_file": {
+  "id": "1WMybjdhin_F5OrntVmj4xCsErSMjcS55",
+  "name": "SW-0021.mp4",
+  "bytes": 2146608,
+  "link": "https://drive.google.com/file/d/1WMybjdhin_F5OrntVmj4xCsErSMjcS55/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

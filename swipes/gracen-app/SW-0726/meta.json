@@ -1,0 +1,29 @@
+{
+ "id": "SW-0726",
+ "original_url": "https://instagram.com/reel/DT--GpoiUk2",
+ "fetched_at": "2026-11-16T15:50:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DT--GpoiUk2",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by dripking",
+ "uploader": "Caleb Hammett | Christian fitness coach",
+ "uploader_id": "6793984318",
+ "channel": "dripking",
+ "upload_date": "20260126",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DT--GpoiUk2",
+ "like_count": 6062,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 17139492,
+  "sha1": "c073717b5aa38d2aa8ca07e0007d0eecba25b070"
+ },
+ "drive_file": {
+  "id": "1TnbuhfCTxygc7_bIf7njbElPf1XIbXc1",
+  "name": "SW-0726.mp4",
+  "bytes": 17139492,
+  "link": "https://drive.google.com/file/d/1TnbuhfCTxygc7_bIf7njbElPf1XIbXc1/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

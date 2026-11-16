@@ -1,0 +1,31 @@
+{
+ "id": "SW-0367",
+ "original_url": "https://tiktok.com/@niki.ugc/video/7608374997777698061",
+ "fetched_at": "2026-11-16T15:48:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@niki.ugc/video/7608374997777698061",
+ "content_type": "text/html; charset=utf-8",
+ "title": "100K UGC PORTFOLIO | #femaleugccreator #ugcexample #contentcreator #u...",
+ "uploader": "niki.ugc",
+ "uploader_id": "7359626260613923882",
+ "channel": "NIKI ZAMORA ♠️",
+ "duration": 58,
+ "upload_date": "20260219",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@niki.ugc/video/7608374997777698061",
+ "view_count": 249400,
+ "like_count": 29200,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4557487,
+  "sha1": "68fd0461a93a1175a1c0a31f4170c310c0832115"
+ },
+ "drive_file": {
+  "id": "1FDCHVgFVud98jRlXK6rhg4CjdcizBF89",
+  "name": "SW-0367.mp4",
+  "bytes": 4557487,
+  "link": "https://drive.google.com/file/d/1FDCHVgFVud98jRlXK6rhg4CjdcizBF89/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

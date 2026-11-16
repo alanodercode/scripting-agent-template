@@ -1,0 +1,31 @@
+{
+ "id": "SW-1586",
+ "original_url": "https://youtube.com/watch?v=vVOv1kuMpC4",
+ "fetched_at": "2026-11-16T15:52:46+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=vVOv1kuMpC4",
+ "content_type": "text/html; charset=utf-8",
+ "title": "tagesschau in Einfacher Sprache 19:00 Uhr, 22.05.2026",
+ "uploader": "tagesschau",
+ "uploader_id": "@tagesschau",
+ "channel": "tagesschau",
+ "duration": 469,
+ "upload_date": "20260522",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=vVOv1kuMpC4",
+ "view_count": 17805,
+ "like_count": 364,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 28999069,
+  "sha1": "f90f61cdbf54f9cf679a0c054dc28c8ff03db343"
+ },
+ "drive_file": {
+  "id": "1w7IJ0MhNLYSqNZ1Mp3TZmz63STr07Hyh",
+  "name": "SW-1586.mp4",
+  "bytes": 28999069,
+  "link": "https://drive.google.com/file/d/1w7IJ0MhNLYSqNZ1Mp3TZmz63STr07Hyh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

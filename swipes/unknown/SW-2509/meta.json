@@ -1,0 +1,10 @@
+{
+ "id": "SW-2509",
+ "original_url": "slack-file://f07a939rsnr",
+ "fetched_at": "2026-11-16T15:55:39+09:00",
+ "http_status": null,
+ "final_url": null,
+ "content_type": null,
+ "library_status": "LOGIN_WALL",
+ "library_note": "Slack file not downloaded (ACL/file_not_found risk; no workaround)"
+}

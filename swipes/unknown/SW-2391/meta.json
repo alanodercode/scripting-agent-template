@@ -1,0 +1,20 @@
+{
+ "id": "SW-2391",
+ "original_url": "https://youtube.com/watch?v=6Gp6GNKM3K8",
+ "fetched_at": "2026-11-16T15:55:12+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=6Gp6GNKM3K8",
+ "content_type": "text/html; charset=utf-8",
+ "title": "How to Make 10x More Ads 100% Using Nanobanana AI",
+ "uploader": "Sam Piliero",
+ "uploader_id": "@SamPiliero",
+ "channel": "Sam Piliero",
+ "duration": 615,
+ "upload_date": "20251004",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=6Gp6GNKM3K8",
+ "view_count": 54167,
+ "like_count": 1913,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 6Gp6GNKM3K8: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

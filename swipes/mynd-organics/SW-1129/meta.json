@@ -1,0 +1,29 @@
+{
+ "id": "SW-1129",
+ "original_url": "https://instagram.com/reel/DWopqjLDja7",
+ "fetched_at": "2026-11-16T15:51:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWopqjLDja7",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by trainbloom",
+ "uploader": "Tony",
+ "uploader_id": "33289130376",
+ "channel": "trainbloom",
+ "upload_date": "20260402",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWopqjLDja7",
+ "like_count": 102237,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7187066,
+  "sha1": "e824200b5db7d7187bc4a1ab1b686a525ac2b796"
+ },
+ "drive_file": {
+  "id": "1iJurFD-vG2A2fYK-3uBocFEsaDs0xA2N",
+  "name": "SW-1129.mp4",
+  "bytes": 7187066,
+  "link": "https://drive.google.com/file/d/1iJurFD-vG2A2fYK-3uBocFEsaDs0xA2N/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

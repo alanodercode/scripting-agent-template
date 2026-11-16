@@ -1,0 +1,31 @@
+{
+ "id": "SW-0649",
+ "original_url": "https://tiktok.com/@reapez/video/7630538229027966241",
+ "fetched_at": "2026-11-16T15:49:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@reapez/video/7630538229027966241",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Orange & Apfel + gratis Socken😍",
+ "uploader": "reapez",
+ "uploader_id": "7302071697807737888",
+ "channel": "Reapez",
+ "duration": 13,
+ "upload_date": "20260419",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@reapez/video/7630538229027966241",
+ "view_count": 2900000,
+ "like_count": 1734,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2396405,
+  "sha1": "bf6fb17f8d8454c7e7d1b0a437794aff97bb9cf3"
+ },
+ "drive_file": {
+  "id": "1pqxiGtYhV9I7qTC46EhBzeYE8at1cVAg",
+  "name": "SW-0649.mp4",
+  "bytes": 2396405,
+  "link": "https://drive.google.com/file/d/1pqxiGtYhV9I7qTC46EhBzeYE8at1cVAg/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

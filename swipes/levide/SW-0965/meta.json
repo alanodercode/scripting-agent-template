@@ -1,0 +1,30 @@
+{
+ "id": "SW-0965",
+ "original_url": "https://youtube.com/watch?v=GcsF-fH5CNQ",
+ "fetched_at": "2026-11-16T15:50:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=GcsF-fH5CNQ",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Fresh and Frisky",
+ "uploader": "The North - Topic",
+ "channel": "The North - Topic",
+ "duration": 114,
+ "upload_date": "20240711",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=GcsF-fH5CNQ",
+ "view_count": 2873,
+ "like_count": 18,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 4095428,
+  "sha1": "016561cadcf954a67e447bb0190cef1589e4b00d"
+ },
+ "drive_file": {
+  "id": "1z5Y9vP9gGXY2YwnapVEP83XunrfFMW-1",
+  "name": "SW-0965.mp4",
+  "bytes": 4095428,
+  "link": "https://drive.google.com/file/d/1z5Y9vP9gGXY2YwnapVEP83XunrfFMW-1/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

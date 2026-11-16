@@ -1,0 +1,29 @@
+{
+ "id": "SW-0844",
+ "original_url": "https://instagram.com/p/CvOKLEKtNgk",
+ "fetched_at": "2026-11-16T15:50:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/CvOKLEKtNgk",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by preprimal",
+ "uploader": "preprimal® | ELITE SUPPLEMENTS",
+ "uploader_id": "3716197318",
+ "channel": "preprimal",
+ "upload_date": "20230728",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/CvOKLEKtNgk",
+ "like_count": 5199,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7130827,
+  "sha1": "97ea4b54717f3b91706bd5e4f9927f47276fbfae"
+ },
+ "drive_file": {
+  "id": "1R9rpMJCVwWPq3AaVDyUuFlnpx8C-eoLO",
+  "name": "SW-0844.mp4",
+  "bytes": 7130827,
+  "link": "https://drive.google.com/file/d/1R9rpMJCVwWPq3AaVDyUuFlnpx8C-eoLO/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0750",
+ "original_url": "https://instagram.com/p/DZIGHJ6AMrL",
+ "fetched_at": "2026-11-16T15:50:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DZIGHJ6AMrL",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by holeos.at",
+ "uploader": "Holeos GmbH",
+ "uploader_id": "70560734110",
+ "channel": "holeos.at",
+ "upload_date": "20260603",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DZIGHJ6AMrL",
+ "like_count": 257,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1110624,
+  "sha1": "ae1e2a87fb89a44807c39064b71270f58d60455e"
+ },
+ "drive_file": {
+  "id": "1lOccFfles2mM0fAPyvNYkXqzhv17BtSY",
+  "name": "SW-0750.mp4",
+  "bytes": 1110624,
+  "link": "https://drive.google.com/file/d/1lOccFfles2mM0fAPyvNYkXqzhv17BtSY/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

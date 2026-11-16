@@ -1,0 +1,20 @@
+{
+ "id": "SW-1411",
+ "original_url": "https://tiktok.com/@welness.doctor/video/7557474873770069279",
+ "fetched_at": "2026-11-16T15:52:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@welness.doctor/video/7557474873770069279",
+ "content_type": "text/html; charset=utf-8",
+ "title": "5 Savage Signs You’re Running Dangerously Low on Magnesium #health #m...",
+ "uploader": "welness.doctor",
+ "uploader_id": "7522223619373843487",
+ "channel": "Wellness Doctor",
+ "duration": 72,
+ "upload_date": "20251004",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@welness.doctor/video/7557474873770069279",
+ "view_count": 26900000,
+ "like_count": 2900000,
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7557474873770069279: Unexpected response from webpage request; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling"
+}

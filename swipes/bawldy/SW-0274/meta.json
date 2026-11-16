@@ -1,0 +1,20 @@
+{
+ "id": "SW-0274",
+ "original_url": "https://youtube.com/shorts/LN_S7EjJoYg",
+ "fetched_at": "2026-11-16T15:47:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/LN_S7EjJoYg",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Angry Hulk Roar – Ultra Realistic!",
+ "uploader": "YILDIRIM",
+ "uploader_id": "@Yıldırım_YY",
+ "channel": "YILDIRIM",
+ "duration": 5,
+ "upload_date": "20250625",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=LN_S7EjJoYg",
+ "view_count": 26749,
+ "like_count": 95,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] LN_S7EjJoYg: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authe"
+}

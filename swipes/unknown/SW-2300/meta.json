@@ -1,0 +1,20 @@
+{
+ "id": "SW-2300",
+ "original_url": "https://youtube.com/watch?v=5n03g1hZA0U",
+ "fetched_at": "2026-11-16T15:54:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=5n03g1hZA0U",
+ "content_type": "text/html; charset=utf-8",
+ "title": "DAS BLEIBT ALLES SO WIE‘S HIER IST(Psycho Andreas)/YouTube Einblendungen",
+ "uploader": "YouTube Einblendungen",
+ "uploader_id": "@youtubeeinblendungen1542",
+ "channel": "YouTube Einblendungen",
+ "duration": 4,
+ "upload_date": "20180105",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=5n03g1hZA0U",
+ "view_count": 47377,
+ "like_count": 359,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 5n03g1hZA0U: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

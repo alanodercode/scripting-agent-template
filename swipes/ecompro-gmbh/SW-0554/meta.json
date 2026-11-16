@@ -1,0 +1,29 @@
+{
+ "id": "SW-0554",
+ "original_url": "https://instagram.com/reel/C8VMuZKJ53w",
+ "fetched_at": "2026-11-16T15:49:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C8VMuZKJ53w",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by toujoursmtl",
+ "uploader": "toujours®",
+ "uploader_id": "64407358794",
+ "channel": "toujoursmtl",
+ "upload_date": "20240617",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C8VMuZKJ53w",
+ "like_count": 380,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1024096,
+  "sha1": "d2772464d610150687591d01f605fdb6e70db43d"
+ },
+ "drive_file": {
+  "id": "1j8KxatvgqaE_DEqGm8jC5MIyJaLomzzv",
+  "name": "SW-0554.mp4",
+  "bytes": 1024096,
+  "link": "https://drive.google.com/file/d/1j8KxatvgqaE_DEqGm8jC5MIyJaLomzzv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0139",
+ "original_url": "https://instagram.com/reel/DcBy91mRwzz",
+ "fetched_at": "2026-11-16T15:47:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DcBy91mRwzz",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ariellelorre",
+ "uploader": "Arielle Lorre",
+ "uploader_id": "2890178556",
+ "channel": "ariellelorre",
+ "upload_date": "20260814",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DcBy91mRwzz",
+ "like_count": 3,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13082729,
+  "sha1": "8fc45bb13aa1cb1df16db94de71f2f14fb92bd38"
+ },
+ "drive_file": {
+  "id": "1jtjhaBZVGHRyKLKfrfRUXzyLD9i-30NH",
+  "name": "SW-0139.mp4",
+  "bytes": 13082729,
+  "link": "https://drive.google.com/file/d/1jtjhaBZVGHRyKLKfrfRUXzyLD9i-30NH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

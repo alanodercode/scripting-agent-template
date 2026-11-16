@@ -1,0 +1,31 @@
+{
+ "id": "SW-1207",
+ "original_url": "https://vt.tiktok.com/ZSpPVw75K",
+ "fetched_at": "2026-11-16T15:51:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@misterbrainboost/video/7487741052653145375?_r=1&_t=ZS-9BIRQVZ9ng9",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Under eye bags are a common concern, but why do they appear? 👀 As we ...",
+ "uploader": "misterbrainboost",
+ "uploader_id": "7476495248350757919",
+ "channel": "Mr.Brainboost",
+ "duration": 26,
+ "upload_date": "20250330",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@misterbrainboost/video/7487741052653145375?_r=1&_t=ZS-9BIRQVZ9ng9",
+ "view_count": 1400000,
+ "like_count": 32900,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2135550,
+  "sha1": "0e2c4113eefdd35beee7baf89fd420a501c97860"
+ },
+ "drive_file": {
+  "id": "1NdA_u1mM85DapwkbnlTeTYxb5r3GvfEG",
+  "name": "SW-1207.mp4",
+  "bytes": 2135550,
+  "link": "https://drive.google.com/file/d/1NdA_u1mM85DapwkbnlTeTYxb5r3GvfEG/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

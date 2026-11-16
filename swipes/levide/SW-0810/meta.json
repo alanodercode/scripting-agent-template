@@ -1,0 +1,31 @@
+{
+ "id": "SW-0810",
+ "original_url": "https://youtube.com/watch?v=WLIEHvTa5HU",
+ "fetched_at": "2026-11-16T15:50:15+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=WLIEHvTa5HU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "What Are Disney Knees?",
+ "uploader": "Meme Culture ",
+ "uploader_id": "@MemeCultureYoutube",
+ "channel": "Meme Culture ",
+ "duration": 128,
+ "upload_date": "20250202",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=WLIEHvTa5HU",
+ "view_count": 12920,
+ "like_count": 70,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 22285391,
+  "sha1": "2f156322f8ff4f10c3339a92fdf5e029dda1991f"
+ },
+ "drive_file": {
+  "id": "1w_D3r9XJgnmGSL8bcmwEE2-uk3QJiPvj",
+  "name": "SW-0810.mp4",
+  "bytes": 22285391,
+  "link": "https://drive.google.com/file/d/1w_D3r9XJgnmGSL8bcmwEE2-uk3QJiPvj/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

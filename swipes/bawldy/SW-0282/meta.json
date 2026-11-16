@@ -1,0 +1,31 @@
+{
+ "id": "SW-0282",
+ "original_url": "https://youtube.com/shorts/y_-Q43jy7bk",
+ "fetched_at": "2026-11-16T15:48:01+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/y_-Q43jy7bk",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Don’t leave your sink messy. Get a Trimbo, find us on Amazon! #fyp #shaving #amazonfinds",
+ "uploader": "TrimBo - Your Sink’s Best Friend",
+ "uploader_id": "@TrimBoProducts",
+ "channel": "TrimBo - Your Sink’s Best Friend",
+ "duration": 8,
+ "upload_date": "20230428",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=y_-Q43jy7bk",
+ "view_count": 5634,
+ "like_count": 44,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 577629,
+  "sha1": "698208cfe0b8a51d1bf81b6bbe2b718854455461"
+ },
+ "drive_file": {
+  "id": "1sIqUJsiU4BYA1QOuTJ3eWRCX20wuP6ML",
+  "name": "SW-0282.mp4",
+  "bytes": 577629,
+  "link": "https://drive.google.com/file/d/1sIqUJsiU4BYA1QOuTJ3eWRCX20wuP6ML/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

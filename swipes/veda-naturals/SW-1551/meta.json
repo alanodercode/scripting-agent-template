@@ -1,0 +1,29 @@
+{
+ "id": "SW-1551",
+ "original_url": "https://instagram.com/p/DMdJEDzA0y-",
+ "fetched_at": "2026-11-16T15:52:40+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMdJEDzA0y-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by spiegel_der_gesundheit",
+ "uploader": "Spiegel der Gesundheit",
+ "uploader_id": "75379835268",
+ "channel": "spiegel_der_gesundheit",
+ "upload_date": "20250723",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMdJEDzA0y-",
+ "like_count": 0,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 113484,
+  "sha1": "7cfd1216b27195eca8ccb17a3a2caec905a3e93a"
+ },
+ "drive_file": {
+  "id": "18S2-BhswJ9F71DAneyyDC_nlCv4uZR7J",
+  "name": "SW-1551.mp4",
+  "bytes": 113484,
+  "link": "https://drive.google.com/file/d/18S2-BhswJ9F71DAneyyDC_nlCv4uZR7J/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

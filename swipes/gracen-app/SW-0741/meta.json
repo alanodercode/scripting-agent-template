@@ -1,0 +1,21 @@
+{
+ "id": "SW-0741",
+ "original_url": "file://unchaind-cmyidl",
+ "fetched_at": "2026-11-16T15:50:03+09:00",
+ "http_status": null,
+ "final_url": null,
+ "content_type": null,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9340599,
+  "sha1": "4a66f9672dca9e763fd1e5e4ed4fa04941527578"
+ },
+ "drive_file": {
+  "id": "1eJx4RV-BSE-VUGO0eYk7C9r_hC3cqV42",
+  "name": "SW-0741.mp4",
+  "bytes": 9340599,
+  "link": "https://drive.google.com/file/d/1eJx4RV-BSE-VUGO0eYk7C9r_hC3cqV42/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

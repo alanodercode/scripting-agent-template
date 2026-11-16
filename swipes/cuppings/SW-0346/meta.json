@@ -1,0 +1,31 @@
+{
+ "id": "SW-0346",
+ "original_url": "https://tiktok.com/@malietherapeuticmispa/video/7579965536176475422",
+ "fetched_at": "2026-11-16T15:48:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@malietherapeuticmispa/video/7579965536176475422",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Most complaints I get when I hear that you don’t like massaging is th...",
+ "uploader": "malietherapeuticmispa",
+ "uploader_id": "7342953384133297182",
+ "channel": "Rach | LMT + Esthetician",
+ "duration": 65,
+ "upload_date": "20251204",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@malietherapeuticmispa/video/7579965536176475422",
+ "view_count": 743200,
+ "like_count": 25400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5697911,
+  "sha1": "660cbde839dd9d4eb46151e6ce2e681412d4e425"
+ },
+ "drive_file": {
+  "id": "17vbsP8Mccq9YXFyzmSxXpqPxMbzOznoh",
+  "name": "SW-0346.mp4",
+  "bytes": 5697911,
+  "link": "https://drive.google.com/file/d/17vbsP8Mccq9YXFyzmSxXpqPxMbzOznoh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

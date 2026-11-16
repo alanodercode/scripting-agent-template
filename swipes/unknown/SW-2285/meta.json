@@ -1,0 +1,20 @@
+{
+ "id": "SW-2285",
+ "original_url": "https://youtube.com/shorts/P-8x3lfvxUI",
+ "fetched_at": "2026-11-16T15:54:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/P-8x3lfvxUI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Watch Her Skin Get Lifted Off Her Face! #phenol #chemicalpeel",
+ "uploader": "Doctor Youn",
+ "uploader_id": "@DoctorYoun",
+ "channel": "Doctor Youn",
+ "duration": 23,
+ "upload_date": "20230507",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=P-8x3lfvxUI",
+ "view_count": 19339355,
+ "like_count": 544175,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] P-8x3lfvxUI: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

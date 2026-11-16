@@ -1,0 +1,29 @@
+{
+ "id": "SW-0825",
+ "original_url": "https://instagram.com/reel/DT8W7zQArWm",
+ "fetched_at": "2026-11-16T15:50:19+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DT8W7zQArWm",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by tajsisters",
+ "uploader": "TAJ SISTERS",
+ "uploader_id": "2378633852",
+ "channel": "tajsisters",
+ "upload_date": "20260125",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DT8W7zQArWm",
+ "like_count": 24662,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9900524,
+  "sha1": "f4fb55c5ef8e1467e2b648766c03c6496f735baa"
+ },
+ "drive_file": {
+  "id": "1idOV0mH6NHuHBUxQltV3FoO-7Q9-hYp5",
+  "name": "SW-0825.mp4",
+  "bytes": 9900524,
+  "link": "https://drive.google.com/file/d/1idOV0mH6NHuHBUxQltV3FoO-7Q9-hYp5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

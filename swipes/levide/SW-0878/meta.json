@@ -1,0 +1,29 @@
+{
+ "id": "SW-0878",
+ "original_url": "https://instagram.com/p/DRvVxvsgAgB",
+ "fetched_at": "2026-11-16T15:50:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DRvVxvsgAgB",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by magicmind",
+ "uploader": "Magic Mind",
+ "uploader_id": "186734246",
+ "channel": "magicmind",
+ "upload_date": "20251201",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DRvVxvsgAgB",
+ "like_count": 415,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1631089,
+  "sha1": "1c9eb2fff956f4e46e58cccea077f91fab684770"
+ },
+ "drive_file": {
+  "id": "1kGa3g75EH_YPa3TMQOq4SSLjAgtk0nUI",
+  "name": "SW-0878.mp4",
+  "bytes": 1631089,
+  "link": "https://drive.google.com/file/d/1kGa3g75EH_YPa3TMQOq4SSLjAgtk0nUI/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

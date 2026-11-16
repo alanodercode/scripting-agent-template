@@ -1,0 +1,29 @@
+{
+ "id": "SW-0151",
+ "original_url": "https://instagram.com/reel/Db4VomDp2es",
+ "fetched_at": "2026-11-16T15:47:33+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Db4VomDp2es",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by ashenonebot",
+ "uploader": "ashen",
+ "uploader_id": "1512017906",
+ "channel": "ashenonebot",
+ "upload_date": "20260811",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Db4VomDp2es",
+ "like_count": 131693,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1224253,
+  "sha1": "ad2f8b45966a7ab003a1ac7e2f1734e0c5b72e80"
+ },
+ "drive_file": {
+  "id": "159pFPNj4bJEBy9zsZADAghN2Qru94ULR",
+  "name": "SW-0151.mp4",
+  "bytes": 1224253,
+  "link": "https://drive.google.com/file/d/159pFPNj4bJEBy9zsZADAghN2Qru94ULR/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

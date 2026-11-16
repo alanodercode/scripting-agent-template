@@ -1,0 +1,20 @@
+{
+ "id": "SW-1786",
+ "original_url": "https://youtube.com/watch?v=Z-XEg0KM7II",
+ "fetched_at": "2026-11-16T15:53:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=Z-XEg0KM7II",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Artificial Intelligence Maybelline TV Ad (Midjourney x Runway Gen3)",
+ "uploader": "Davinci Production",
+ "uploader_id": "@davinciproduction9534",
+ "channel": "Davinci Production",
+ "duration": 27,
+ "upload_date": "20240809",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=Z-XEg0KM7II",
+ "view_count": 1961,
+ "like_count": 30,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] Z-XEg0KM7II: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

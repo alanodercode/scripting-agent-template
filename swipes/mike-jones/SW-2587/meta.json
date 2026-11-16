@@ -1,0 +1,29 @@
+{
+ "id": "SW-2587",
+ "original_url": "https://instagram.com/reel/CrORSUPgW5I",
+ "fetched_at": "2026-11-16T15:55:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CrORSUPgW5I",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by joetherapy",
+ "uploader": "Joe Yoon | Pain Relief & Bodywork",
+ "uploader_id": "2066232099",
+ "channel": "joetherapy",
+ "upload_date": "20230419",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CrORSUPgW5I",
+ "like_count": 3,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1807974,
+  "sha1": "dcfaa0fcd0e2b935a3a701dfcd2b6e4771c06f5c"
+ },
+ "drive_file": {
+  "id": "1w6gor4wn3hWN_dqOsOQSouLyseGBPspH",
+  "name": "SW-2587.mp4",
+  "bytes": 1807974,
+  "link": "https://drive.google.com/file/d/1w6gor4wn3hWN_dqOsOQSouLyseGBPspH/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

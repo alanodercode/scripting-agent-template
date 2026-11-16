@@ -1,0 +1,29 @@
+{
+ "id": "SW-1346",
+ "original_url": "https://facebook.com/terrahealthproducts/videos/1254517998875857",
+ "fetched_at": "2026-11-16T15:52:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/terrahealthproducts/videos/1254517998875857",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "The Master Antioxidant 👉",
+ "uploader": "Terra Health Essentials",
+ "uploader_id": "100039988214497",
+ "duration": 39.3,
+ "upload_date": "20240913",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/terrahealthproducts/videos/1254517998875857",
+ "view_count": 7310,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 19836491,
+  "sha1": "76f4f359617b65bf165a7e29f3ebd4effdb266fd"
+ },
+ "drive_file": {
+  "id": "1i6faPAc-UXWK08yCKypZdSyXGBZ1F0B7",
+  "name": "SW-1346.mp4",
+  "bytes": 19836491,
+  "link": "https://drive.google.com/file/d/1i6faPAc-UXWK08yCKypZdSyXGBZ1F0B7/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

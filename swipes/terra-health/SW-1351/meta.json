@@ -1,0 +1,22 @@
+{
+ "id": "SW-1351",
+ "original_url": "https://youtube.com/shorts/pJBHqKa_tUM",
+ "fetched_at": "2026-11-16T15:52:10+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/pJBHqKa_tUM",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] pJBHqKa_tUM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extract",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1735135,
+  "sha1": "1bc9315dce9202d452562b2b531f61d66d35f061"
+ },
+ "drive_file": {
+  "id": "1oWhMXZuHtMWUx4ZaWmJUYg2H7BX6ogUV",
+  "name": "SW-1351.mp4",
+  "bytes": 1735135,
+  "link": "https://drive.google.com/file/d/1oWhMXZuHtMWUx4ZaWmJUYg2H7BX6ogUV/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

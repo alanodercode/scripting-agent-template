@@ -1,0 +1,29 @@
+{
+ "id": "SW-0392",
+ "original_url": "https://instagram.com/reel/C-iKuO3OF0S",
+ "fetched_at": "2026-11-16T15:48:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C-iKuO3OF0S",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by iliabeauty",
+ "uploader": "ILIA",
+ "uploader_id": "3987264",
+ "channel": "iliabeauty",
+ "upload_date": "20240811",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C-iKuO3OF0S",
+ "like_count": 1149,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 692402,
+  "sha1": "e4315b90e669ca7a3275aa8a23709de3b644457b"
+ },
+ "drive_file": {
+  "id": "1koTxolJkFWCoaj884w9pdcVIrSu1ksto",
+  "name": "SW-0392.mp4",
+  "bytes": 692402,
+  "link": "https://drive.google.com/file/d/1koTxolJkFWCoaj884w9pdcVIrSu1ksto/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

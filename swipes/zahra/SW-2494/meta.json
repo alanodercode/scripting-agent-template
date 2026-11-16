@@ -1,0 +1,29 @@
+{
+ "id": "SW-2494",
+ "original_url": "https://instagram.com/p/DSSbBREgFbt",
+ "fetched_at": "2026-11-16T15:55:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DSSbBREgFbt",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by factormeals",
+ "uploader": "Factor_",
+ "uploader_id": "396887246",
+ "channel": "factormeals",
+ "upload_date": "20251215",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DSSbBREgFbt",
+ "like_count": 4629,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1947747,
+  "sha1": "785853c090de0114b81327aeaa3b66d543737ddf"
+ },
+ "drive_file": {
+  "id": "1OH7lg6zSGbgVqI_EK_NfUks_jzQvD5hR",
+  "name": "SW-2494.mp4",
+  "bytes": 1947747,
+  "link": "https://drive.google.com/file/d/1OH7lg6zSGbgVqI_EK_NfUks_jzQvD5hR/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0970",
+ "original_url": "https://youtube.com/watch?v=hAHs3DGiWPI",
+ "fetched_at": "2026-11-16T15:50:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=hAHs3DGiWPI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Clairo - Juna (Official Instrumental)",
+ "uploader": "mxxnlight 3",
+ "uploader_id": "@mxxnlight333",
+ "channel": "mxxnlight 3",
+ "duration": 195,
+ "upload_date": "20240901",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=hAHs3DGiWPI",
+ "view_count": 99765,
+ "like_count": 2159,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5760593,
+  "sha1": "c52fd63358caf82e4e48e8c72ccaaf1535837fc0"
+ },
+ "drive_file": {
+  "id": "1PFlguHL3w5Q70FxPH-5LMepR57-sGkV0",
+  "name": "SW-0970.mp4",
+  "bytes": 5760593,
+  "link": "https://drive.google.com/file/d/1PFlguHL3w5Q70FxPH-5LMepR57-sGkV0/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

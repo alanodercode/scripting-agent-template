@@ -1,0 +1,29 @@
+{
+ "id": "SW-0833",
+ "original_url": "https://instagram.com/reel/DbTsDIaso4j",
+ "fetched_at": "2026-11-16T15:50:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbTsDIaso4j",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by theaclrehabguy",
+ "uploader": "Ben Saldivar ACL Specialist Physio",
+ "uploader_id": "12326498869",
+ "channel": "theaclrehabguy",
+ "upload_date": "20260727",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbTsDIaso4j",
+ "like_count": 2191,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 7679721,
+  "sha1": "330f93c359a4bf242940e69bc6431676847175d5"
+ },
+ "drive_file": {
+  "id": "1qPqWx6Pv3XAbqDB8GUUwGN75Kfe7n1Ad",
+  "name": "SW-0833.mp4",
+  "bytes": 7679721,
+  "link": "https://drive.google.com/file/d/1qPqWx6Pv3XAbqDB8GUUwGN75Kfe7n1Ad/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

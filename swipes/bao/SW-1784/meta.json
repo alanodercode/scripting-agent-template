@@ -1,0 +1,29 @@
+{
+ "id": "SW-1784",
+ "original_url": "https://instagram.com/reel/C4KpOobCe1w",
+ "fetched_at": "2026-11-16T15:53:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/C4KpOobCe1w",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by joshglavinfilms",
+ "uploader": "Joshua Lee Glavin",
+ "uploader_id": "230009813",
+ "channel": "joshglavinfilms",
+ "upload_date": "20240306",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/C4KpOobCe1w",
+ "like_count": 5920,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2010770,
+  "sha1": "61f8efcf8ce9b0a70ec42f6d959e2cf5007037d2"
+ },
+ "drive_file": {
+  "id": "1ByrtOlhUgiJRpagzwZdo5yBV-x6BIQQ2",
+  "name": "SW-1784.mp4",
+  "bytes": 2010770,
+  "link": "https://drive.google.com/file/d/1ByrtOlhUgiJRpagzwZdo5yBV-x6BIQQ2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

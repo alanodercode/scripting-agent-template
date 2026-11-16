@@ -1,0 +1,19 @@
+{
+ "id": "SW-2194",
+ "original_url": "https://youtube.com/watch?v=ZNuFOXHA9QE",
+ "fetched_at": "2026-11-16T15:53:58+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=ZNuFOXHA9QE",
+ "content_type": "text/html; charset=utf-8",
+ "title": "[Solved] This Version of Google Drive is already Installed",
+ "uploader": "David Lawz",
+ "uploader_id": "@dlawz89",
+ "channel": "David Lawz",
+ "duration": 181,
+ "upload_date": "20210617",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=ZNuFOXHA9QE",
+ "view_count": 63534,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ZNuFOXHA9QE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

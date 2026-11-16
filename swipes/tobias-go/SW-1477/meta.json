@@ -1,0 +1,29 @@
+{
+ "id": "SW-1477",
+ "original_url": "https://instagram.com/p/DbHplNnA0IM",
+ "fetched_at": "2026-11-16T15:52:32+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DbHplNnA0IM",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by devdiwen",
+ "uploader": "diwen",
+ "uploader_id": "76266545817",
+ "channel": "devdiwen",
+ "upload_date": "20260723",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DbHplNnA0IM",
+ "like_count": 147,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 596227,
+  "sha1": "1aaaa76cee20ac180c0325afe7f4b1981ff4efb2"
+ },
+ "drive_file": {
+  "id": "1cTj_G0rpvAVJvAsEN6wcz6sDv8vBV5I2",
+  "name": "SW-1477.mp4",
+  "bytes": 596227,
+  "link": "https://drive.google.com/file/d/1cTj_G0rpvAVJvAsEN6wcz6sDv8vBV5I2/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

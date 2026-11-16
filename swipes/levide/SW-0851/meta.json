@@ -1,0 +1,30 @@
+{
+ "id": "SW-0851",
+ "original_url": "https://youtube.com/watch?v=0W733CUpB4s",
+ "fetched_at": "2026-11-16T15:50:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=0W733CUpB4s",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Chocolates for Valentine's Day",
+ "uploader": "Pinegroove - Topic",
+ "channel": "Pinegroove - Topic",
+ "duration": 165,
+ "upload_date": "20250730",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=0W733CUpB4s",
+ "view_count": 101,
+ "like_count": 1,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11812547,
+  "sha1": "b8a477f64b7e1712e11a1c029eff513ba0a73b4a"
+ },
+ "drive_file": {
+  "id": "1OLE63yURQY76qFQkYN8YoDvmZ8uGhHPC",
+  "name": "SW-0851.mp4",
+  "bytes": 11812547,
+  "link": "https://drive.google.com/file/d/1OLE63yURQY76qFQkYN8YoDvmZ8uGhHPC/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "SW-1284",
+ "original_url": "https://library.tiktok.com/ads/detail?ad_id=1778820474235906",
+ "fetched_at": "2026-11-16T15:51:59+09:00",
+ "http_status": 200,
+ "final_url": "https://library.tiktok.com/ads/detail?ad_id=1778820474235906",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: Unsupported URL: https://library.tiktok.com/ads/detail?ad_id=1778820474235906",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: Unsupported URL: https://library.tiktok.com/ads/detail?ad_id=1778820474235906"
+}

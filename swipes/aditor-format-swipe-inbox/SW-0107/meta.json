@@ -1,0 +1,29 @@
+{
+ "id": "SW-0107",
+ "original_url": "https://instagram.com/reel/Db3EvSBBHi7",
+ "fetched_at": "2026-11-16T15:47:26+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/Db3EvSBBHi7",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by chen.codess",
+ "uploader": "Chen.codess",
+ "uploader_id": "43283871090",
+ "channel": "chen.codess",
+ "upload_date": "20260810",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/Db3EvSBBHi7",
+ "like_count": 87926,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1822869,
+  "sha1": "6c3bfab30fe6f3de57acab41a19bf04921988a98"
+ },
+ "drive_file": {
+  "id": "1qVWK0720i54_vmMyc0jcnCDpIjOtBtXv",
+  "name": "SW-0107.mp4",
+  "bytes": 1822869,
+  "link": "https://drive.google.com/file/d/1qVWK0720i54_vmMyc0jcnCDpIjOtBtXv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

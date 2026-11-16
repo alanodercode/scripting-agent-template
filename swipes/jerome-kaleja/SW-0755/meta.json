@@ -1,0 +1,29 @@
+{
+ "id": "SW-0755",
+ "original_url": "https://instagram.com/reel/DN2TAiQ4ryr",
+ "fetched_at": "2026-11-16T15:50:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DN2TAiQ4ryr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by storyboard.co.th",
+ "uploader": "STORYBOARD",
+ "uploader_id": "6516372636",
+ "channel": "storyboard.co.th",
+ "upload_date": "20250827",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DN2TAiQ4ryr",
+ "like_count": 28316,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1046214,
+  "sha1": "cd8deaddbe0a127bcfaa75aa7bbdb54cc993dc42"
+ },
+ "drive_file": {
+  "id": "1JgZ_CQ8pstcHfHqIi11E-C3n6hV_SBCl",
+  "name": "SW-0755.mp4",
+  "bytes": 1046214,
+  "link": "https://drive.google.com/file/d/1JgZ_CQ8pstcHfHqIi11E-C3n6hV_SBCl/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

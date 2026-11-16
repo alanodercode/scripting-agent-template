@@ -1,0 +1,29 @@
+{
+ "id": "SW-1467",
+ "original_url": "https://instagram.com/reel/DWFDfIujhTj",
+ "fetched_at": "2026-11-16T15:52:29+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DWFDfIujhTj",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by saradietschy",
+ "uploader": "Sara Dietschy",
+ "uploader_id": "509591",
+ "channel": "saradietschy",
+ "upload_date": "20260319",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DWFDfIujhTj",
+ "like_count": 969,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 9541887,
+  "sha1": "ca30109900e3bacdf0132682b00532d86fd615ba"
+ },
+ "drive_file": {
+  "id": "155KRNNfr6D2tWGCGi5AvhT7pFjUO3ufp",
+  "name": "SW-1467.mp4",
+  "bytes": 9541887,
+  "link": "https://drive.google.com/file/d/155KRNNfr6D2tWGCGi5AvhT7pFjUO3ufp/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

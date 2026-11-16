@@ -1,0 +1,30 @@
+{
+ "id": "SW-0128",
+ "original_url": "https://youtube.com/watch?v=QFkMQhkyFCA",
+ "fetched_at": "2026-11-16T15:47:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=QFkMQhkyFCA",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Heart Beat",
+ "uploader": "Yarin Primak",
+ "channel": "Yarin Primak",
+ "duration": 136,
+ "upload_date": "20251101",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=QFkMQhkyFCA",
+ "view_count": 70829,
+ "like_count": 1132,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8121488,
+  "sha1": "74d643abf7d08b098d44e77467bc53e88d7e6ef1"
+ },
+ "drive_file": {
+  "id": "1qVA6a3dyCZw2KO7P9SRHfouOuVH_oVHB",
+  "name": "SW-0128.mp4",
+  "bytes": 8121488,
+  "link": "https://drive.google.com/file/d/1qVA6a3dyCZw2KO7P9SRHfouOuVH_oVHB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0914",
+ "original_url": "https://tiktok.com/@alishapieters/video/6868790529744817409",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@alishapieters/video/6868790529744817409",
+ "content_type": "text/html; charset=utf-8",
+ "title": "A lot of medicine to drink💊💉",
+ "uploader": "alishapieters",
+ "uploader_id": "6817877952026608645",
+ "channel": "Alisha Pieters",
+ "duration": 14,
+ "upload_date": "20200905",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@alishapieters/video/6868790529744817409",
+ "view_count": 6951,
+ "like_count": 25,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1360501,
+  "sha1": "f253192f0a9f65fb7e6f2e9d777803fc247a38d2"
+ },
+ "drive_file": {
+  "id": "1pjINjlSVIuedN7Xsfa1wwbfbFQizw238",
+  "name": "SW-0914.mp4",
+  "bytes": 1360501,
+  "link": "https://drive.google.com/file/d/1pjINjlSVIuedN7Xsfa1wwbfbFQizw238/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

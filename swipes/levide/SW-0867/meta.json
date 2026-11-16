@@ -1,0 +1,29 @@
+{
+ "id": "SW-0867",
+ "original_url": "https://instagram.com/p/DAdQxJdszNS",
+ "fetched_at": "2026-11-16T15:50:27+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DAdQxJdszNS",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by zimadental",
+ "uploader": "Zima Dental®",
+ "uploader_id": "15639230469",
+ "channel": "zimadental",
+ "upload_date": "20240928",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DAdQxJdszNS",
+ "like_count": 38017,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1850760,
+  "sha1": "d2e633122ec719c466e555ff0e938ffdad37a3e7"
+ },
+ "drive_file": {
+  "id": "1zQjFmKAYQX_U3lTuRRPKtB0r9WQF3cst",
+  "name": "SW-0867.mp4",
+  "bytes": 1850760,
+  "link": "https://drive.google.com/file/d/1zQjFmKAYQX_U3lTuRRPKtB0r9WQF3cst/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0245",
+ "original_url": "https://tiktok.com/@dedyfadly130/video/7216248653084708123",
+ "fetched_at": "2026-11-16T15:47:50+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@dedyfadly130/video/7216248653084708123",
+ "content_type": "text/html; charset=utf-8",
+ "title": "senyum itu ibadah,😍🥰##pypage #seyummanis #kepala #kepalabotak ",
+ "uploader": "dedyfadly130",
+ "uploader_id": "7113028547878634498",
+ "channel": "@dedyfadly130",
+ "duration": 8,
+ "upload_date": "20230330",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@dedyfadly130/video/7216248653084708123",
+ "view_count": 3400000,
+ "like_count": 20400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 599245,
+  "sha1": "1c4fb9da3f6d7008c0dd3a4b905280f3b8cf6917"
+ },
+ "drive_file": {
+  "id": "1FtdMVCOaDqUodMeyjQByoiS0eAxqRQut",
+  "name": "SW-0245.mp4",
+  "bytes": 599245,
+  "link": "https://drive.google.com/file/d/1FtdMVCOaDqUodMeyjQByoiS0eAxqRQut/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

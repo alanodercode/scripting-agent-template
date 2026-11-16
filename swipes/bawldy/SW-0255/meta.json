@@ -1,0 +1,31 @@
+{
+ "id": "SW-0255",
+ "original_url": "https://tiktok.com/@naswyn/video/7030518168141466885",
+ "fetched_at": "2026-11-16T15:47:53+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@naswyn/video/7030518168141466885",
+ "content_type": "text/html; charset=utf-8",
+ "title": "mental glowup",
+ "uploader": "naswyn",
+ "uploader_id": "6770042995792561158",
+ "channel": "Malwyn",
+ "duration": 8,
+ "upload_date": "20211114",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@naswyn/video/7030518168141466885",
+ "view_count": 3400000,
+ "like_count": 499400,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 396068,
+  "sha1": "0753aac44050b167fb487cb800ba4f98108b08a5"
+ },
+ "drive_file": {
+  "id": "1mrnHo9sEM-dgsPtuTkkLwBDGrl1LHVLm",
+  "name": "SW-0255.mp4",
+  "bytes": 396068,
+  "link": "https://drive.google.com/file/d/1mrnHo9sEM-dgsPtuTkkLwBDGrl1LHVLm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

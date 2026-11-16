@@ -1,0 +1,29 @@
+{
+ "id": "SW-1835",
+ "original_url": "https://instagram.com/p/DQH-jPNgOLG",
+ "fetched_at": "2026-11-16T15:53:22+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DQH-jPNgOLG",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by kasperkubica",
+ "uploader": "Kasper Kubica",
+ "uploader_id": "2007910527",
+ "channel": "kasperkubica",
+ "upload_date": "20251022",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DQH-jPNgOLG",
+ "like_count": 2504,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3354506,
+  "sha1": "721b4ea7ae4ef317e7a413ba9ec1837aeea4e728"
+ },
+ "drive_file": {
+  "id": "1G5UbaVAP-89t9ZRSxfS17x75it8bnK6T",
+  "name": "SW-1835.mp4",
+  "bytes": 3354506,
+  "link": "https://drive.google.com/file/d/1G5UbaVAP-89t9ZRSxfS17x75it8bnK6T/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-1581",
+ "original_url": "https://facebook.com/share/v/1HCYh2TD9W?mibextid=wwXIfr",
+ "fetched_at": "2026-11-16T15:52:45+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/share/v/1HCYh2TD9W?mibextid=wwXIfr",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Support For Sensitive Stomachs",
+ "uploader": "FOCUL",
+ "uploader_id": "100095323684463",
+ "duration": 92.322,
+ "upload_date": "20260306",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=1422595102677356&_rdr",
+ "view_count": 256477,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 12338464,
+  "sha1": "c232282ebd814200cc28d9fef83c79416ac6e2e5"
+ },
+ "drive_file": {
+  "id": "1uuvUW3cwLUe8fW0xnsuOHcIWRY3g75_C",
+  "name": "SW-1581.mp4",
+  "bytes": 12338464,
+  "link": "https://drive.google.com/file/d/1uuvUW3cwLUe8fW0xnsuOHcIWRY3g75_C/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

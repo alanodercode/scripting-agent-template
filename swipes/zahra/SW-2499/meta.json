@@ -1,0 +1,29 @@
+{
+ "id": "SW-2499",
+ "original_url": "https://instagram.com/p/DStr7zwAK5s",
+ "fetched_at": "2026-11-16T15:55:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DStr7zwAK5s",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by cocolocokent",
+ "uploader": "Connor Kent",
+ "uploader_id": "47845718",
+ "channel": "cocolocokent",
+ "upload_date": "20251226",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DStr7zwAK5s",
+ "like_count": 5095,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5633733,
+  "sha1": "1c06ca75189ae312fd097824ddc7ede9b23a50fa"
+ },
+ "drive_file": {
+  "id": "1zcZGpWfnpMs8aNw2nujxfPRnrGrt3_3f",
+  "name": "SW-2499.mp4",
+  "bytes": 5633733,
+  "link": "https://drive.google.com/file/d/1zcZGpWfnpMs8aNw2nujxfPRnrGrt3_3f/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

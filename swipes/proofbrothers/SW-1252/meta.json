@@ -1,0 +1,31 @@
+{
+ "id": "SW-1252",
+ "original_url": "https://tiktok.com/@92angelz/video/7573087136249826573",
+ "fetched_at": "2026-11-16T15:51:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@92angelz/video/7573087136249826573",
+ "content_type": "text/html; charset=utf-8",
+ "title": "here’s the final result, submitting it on monday to my teacher 😭 | @a...",
+ "uploader": "92angelz",
+ "uploader_id": "6835264893529900038",
+ "channel": "angel",
+ "duration": 31,
+ "upload_date": "20251115",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@92angelz/video/7573087136249826573",
+ "view_count": 5100000,
+ "like_count": 749300,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1013553,
+  "sha1": "090eeb8ee26106def28425f70afecd5fb167d063"
+ },
+ "drive_file": {
+  "id": "1XiFvuZfLKE3z7NmSIGtmLEGCbVwxxs-d",
+  "name": "SW-1252.mp4",
+  "bytes": 1013553,
+  "link": "https://drive.google.com/file/d/1XiFvuZfLKE3z7NmSIGtmLEGCbVwxxs-d/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

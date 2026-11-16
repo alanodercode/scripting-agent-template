@@ -1,0 +1,31 @@
+{
+ "id": "SW-0118",
+ "original_url": "https://tiktok.com/@philipdefranco/video/7692155920796650782",
+ "fetched_at": "2026-11-16T15:47:28+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@philipdefranco/video/7692155920796650782",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Cat Food Found to Be Toxic With Lead, Mercury, And Other Poisons",
+ "uploader": "philipdefranco",
+ "uploader_id": "6738971592736572421",
+ "channel": "Philip DeFranco",
+ "duration": 72,
+ "upload_date": "20261002",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@philipdefranco/video/7692155920796650782",
+ "view_count": 2500000,
+ "like_count": 223600,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 13195761,
+  "sha1": "0d7b5d41daa87dcf5a506964d2fd29343f645716"
+ },
+ "drive_file": {
+  "id": "1bgPrVVNpmEk1C8FmdixsCw2UyRza1Qch",
+  "name": "SW-0118.mp4",
+  "bytes": 13195761,
+  "link": "https://drive.google.com/file/d/1bgPrVVNpmEk1C8FmdixsCw2UyRza1Qch/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

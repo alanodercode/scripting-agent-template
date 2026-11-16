@@ -1,0 +1,29 @@
+{
+ "id": "SW-1290",
+ "original_url": "https://instagram.com/p/DMQOdQ9g3wP",
+ "fetched_at": "2026-11-16T15:52:00+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DMQOdQ9g3wP",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by mouscase",
+ "uploader": "Mous",
+ "uploader_id": "1459638718",
+ "channel": "mouscase",
+ "upload_date": "20250718",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DMQOdQ9g3wP",
+ "like_count": 5,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3308789,
+  "sha1": "35d0bc1ddfd435dd9bb804d891c8deed04b042ca"
+ },
+ "drive_file": {
+  "id": "1eeX7P18UsVOjbZFdcYR3Os_J43V075Ly",
+  "name": "SW-1290.mp4",
+  "bytes": 3308789,
+  "link": "https://drive.google.com/file/d/1eeX7P18UsVOjbZFdcYR3Os_J43V075Ly/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

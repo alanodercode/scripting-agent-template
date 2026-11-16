@@ -1,0 +1,29 @@
+{
+ "id": "SW-0408",
+ "original_url": "https://instagram.com/p/DE0I5fjtxmC",
+ "fetched_at": "2026-11-16T15:48:30+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DE0I5fjtxmC",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by robthebank",
+ "uploader": "Robert Oliver",
+ "uploader_id": "5544467764",
+ "channel": "robthebank",
+ "upload_date": "20250114",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DE0I5fjtxmC",
+ "like_count": 3882,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6070598,
+  "sha1": "90297604cdc5e0d36a667fb1b1b198505c415248"
+ },
+ "drive_file": {
+  "id": "1pytI_UB7Z3guansAVduhmghz0K9mxCYZ",
+  "name": "SW-0408.mp4",
+  "bytes": 6070598,
+  "link": "https://drive.google.com/file/d/1pytI_UB7Z3guansAVduhmghz0K9mxCYZ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

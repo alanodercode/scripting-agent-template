@@ -1,0 +1,29 @@
+{
+ "id": "SW-1522",
+ "original_url": "https://facebook.com/share/v/1CcK49W5Z2",
+ "fetched_at": "2026-11-16T15:52:36+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/share/v/1CcK49W5Z2",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Transform Daily Wellness With IM8 + Free Welcome Kit",
+ "uploader": "IM8",
+ "uploader_id": "61578366411074",
+ "duration": 94.861,
+ "upload_date": "20251205",
+ "extractor": "facebook",
+ "webpage_url": "https://www.facebook.com/61578366411074/videos/853737307202140/?rdid=Nq6yWea0Ias6ltn5&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2Fv%2F1CcK49W5Z2",
+ "view_count": 5654201,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 27138599,
+  "sha1": "60ceba00bd56935acb4279395615ed2701776cc4"
+ },
+ "drive_file": {
+  "id": "1zg5lpPDdU30JsgY2xsx3UJe5V6GaPnfh",
+  "name": "SW-1522.mp4",
+  "bytes": 27138599,
+  "link": "https://drive.google.com/file/d/1zg5lpPDdU30JsgY2xsx3UJe5V6GaPnfh/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

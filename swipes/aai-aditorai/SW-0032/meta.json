@@ -1,0 +1,29 @@
+{
+ "id": "SW-0032",
+ "original_url": "https://instagram.com/reel/DLIJIB0soOp",
+ "fetched_at": "2026-11-16T15:47:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DLIJIB0soOp",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by w1k.b_",
+ "uploader": "W7KTR.MP4",
+ "uploader_id": "1080737072",
+ "channel": "w1k.b_",
+ "upload_date": "20250620",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DLIJIB0soOp",
+ "like_count": 3652,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 968707,
+  "sha1": "c3cb75b17950d5895d17b8ffb600c81750f54684"
+ },
+ "drive_file": {
+  "id": "1gXVRo3YvAkXrvTfM3ObYrYm05L9rXVFT",
+  "name": "SW-0032.mp4",
+  "bytes": 968707,
+  "link": "https://drive.google.com/file/d/1gXVRo3YvAkXrvTfM3ObYrYm05L9rXVFT/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

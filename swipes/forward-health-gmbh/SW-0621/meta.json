@@ -1,0 +1,10 @@
+{
+ "id": "SW-0621",
+ "original_url": "https://app.gethookd.ai/share/ad/201354856?signature=9f4990d5baa3e641f09a6d14e9ec2ee2b470e25e7e52b4919cd8d3935afe8eb9",
+ "fetched_at": "2026-11-16T15:49:39+09:00",
+ "http_status": 200,
+ "final_url": "https://app.gethookd.ai/share/ad/201354856?signature=9f4990d5baa3e641f09a6d14e9ec2ee2b470e25e7e52b4919cd8d3935afe8eb9",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "hookd not downloadable without login"
+}

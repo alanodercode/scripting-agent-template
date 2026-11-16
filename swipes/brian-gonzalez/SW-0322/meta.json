@@ -1,0 +1,11 @@
+{
+ "id": "SW-0322",
+ "original_url": "https://tiktok.com/@roganparody/video/7405900360180616490",
+ "fetched_at": "2026-11-16T15:48:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@roganparody/video/7405900360180616490",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [TikTok] 7405900360180616490: Your IP address is blocked from accessing this post",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7405900360180616490: Your IP address is blocked from accessing this post"
+}

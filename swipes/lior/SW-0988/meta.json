@@ -1,0 +1,29 @@
+{
+ "id": "SW-0988",
+ "original_url": "https://facebook.com/61574197880966/videos/4179587728852897",
+ "fetched_at": "2026-11-16T15:50:56+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/61574197880966/videos/4179587728852897",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "🍼 Hands-Free Baby Cuddles",
+ "uploader": "LIOR",
+ "uploader_id": "61574197880966",
+ "duration": 14.605,
+ "upload_date": "20260109",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/61574197880966/videos/4179587728852897",
+ "view_count": 954992,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1968313,
+  "sha1": "b94ad5d18b897886167c9fe462da4823f65fbe30"
+ },
+ "drive_file": {
+  "id": "1zrWLpDBHIjj9Akt0q_MyoX-S8k4w2vcm",
+  "name": "SW-0988.mp4",
+  "bytes": 1968313,
+  "link": "https://drive.google.com/file/d/1zrWLpDBHIjj9Akt0q_MyoX-S8k4w2vcm/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "SW-1164",
+ "original_url": "https://tiktok.com/@andibratv/video/7423774852949052704",
+ "fetched_at": "2026-11-16T15:51:25+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@andibratv/video/7423774852949052704",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [TikTok] 7423774852949052704: Your IP address is blocked from accessing this post",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp failed: ERROR: [TikTok] 7423774852949052704: Your IP address is blocked from accessing this post"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "SW-0240",
+ "original_url": "https://tiktok.com/@chicago.barber/video/7355622761420557614",
+ "fetched_at": "2026-11-16T15:47:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@chicago.barber/video/7355622761420557614",
+ "content_type": "text/html; charset=utf-8",
+ "title": "#selfmadebarber #freshcuts #freshfade #foryou #barberclippers #wahlcl...",
+ "uploader": "chicago.barber",
+ "uploader_id": "6766309426493408262",
+ "channel": "💈Chicago barber💈",
+ "duration": 9,
+ "upload_date": "20240408",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@chicago.barber/video/7355622761420557614",
+ "view_count": 5400000,
+ "like_count": 68000,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2406524,
+  "sha1": "e97aee9010e9803765f8651d13b99a2b20c6c103"
+ },
+ "drive_file": {
+  "id": "1mbjNhWkuxP9EB1wf-CW8j2dJLTjBIDyv",
+  "name": "SW-0240.mp4",
+  "bytes": 2406524,
+  "link": "https://drive.google.com/file/d/1mbjNhWkuxP9EB1wf-CW8j2dJLTjBIDyv/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

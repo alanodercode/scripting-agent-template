@@ -1,0 +1,31 @@
+{
+ "id": "SW-1736",
+ "original_url": "https://youtube.com/watch?v=2b23XoAlExs",
+ "fetched_at": "2026-11-16T15:53:07+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=2b23XoAlExs",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Premiere Pro : How to Speed Up Audio without Changing Pitch",
+ "uploader": "Adobe in a Minute",
+ "uploader_id": "@Adobeinaminute",
+ "channel": "Adobe in a Minute",
+ "duration": 95,
+ "upload_date": "20200507",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=2b23XoAlExs",
+ "view_count": 303046,
+ "like_count": 4714,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 12717182,
+  "sha1": "cb2c0100306ff3956312f40119464c82be61cc56"
+ },
+ "drive_file": {
+  "id": "1tmBO7UABkUnStwHIECafRVD2bng8aYC8",
+  "name": "SW-1736.mp4",
+  "bytes": 12717182,
+  "link": "https://drive.google.com/file/d/1tmBO7UABkUnStwHIECafRVD2bng8aYC8/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

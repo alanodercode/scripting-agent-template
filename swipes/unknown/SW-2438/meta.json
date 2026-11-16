@@ -1,0 +1,11 @@
+{
+ "id": "SW-2438",
+ "original_url": "https://youtube.com/watch?v=kDcM_xwmP3Q",
+ "fetched_at": "2026-11-16T15:55:18+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=kDcM_xwmP3Q",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] kDcM_xwmP3Q: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extract",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] kDcM_xwmP3Q: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

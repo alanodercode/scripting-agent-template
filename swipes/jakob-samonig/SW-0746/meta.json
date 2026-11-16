@@ -1,0 +1,29 @@
+{
+ "id": "SW-0746",
+ "original_url": "https://instagram.com/p/DTtXaKxke1t",
+ "fetched_at": "2026-11-16T15:50:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DTtXaKxke1t",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by garrettlovesgod",
+ "uploader": "Garrett Neale",
+ "uploader_id": "22239168185",
+ "channel": "garrettlovesgod",
+ "upload_date": "20260119",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DTtXaKxke1t",
+ "like_count": 1413,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3613726,
+  "sha1": "303d67719a8ecbae878039d9ff3b2b099b251ee2"
+ },
+ "drive_file": {
+  "id": "15B06Pn8F-Rnbq0DXqrmFFA9ltaTzpUSq",
+  "name": "SW-0746.mp4",
+  "bytes": 3613726,
+  "link": "https://drive.google.com/file/d/15B06Pn8F-Rnbq0DXqrmFFA9ltaTzpUSq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

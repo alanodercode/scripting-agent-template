@@ -1,0 +1,31 @@
+{
+ "id": "SW-1105",
+ "original_url": "https://tiktok.com/@paramountplus/video/7104741741969952046",
+ "fetched_at": "2026-11-16T15:51:14+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@paramountplus/video/7104741741969952046",
+ "content_type": "text/html; charset=utf-8",
+ "title": "CHOOSE YOUR CHARACTER 🎮 #icarly #hannahstocking",
+ "uploader": "paramountplus",
+ "uploader_id": "6870539264293045253",
+ "channel": "Paramount+",
+ "duration": 15,
+ "upload_date": "20220602",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@paramountplus/video/7104741741969952046",
+ "view_count": 3000000,
+ "like_count": 174800,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2529808,
+  "sha1": "a0a6a168e2c2b2759ce364f14425615bcc70fa98"
+ },
+ "drive_file": {
+  "id": "1cmROexRye_97JzVVKMwNBqtCg_dvw4Mx",
+  "name": "SW-1105.mp4",
+  "bytes": 2529808,
+  "link": "https://drive.google.com/file/d/1cmROexRye_97JzVVKMwNBqtCg_dvw4Mx/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

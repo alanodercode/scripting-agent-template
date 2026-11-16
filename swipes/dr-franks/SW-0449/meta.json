@@ -1,0 +1,31 @@
+{
+ "id": "SW-0449",
+ "original_url": "https://youtube.com/watch?v=kgpTVjrJ_g0",
+ "fetched_at": "2026-11-16T15:49:03+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=kgpTVjrJ_g0",
+ "content_type": "text/html; charset=utf-8",
+ "title": "She Finds Alternate Universe Where Fat Is Beauty, Suddenly Men Wants Her",
+ "uploader": "Mystery Recapped",
+ "uploader_id": "@mysteryrecappedofficial",
+ "channel": "Mystery Recapped",
+ "duration": 742,
+ "upload_date": "20221123",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=kgpTVjrJ_g0",
+ "view_count": 928874,
+ "like_count": 21516,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 54055489,
+  "sha1": "b951ba20a5fe0fbfce98e68159658c1aebaf08d4"
+ },
+ "drive_file": {
+  "id": "11yc4x08cN3oHSWy5ByY98iE4k8KCCURG",
+  "name": "SW-0449.mp4",
+  "bytes": 54055489,
+  "link": "https://drive.google.com/file/d/11yc4x08cN3oHSWy5ByY98iE4k8KCCURG/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

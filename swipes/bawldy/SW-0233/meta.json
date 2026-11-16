@@ -1,0 +1,29 @@
+{
+ "id": "SW-0233",
+ "original_url": "https://instagram.com/reel/DX4NgTpo9eE",
+ "fetched_at": "2026-11-16T15:47:47+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DX4NgTpo9eE",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by thaer_alturk",
+ "uploader": "Thaer Al-Turkmani",
+ "uploader_id": "1204829202",
+ "channel": "thaer_alturk",
+ "upload_date": "20260503",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DX4NgTpo9eE",
+ "like_count": 19247,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2590864,
+  "sha1": "6fdefc7e4745c2a63b14050b30a80f38bb0689fd"
+ },
+ "drive_file": {
+  "id": "1cxL4PGWud_SUz6pR9oSi48ZO9TFR5A4_",
+  "name": "SW-0233.mp4",
+  "bytes": 2590864,
+  "link": "https://drive.google.com/file/d/1cxL4PGWud_SUz6pR9oSi48ZO9TFR5A4_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

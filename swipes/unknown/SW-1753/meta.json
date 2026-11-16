@@ -1,0 +1,20 @@
+{
+ "id": "SW-1753",
+ "original_url": "https://youtube.com/shorts/nQANqeJ6NXY",
+ "fetched_at": "2026-11-16T15:53:11+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/nQANqeJ6NXY",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Draw to Edit with Nano Banana 🤯🍌",
+ "uploader": "Sirio",
+ "uploader_id": "@SirioBerati",
+ "channel": "Sirio",
+ "duration": 52,
+ "upload_date": "20250902",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=nQANqeJ6NXY",
+ "view_count": 8704,
+ "like_count": 431,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] nQANqeJ6NXY: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

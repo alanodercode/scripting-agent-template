@@ -1,0 +1,31 @@
+{
+ "id": "SW-0262",
+ "original_url": "https://tiktok.com/@seniorcitizen2025/video/7578933981459025174",
+ "fetched_at": "2026-11-16T15:47:55+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@seniorcitizen2025/video/7578933981459025174",
+ "content_type": "text/html; charset=utf-8",
+ "title": "3 reasons people talk behind your back #quotemotivation #ukmotivation...",
+ "uploader": "agelessmotivation1985",
+ "uploader_id": "7358001353186427936",
+ "channel": "Ageless Motivation",
+ "duration": 21,
+ "upload_date": "20251201",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@seniorcitizen2025/video/7578933981459025174",
+ "view_count": 140100,
+ "like_count": 9091,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1623806,
+  "sha1": "09fc1e1343234b5646a76c1fedf0ab5977ff3dcd"
+ },
+ "drive_file": {
+  "id": "1XwpGjGh6H4ZZyeZ3JTv4t2ouQOpLQ5P5",
+  "name": "SW-0262.mp4",
+  "bytes": 1623806,
+  "link": "https://drive.google.com/file/d/1XwpGjGh6H4ZZyeZ3JTv4t2ouQOpLQ5P5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

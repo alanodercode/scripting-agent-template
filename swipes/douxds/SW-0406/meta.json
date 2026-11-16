@@ -1,0 +1,29 @@
+{
+ "id": "SW-0406",
+ "original_url": "https://instagram.com/p/C_MV2Yao8oX",
+ "fetched_at": "2026-11-16T15:48:28+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/C_MV2Yao8oX",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bymaximise",
+ "uploader": "maximise",
+ "uploader_id": "39502413193",
+ "channel": "bymaximise",
+ "upload_date": "20240828",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/C_MV2Yao8oX",
+ "like_count": 17410,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 868387,
+  "sha1": "e354f83d1221cb44c59e27f715cf9f2a92b4d166"
+ },
+ "drive_file": {
+  "id": "1lcN0sQ6XcKPmLKEilpFYQhIuP5KzO-i5",
+  "name": "SW-0406.mp4",
+  "bytes": 868387,
+  "link": "https://drive.google.com/file/d/1lcN0sQ6XcKPmLKEilpFYQhIuP5KzO-i5/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

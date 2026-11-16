@@ -1,0 +1,31 @@
+{
+ "id": "SW-0205",
+ "original_url": "https://youtube.com/watch?v=jNsAl6-NWMI",
+ "fetched_at": "2026-11-16T15:47:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=jNsAl6-NWMI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Gold Digger Shames A BALD MAN | Dhar Mann Bonus!",
+ "uploader": "Dhar Mann Bonus",
+ "uploader_id": "@DharMannStudios",
+ "channel": "Dhar Mann Bonus",
+ "duration": 1642,
+ "upload_date": "20250723",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=jNsAl6-NWMI",
+ "view_count": 948140,
+ "like_count": 12202,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 76704144,
+  "sha1": "77d93f0c634f49d17fb13f0bd21c6211214a535a"
+ },
+ "drive_file": {
+  "id": "1ugK6x86vXjOcprn9bMh6H5abN89WTRa_",
+  "name": "SW-0205.mp4",
+  "bytes": 76704144,
+  "link": "https://drive.google.com/file/d/1ugK6x86vXjOcprn9bMh6H5abN89WTRa_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

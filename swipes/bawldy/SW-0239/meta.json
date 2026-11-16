@@ -1,0 +1,31 @@
+{
+ "id": "SW-0239",
+ "original_url": "https://tiktok.com/@askitallnow/video/7488056517183212822",
+ "fetched_at": "2026-11-16T15:47:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@askitallnow/video/7488056517183212822",
+ "content_type": "text/html; charset=utf-8",
+ "title": "What is something more traumatizing than people realize? #redditreadi...",
+ "uploader": "askitallnow",
+ "uploader_id": "7244284105474163739",
+ "channel": "AskItAllNow",
+ "duration": 77,
+ "upload_date": "20250331",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@askitallnow/video/7488056517183212822",
+ "view_count": 140700,
+ "like_count": 7371,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 15837123,
+  "sha1": "fa67d1f6abc7cd3b931f618b32d96907ba5be3c0"
+ },
+ "drive_file": {
+  "id": "1E4LKjnMumA8d7iHq0qXctilLv04H_Csq",
+  "name": "SW-0239.mp4",
+  "bytes": 15837123,
+  "link": "https://drive.google.com/file/d/1E4LKjnMumA8d7iHq0qXctilLv04H_Csq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

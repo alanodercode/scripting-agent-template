@@ -1,0 +1,31 @@
+{
+ "id": "SW-0293",
+ "original_url": "https://youtube.com/watch?v=RoLXscjaWdo",
+ "fetched_at": "2026-11-16T15:48:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=RoLXscjaWdo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "dozeoff - Queen",
+ "uploader": "Music Waves Media",
+ "uploader_id": "@MusicWavesMedia1",
+ "channel": "Music Waves Media",
+ "duration": 155,
+ "upload_date": "20250104",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=RoLXscjaWdo",
+ "view_count": 396,
+ "like_count": 12,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 38764546,
+  "sha1": "b496d20e810d9363125f416a95fc3a1daf210b1d"
+ },
+ "drive_file": {
+  "id": "1anxTfK0Ln32d-_tMtNQ4AGtYCADfALxq",
+  "name": "SW-0293.mp4",
+  "bytes": 38764546,
+  "link": "https://drive.google.com/file/d/1anxTfK0Ln32d-_tMtNQ4AGtYCADfALxq/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

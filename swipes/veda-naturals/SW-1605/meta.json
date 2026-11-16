@@ -1,0 +1,10 @@
+{
+ "id": "SW-1605",
+ "original_url": "https://app.magicbrief.com/ad/e2a4ca22-08c7-4f42-b502-012a8f20a988?redirect=%2Fad%2Fe2a4ca22-08c7-4f42-b502-012a8f20a988",
+ "fetched_at": "2026-11-16T15:52:48+09:00",
+ "http_status": 404,
+ "final_url": "https://app.magicbrief.com/ad/e2a4ca22-08c7-4f42-b502-012a8f20a988?redirect=%2Fad%2Fe2a4ca22-08c7-4f42-b502-012a8f20a988",
+ "content_type": "text/html; charset=utf-8",
+ "library_status": "LOGIN_WALL",
+ "library_note": "magicbrief not downloadable without login"
+}

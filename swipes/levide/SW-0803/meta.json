@@ -1,0 +1,29 @@
+{
+ "id": "SW-0803",
+ "original_url": "https://facebook.com/share/r/1CkKBqsFn1",
+ "fetched_at": "2026-11-16T15:50:14+09:00",
+ "http_status": 400,
+ "final_url": "https://www.facebook.com/share/r/1CkKBqsFn1",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Customer Rating 4.8/5+ Stars!🌟150,000+ Reviews!",
+ "uploader": "Levide Therapy",
+ "uploader_id": "61558444598259",
+ "duration": 32.933,
+ "upload_date": "20260127",
+ "extractor": "facebook",
+ "webpage_url": "https://m.facebook.com/watch/?v=1494127772284707&_rdr",
+ "view_count": 28088,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 869680,
+  "sha1": "4c937e8e2e60f9cc7442446540ebc0d5e4f0304b"
+ },
+ "drive_file": {
+  "id": "12mNi1T8I4sIj-WzQD-k8JcnTacKbJiab",
+  "name": "SW-0803.mp4",
+  "bytes": 869680,
+  "link": "https://drive.google.com/file/d/12mNi1T8I4sIj-WzQD-k8JcnTacKbJiab/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2298",
+ "original_url": "https://youtube.com/watch?v=3c1P2EKevGo",
+ "fetched_at": "2026-11-16T15:54:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=3c1P2EKevGo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Stop trying to be retarded and be retarded",
+ "uploader": "Elisha Long",
+ "uploader_id": "@ElishaLong",
+ "channel": "Elisha Long",
+ "duration": 1715,
+ "upload_date": "20250623",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=3c1P2EKevGo",
+ "view_count": 94261,
+ "like_count": 5490,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 3c1P2EKevGo: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

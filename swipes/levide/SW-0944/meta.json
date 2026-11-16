@@ -1,0 +1,31 @@
+{
+ "id": "SW-0944",
+ "original_url": "https://vt.tiktok.com/ZSPjr4TRX",
+ "fetched_at": "2026-11-16T15:50:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@/video/6954179432110214405?_r=1&_d=secCgYIASAHKAESPgo8HNYjaJ2v50yfZhBnVX%2BLw6DBbZoNdQS10Cf8r42u3Wo%2BqsTG5waXmRQCnPBEyzzcbkqQs5WWdnJi0D80GgA%3D&u_code=eic17g3h9cj7ga&share_item_id=6954179432110214405&timestamp=1765431216&utm_campaign=client_share&utm_source=short_fallback&share_app_id=1233",
+ "content_type": "text/html; charset=utf-8",
+ "title": "My mom puts everyone 1st. I feel so blessed to be able to do somethin...",
+ "uploader": "callmejessthemess",
+ "uploader_id": "6796418962436932613",
+ "channel": "Jessica Snowdeal",
+ "duration": 59,
+ "upload_date": "20210423",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@/video/6954179432110214405?_r=1&_d=secCgYIASAHKAESPgo8wgKQTN%2B1m%2B1lygkRAQAPyziW0os8MQBBgpjz%2FCvvUiaHbVe%2FQcG5tNcnpqdXxGxwwkgTlPa4Vr1HNA4AGgA%3D&u_code=eic17g3h9cj7ga&share_item_id=6954179432110214405&timestamp=1765431216&utm_campaign=client_share&utm_source=short_fallback&share_app_id=1233",
+ "view_count": 1800000,
+ "like_count": 149700,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6285055,
+  "sha1": "e454efd65fd43e23512d931bb4a8dd723b899bc1"
+ },
+ "drive_file": {
+  "id": "1O94EciNLczRtaZ-qCsFPt45pmPiAr01V",
+  "name": "SW-0944.mp4",
+  "bytes": 6285055,
+  "link": "https://drive.google.com/file/d/1O94EciNLczRtaZ-qCsFPt45pmPiAr01V/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

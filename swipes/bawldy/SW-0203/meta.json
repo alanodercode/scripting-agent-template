@@ -1,0 +1,31 @@
+{
+ "id": "SW-0203",
+ "original_url": "https://youtube.com/shorts/sEB6Q7X41tM",
+ "fetched_at": "2026-11-16T15:47:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/sEB6Q7X41tM",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Struggling with rocking the bald look?",
+ "uploader": "Money Mitch Channel",
+ "uploader_id": "@BrandenMitch",
+ "channel": "Money Mitch Channel",
+ "duration": 22,
+ "upload_date": "20220930",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=sEB6Q7X41tM",
+ "view_count": 243900,
+ "like_count": 2352,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1518421,
+  "sha1": "e9bf62fd15eb58d51f8e6a37daaaeea113b96e62"
+ },
+ "drive_file": {
+  "id": "1LUyE4hhMbkv3f0EcX4cU_4TlAsnSrT0E",
+  "name": "SW-0203.mp4",
+  "bytes": 1518421,
+  "link": "https://drive.google.com/file/d/1LUyE4hhMbkv3f0EcX4cU_4TlAsnSrT0E/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

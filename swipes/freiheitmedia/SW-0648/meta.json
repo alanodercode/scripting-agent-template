@@ -1,0 +1,31 @@
+{
+ "id": "SW-0648",
+ "original_url": "https://tiktok.com/@reapez/video/7630021325486148896",
+ "fetched_at": "2026-11-16T15:49:45+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@reapez/video/7630021325486148896",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Hahahaha Mega ",
+ "uploader": "reapez",
+ "uploader_id": "7302071697807737888",
+ "channel": "Reapez",
+ "duration": 12,
+ "upload_date": "20260418",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@reapez/video/7630021325486148896",
+ "view_count": 2700000,
+ "like_count": 2253,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 2167975,
+  "sha1": "c09ca24f364ec2db7aa55c062454320aee83d3ee"
+ },
+ "drive_file": {
+  "id": "1oDkX4j9WXZzCa6d9kOgYdevRhnbj0R_a",
+  "name": "SW-0648.mp4",
+  "bytes": 2167975,
+  "link": "https://drive.google.com/file/d/1oDkX4j9WXZzCa6d9kOgYdevRhnbj0R_a/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

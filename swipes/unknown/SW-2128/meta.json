@@ -1,0 +1,20 @@
+{
+ "id": "SW-2128",
+ "original_url": "https://youtube.com/shorts/eC8wfWc3dVU",
+ "fetched_at": "2026-11-16T15:53:48+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/eC8wfWc3dVU",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Editing Workflow Hacks 💻✨#editing #videography #filmmaking #premierepro",
+ "uploader": "Gaku Lange",
+ "uploader_id": "@GakuLange",
+ "channel": "Gaku Lange",
+ "duration": 35,
+ "upload_date": "20240806",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=eC8wfWc3dVU",
+ "view_count": 864594,
+ "like_count": 39061,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] eC8wfWc3dVU: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

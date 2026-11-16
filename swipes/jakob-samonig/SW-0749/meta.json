@@ -1,0 +1,29 @@
+{
+ "id": "SW-0749",
+ "original_url": "https://instagram.com/reel/DUy6RlFkia6",
+ "fetched_at": "2026-11-16T15:50:04+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DUy6RlFkia6",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by tech.unicorn",
+ "uploader": "Delia Lazarescu",
+ "uploader_id": "38933058811",
+ "channel": "tech.unicorn",
+ "upload_date": "20260215",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DUy6RlFkia6",
+ "like_count": 1826,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 344718,
+  "sha1": "50773044845332ef91c11904dce8118f6e4fbf8c"
+ },
+ "drive_file": {
+  "id": "1A7qIWMvZNfupJ3lXD3hW1dqWRdDhjaTS",
+  "name": "SW-0749.mp4",
+  "bytes": 344718,
+  "link": "https://drive.google.com/file/d/1A7qIWMvZNfupJ3lXD3hW1dqWRdDhjaTS/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

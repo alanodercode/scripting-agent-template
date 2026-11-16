@@ -1,0 +1,19 @@
+{
+ "id": "SW-2331",
+ "original_url": "https://youtube.com/watch?v=zcID_MXIaZI",
+ "fetched_at": "2026-11-16T15:54:54+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=zcID_MXIaZI",
+ "content_type": "text/html; charset=utf-8",
+ "title": "я не счастлив - Ultra Slowed Remix",
+ "uploader": "STAKILLAZ",
+ "channel": "STAKILLAZ",
+ "duration": 178,
+ "upload_date": "20260716",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=zcID_MXIaZI",
+ "view_count": 827853,
+ "like_count": 12956,
+ "library_status": "DEAD",
+ "library_note": "ERROR: [youtube] zcID_MXIaZI: This video is not available"
+}

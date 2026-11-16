@@ -1,0 +1,11 @@
+{
+ "id": "SW-0404",
+ "original_url": "https://youtube.com/playlist?list=PLAB2o5Sn-uF8w2Z9bAWYQ830byurTF3KS",
+ "fetched_at": "2026-11-16T15:48:27+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/playlist?list=PLAB2o5Sn-uF8w2Z9bAWYQ830byurTF3KS",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] ufppWN-akow: Private video",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] ufppWN-akow: Private video"
+}

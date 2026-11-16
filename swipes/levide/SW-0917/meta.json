@@ -1,0 +1,31 @@
+{
+ "id": "SW-0917",
+ "original_url": "https://tiktok.com/@elevatepulsex/video/7572708680613793045",
+ "fetched_at": "2026-11-16T15:50:37+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@elevatepulsex/video/7572708680613793045",
+ "content_type": "text/html; charset=utf-8",
+ "title": "These 3 Habits Are Silently Destroying Your Life… Stop Them TODAY. #L...",
+ "uploader": "elevatepulsex",
+ "uploader_id": "7515409983397676040",
+ "channel": "Elevate Pulse X",
+ "duration": 48,
+ "upload_date": "20251114",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@elevatepulsex/video/7572708680613793045",
+ "view_count": 173100,
+ "like_count": 13700,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8232308,
+  "sha1": "77465ac119e93585e1651418cfeb4e328b6987a2"
+ },
+ "drive_file": {
+  "id": "1D2juzhWHVSgFLStlGLGkxxkc0jtLRyKB",
+  "name": "SW-0917.mp4",
+  "bytes": 8232308,
+  "link": "https://drive.google.com/file/d/1D2juzhWHVSgFLStlGLGkxxkc0jtLRyKB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

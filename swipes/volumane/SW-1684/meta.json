@@ -1,0 +1,29 @@
+{
+ "id": "SW-1684",
+ "original_url": "https://instagram.com/p/DCcWWWqgONY",
+ "fetched_at": "2026-11-16T15:52:59+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DCcWWWqgONY",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by tryevolv",
+ "uploader": "EVOLV",
+ "uploader_id": "64379399791",
+ "channel": "tryevolv",
+ "upload_date": "20241116",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DCcWWWqgONY",
+ "like_count": 51,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1695147,
+  "sha1": "4def577c756be6304824ccf399454c9e54241a1b"
+ },
+ "drive_file": {
+  "id": "1JsMnNMU9Voay7Y0GlgsoVmtB1K0N-7YF",
+  "name": "SW-1684.mp4",
+  "bytes": 1695147,
+  "link": "https://drive.google.com/file/d/1JsMnNMU9Voay7Y0GlgsoVmtB1K0N-7YF/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

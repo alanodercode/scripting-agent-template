@@ -1,0 +1,21 @@
+{
+ "id": "SW-0357",
+ "original_url": "file:///workspace/aditor/production/dailybiolabs/dbl-010/swipe/swipe-010.mp4",
+ "fetched_at": "2026-11-16T15:48:17+09:00",
+ "http_status": null,
+ "final_url": null,
+ "content_type": null,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 21842780,
+  "sha1": "d1d8bc13d300dfadcba9b48c50d048da35c0f236"
+ },
+ "drive_file": {
+  "id": "1XJBcxb2kOdX9TE3igrGeRcN6qNt7BMS3",
+  "name": "SW-0357.mp4",
+  "bytes": 21842780,
+  "link": "https://drive.google.com/file/d/1XJBcxb2kOdX9TE3igrGeRcN6qNt7BMS3/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

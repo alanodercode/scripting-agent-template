@@ -1,0 +1,11 @@
+{
+ "id": "SW-1153",
+ "original_url": "https://instagram.com/reel/DHwEv25PwsT",
+ "fetched_at": "2026-11-16T15:51:23+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DHwEv25PwsT",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [Instagram] DHwEv25PwsT: Instagram sent an empty media response. Check if this post is accessible in your browser without being logged-in. If it is not, then use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to",
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [Instagram] DHwEv25PwsT: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2272",
+ "original_url": "https://youtube.com/watch?v=X7HmW0FGsuM",
+ "fetched_at": "2026-11-16T15:54:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=X7HmW0FGsuM",
+ "content_type": "text/html; charset=utf-8",
+ "title": "TOKEN2049 Singapore 2024 Trailer | 18-19 September",
+ "uploader": "TOKEN2049",
+ "uploader_id": "@TOKEN2049",
+ "channel": "TOKEN2049",
+ "duration": 46,
+ "upload_date": "20240624",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=X7HmW0FGsuM",
+ "view_count": 16954,
+ "like_count": 153,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] X7HmW0FGsuM: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

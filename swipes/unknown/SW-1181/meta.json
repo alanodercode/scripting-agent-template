@@ -1,0 +1,30 @@
+{
+ "id": "SW-1181",
+ "original_url": "https://youtube.com/watch?v=qD9AheDpjoo",
+ "fetched_at": "2026-11-16T15:51:31+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=qD9AheDpjoo",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Get A Way",
+ "uploader": "Maxx - Topic",
+ "channel": "Maxx - Topic",
+ "duration": 227,
+ "upload_date": "20180811",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=qD9AheDpjoo",
+ "view_count": 28554656,
+ "like_count": 258674,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 8100473,
+  "sha1": "07b69061fcd0d7f953ecc9119529d9fe82c653db"
+ },
+ "drive_file": {
+  "id": "1Je_4CVLBUO-GZJ1zJCVOEyTAUf3JQbEu",
+  "name": "SW-1181.mp4",
+  "bytes": 8100473,
+  "link": "https://drive.google.com/file/d/1Je_4CVLBUO-GZJ1zJCVOEyTAUf3JQbEu/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

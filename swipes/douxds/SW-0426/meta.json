@@ -1,0 +1,31 @@
+{
+ "id": "SW-0426",
+ "original_url": "https://youtube.com/watch?v=7V0DuANCdec",
+ "fetched_at": "2026-11-16T15:48:35+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=7V0DuANCdec",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Brent Faiyaz - FTW (Summer In London) Official Video",
+ "uploader": "Brent Faiyaz",
+ "uploader_id": "@thebrentfaiyaz",
+ "channel": "Brent Faiyaz",
+ "duration": 217,
+ "upload_date": "20190911",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=7V0DuANCdec",
+ "view_count": 25976152,
+ "like_count": 329279,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 29845074,
+  "sha1": "08f786c77f3137a37d8944b5dc26e15d1bf2bac5"
+ },
+ "drive_file": {
+  "id": "1lRW7qW4sTFb3AyIeJ93GgCSJKVnEDhIe",
+  "name": "SW-0426.mp4",
+  "bytes": 29845074,
+  "link": "https://drive.google.com/file/d/1lRW7qW4sTFb3AyIeJ93GgCSJKVnEDhIe/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,11 @@
+{
+ "id": "SW-0434",
+ "original_url": "https://youtube.com/shorts/rhi-LdqM8Wk",
+ "fetched_at": "2026-11-16T15:48:41+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/rhi-LdqM8Wk",
+ "content_type": "text/html; charset=utf-8",
+ "ytdlp_error": "ERROR: [youtube] rhi-LdqM8Wk: Video unavailable",
+ "library_status": "LINK_ONLY",
+ "library_note": "YouTube “Video unavailable” (not confirmed deleted; same treatment as SW-0277)"
+}

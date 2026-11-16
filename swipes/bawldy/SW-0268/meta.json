@@ -1,0 +1,31 @@
+{
+ "id": "SW-0268",
+ "original_url": "https://tiktok.com/@talking_objects_/video/7605762294395522326",
+ "fetched_at": "2026-11-16T15:47:57+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@talking_objects_/video/7605762294395522326",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Your Stomach Gives You Real Advice 🫃🔥 #fyp #health #body #digest #nut...",
+ "uploader": "talking_objects_",
+ "uploader_id": "7494373304988779542",
+ "channel": "Daily Memes",
+ "duration": 8,
+ "upload_date": "20260212",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@talking_objects_/video/7605762294395522326",
+ "view_count": 1025,
+ "like_count": 85,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 411709,
+  "sha1": "66be5c87f6040342dedd6ecfc1eecdbe0f6b5a42"
+ },
+ "drive_file": {
+  "id": "1zRxP_r1f-PzYGqG2rL5qkD6Z1hdvPSAM",
+  "name": "SW-0268.mp4",
+  "bytes": 411709,
+  "link": "https://drive.google.com/file/d/1zRxP_r1f-PzYGqG2rL5qkD6Z1hdvPSAM/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-0780",
+ "original_url": "https://instagram.com/reel/DIuMTbdzCVQ",
+ "fetched_at": "2026-11-16T15:50:09+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DIuMTbdzCVQ",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by jonlajoiecomedy",
+ "uploader": "Jon Lajoie",
+ "uploader_id": "30088819",
+ "channel": "jonlajoiecomedy",
+ "upload_date": "20250421",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DIuMTbdzCVQ",
+ "like_count": 1407352,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 17451582,
+  "sha1": "ea99af59aacb30a5d1875de17c5f3c61899395f1"
+ },
+ "drive_file": {
+  "id": "17yIkxzGNFngVvDDtMXkSxPV5Eg_oeIlB",
+  "name": "SW-0780.mp4",
+  "bytes": 17451582,
+  "link": "https://drive.google.com/file/d/17yIkxzGNFngVvDDtMXkSxPV5Eg_oeIlB/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

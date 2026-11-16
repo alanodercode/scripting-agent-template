@@ -1,0 +1,29 @@
+{
+ "id": "SW-1338",
+ "original_url": "https://facebook.com/terrahealthproducts/videos/1299705054545147",
+ "fetched_at": "2026-11-16T15:52:08+09:00",
+ "http_status": 200,
+ "final_url": "https://www.facebook.com/terrahealthproducts/videos/1299705054545147",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Unlock Natural Pain Relief with Liposomal Curcumin",
+ "uploader": "Terra Health Essentials",
+ "uploader_id": "100039988214497",
+ "duration": 63.181,
+ "upload_date": "20241025",
+ "extractor": "facebook",
+ "webpage_url": "https://facebook.com/terrahealthproducts/videos/1299705054545147",
+ "view_count": 384467,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1552106,
+  "sha1": "e090dfa74051deb3e7691e9aba0c373bef75b763"
+ },
+ "drive_file": {
+  "id": "1jQb3QAv07ZDJAbpxuYkH_F2ghx38KG4F",
+  "name": "SW-1338.mp4",
+  "bytes": 1552106,
+  "link": "https://drive.google.com/file/d/1jQb3QAv07ZDJAbpxuYkH_F2ghx38KG4F/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

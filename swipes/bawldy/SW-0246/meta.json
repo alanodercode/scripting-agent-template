@@ -1,0 +1,31 @@
+{
+ "id": "SW-0246",
+ "original_url": "https://tiktok.com/@dontknowhowbutlove2clean/video/7087700090307267886",
+ "fetched_at": "2026-11-16T15:47:50+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@dontknowhowbutlove2clean/video/7087700090307267886",
+ "content_type": "text/html; charset=utf-8",
+ "title": "I used to get frustrated finding leftover hairs days later, but then ...",
+ "uploader": "dontknowhowbutlove2clean",
+ "uploader_id": "7046995377136665646",
+ "channel": "Let’s Learn to Clean",
+ "duration": 31,
+ "upload_date": "20220417",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@dontknowhowbutlove2clean/video/7087700090307267886",
+ "view_count": 1834,
+ "like_count": 18,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5280770,
+  "sha1": "41aaaa7936c1ca6c1e97d35b557c33665f76cf81"
+ },
+ "drive_file": {
+  "id": "1q-E9Tg7ceMpzVHh7Gpn24YXomCd3HLfA",
+  "name": "SW-0246.mp4",
+  "bytes": 5280770,
+  "link": "https://drive.google.com/file/d/1q-E9Tg7ceMpzVHh7Gpn24YXomCd3HLfA/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

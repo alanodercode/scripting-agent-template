@@ -1,0 +1,29 @@
+{
+ "id": "SW-1321",
+ "original_url": "https://instagram.com/p/DSCvOOdiOG_",
+ "fetched_at": "2026-11-16T15:52:05+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/DSCvOOdiOG_",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by werbeartikel.felix",
+ "uploader": "Felix | Werbeartikel, aber geil",
+ "uploader_id": "72498511510",
+ "channel": "werbeartikel.felix",
+ "upload_date": "20251209",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/DSCvOOdiOG_",
+ "like_count": 8752,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5950403,
+  "sha1": "f02e72fe81bbb90dfea535f18b1b645c4c3b72e6"
+ },
+ "drive_file": {
+  "id": "1jHNA8gktCZw61lu72Z4Cj6qb2KMv2w9W",
+  "name": "SW-1321.mp4",
+  "bytes": 5950403,
+  "link": "https://drive.google.com/file/d/1jHNA8gktCZw61lu72Z4Cj6qb2KMv2w9W/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "SW-2472",
+ "original_url": "https://cdn.tryatria.com/adfiles/m1088071797403397__GIJV4wNKbk.mp4",
+ "fetched_at": "2026-11-16T15:55:28+09:00",
+ "http_status": 200,
+ "final_url": "https://cdn.tryatria.com/adfiles/m1088071797403397__GIJV4wNKbk.mp4",
+ "content_type": "video/mp4",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 42437626,
+  "sha1": "dfb214a95ca467be7b0137df9e99a42a1550c81b"
+ },
+ "drive_file": {
+  "id": "1p2xzza0d7Tre0akzHXJFT4hkrYgpkPP_",
+  "name": "SW-2472.mp4",
+  "bytes": 42437626,
+  "link": "https://drive.google.com/file/d/1p2xzza0d7Tre0akzHXJFT4hkrYgpkPP_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

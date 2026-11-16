@@ -1,0 +1,29 @@
+{
+ "id": "SW-1790",
+ "original_url": "https://instagram.com/reel/DA87q4Sxyu-",
+ "fetched_at": "2026-11-16T15:53:16+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DA87q4Sxyu-",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by pinkbox.studio",
+ "uploader": "THE BEST STUDIO EVAR",
+ "uploader_id": "44009939912",
+ "channel": "pinkbox.studio",
+ "upload_date": "20241010",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DA87q4Sxyu-",
+ "like_count": 77337,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1168490,
+  "sha1": "5d39929fc35c27e24a246e0473bd1ba8a704f076"
+ },
+ "drive_file": {
+  "id": "12-9uylsv0F6P9bMElJuD5VMrDywgMv_L",
+  "name": "SW-1790.mp4",
+  "bytes": 1168490,
+  "link": "https://drive.google.com/file/d/12-9uylsv0F6P9bMElJuD5VMrDywgMv_L/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

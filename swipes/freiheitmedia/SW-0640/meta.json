@@ -1,0 +1,31 @@
+{
+ "id": "SW-0640",
+ "original_url": "https://tiktok.com/@kii_imi/video/7623033201220521248",
+ "fetched_at": "2026-11-16T15:49:42+09:00",
+ "http_status": 200,
+ "final_url": "https://www.tiktok.com/@kii_imi/video/7623033201220521248",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Nach dem Sport, viel Stress oder einfach im Alltag..dein Körper verli...",
+ "uploader": "kii_imi",
+ "uploader_id": "7154644482133672966",
+ "channel": "Kimi ✨",
+ "duration": 11,
+ "upload_date": "20260330",
+ "extractor": "TikTok",
+ "webpage_url": "https://www.tiktok.com/@kii_imi/video/7623033201220521248",
+ "view_count": 2500000,
+ "like_count": 829,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1301366,
+  "sha1": "652c8837a9ac90fd7e578b63dc803b5eddaf58b0"
+ },
+ "drive_file": {
+  "id": "1G71UYcF-UvrmVmdPnANUYKGqX6HlwxSW",
+  "name": "SW-0640.mp4",
+  "bytes": 1301366,
+  "link": "https://drive.google.com/file/d/1G71UYcF-UvrmVmdPnANUYKGqX6HlwxSW/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "SW-2553",
+ "original_url": "https://instagram.com/reel/CtfYXw_LbcX",
+ "fetched_at": "2026-11-16T15:55:51+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/CtfYXw_LbcX",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by bedroskeuilian",
+ "uploader": "Bedros Keuilian",
+ "uploader_id": "1483818973",
+ "channel": "bedroskeuilian",
+ "upload_date": "20230615",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/CtfYXw_LbcX",
+ "like_count": 15376,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 5346837,
+  "sha1": "852e1a3fe927c62eaf0de2bcb58d6926a59b8140"
+ },
+ "drive_file": {
+  "id": "1IxhoIezdZDO0It8hLMmZ1ep-2jubcO42",
+  "name": "SW-2553.mp4",
+  "bytes": 5346837,
+  "link": "https://drive.google.com/file/d/1IxhoIezdZDO0It8hLMmZ1ep-2jubcO42/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

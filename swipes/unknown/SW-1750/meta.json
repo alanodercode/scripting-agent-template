@@ -1,0 +1,20 @@
+{
+ "id": "SW-1750",
+ "original_url": "https://youtube.com/shorts/6IkF7Z-rl50",
+ "fetched_at": "2026-11-16T15:53:10+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/6IkF7Z-rl50",
+ "content_type": "text/html; charset=utf-8",
+ "title": "When someone rubs you the wrong way #comedy #skits #comedyshorts #comedyvideos #shorts",
+ "uploader": "that's a bad idea",
+ "uploader_id": "@thats_a_bad_idea",
+ "channel": "that's a bad idea",
+ "duration": 60,
+ "upload_date": "20230928",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=6IkF7Z-rl50",
+ "view_count": 1440863,
+ "like_count": 118429,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 6IkF7Z-rl50: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

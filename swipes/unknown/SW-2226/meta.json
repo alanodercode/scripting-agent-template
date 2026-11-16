@@ -1,0 +1,20 @@
+{
+ "id": "SW-2226",
+ "original_url": "https://youtube.com/watch?v=yx0k0A1WPRw",
+ "fetched_at": "2026-11-16T15:54:06+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=yx0k0A1WPRw",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Wir bewerten die Outfits auf der Pitti Uomo 109 | Tag 2",
+ "uploader": "Der Stilberater | Justus Hansen",
+ "uploader_id": "@derstilberater",
+ "channel": "Der Stilberater | Justus Hansen",
+ "duration": 854,
+ "upload_date": "20260120",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=yx0k0A1WPRw",
+ "view_count": 7661,
+ "like_count": 221,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] yx0k0A1WPRw: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

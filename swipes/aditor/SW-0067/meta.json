@@ -1,0 +1,29 @@
+{
+ "id": "SW-0067",
+ "original_url": "https://instagram.com/p/Def_oOUzJeS",
+ "fetched_at": "2026-11-16T15:47:17+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/Def_oOUzJeS",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by tenfoldmarc",
+ "uploader": "Marc Cleroux",
+ "uploader_id": "80462658566",
+ "channel": "tenfoldmarc",
+ "upload_date": "20261015",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/p/Def_oOUzJeS",
+ "like_count": 3007,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 1074228,
+  "sha1": "87ab4af1e4ce32672d2e2cd0457076179b09e7db"
+ },
+ "drive_file": {
+  "id": "1gHMKwEbeBMppfdMtZyNG-fIYEVwLNezb",
+  "name": "SW-0067.mp4",
+  "bytes": 1074228,
+  "link": "https://drive.google.com/file/d/1gHMKwEbeBMppfdMtZyNG-fIYEVwLNezb/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

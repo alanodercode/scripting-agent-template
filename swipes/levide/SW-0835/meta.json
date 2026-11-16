@@ -1,0 +1,29 @@
+{
+ "id": "SW-0835",
+ "original_url": "https://instagram.com/reel/DbOq832MD4z",
+ "fetched_at": "2026-11-16T15:50:21+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DbOq832MD4z",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by julz.in.motion",
+ "uploader": "julia grosso",
+ "uploader_id": "27775483053",
+ "channel": "julz.in.motion",
+ "upload_date": "20260725",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DbOq832MD4z",
+ "like_count": 8179,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3812505,
+  "sha1": "ba323111ec8c6803d0a8f00cb12988e1f1805bc9"
+ },
+ "drive_file": {
+  "id": "1w5MISE6vzikZsZVH4KVAAkrZUe7axlIQ",
+  "name": "SW-0835.mp4",
+  "bytes": 3812505,
+  "link": "https://drive.google.com/file/d/1w5MISE6vzikZsZVH4KVAAkrZUe7axlIQ/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

@@ -1,0 +1,20 @@
+{
+ "id": "SW-2296",
+ "original_url": "https://youtube.com/watch?v=dbOFg2pMz74",
+ "fetched_at": "2026-11-16T15:54:36+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=dbOFg2pMz74",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Being retarded makes you more confident than 99% of men",
+ "uploader": "Elisha Long",
+ "uploader_id": "@ElishaLong",
+ "channel": "Elisha Long",
+ "duration": 1753,
+ "upload_date": "20250519",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=dbOFg2pMz74",
+ "view_count": 269965,
+ "like_count": 12104,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] dbOFg2pMz74: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

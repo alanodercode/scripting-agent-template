@@ -1,0 +1,11 @@
+{
+ "id": "SW-1534",
+ "original_url": "https://instagram.com/p/C4cfyUegU66",
+ "fetched_at": "2026-11-16T15:52:38+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/p/C4cfyUegU66",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "ytdlp_error": "ERROR: [Instagram] C4cfyUegU66: There is no video in this post",
+ "library_status": "LINK_ONLY",
+ "library_note": "yt-dlp failed: ERROR: [Instagram] C4cfyUegU66: There is no video in this post"
+}

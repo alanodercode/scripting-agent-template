@@ -1,0 +1,29 @@
+{
+ "id": "SW-0100",
+ "original_url": "https://instagram.com/reel/DY2JmUANPpl",
+ "fetched_at": "2026-11-16T15:47:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DY2JmUANPpl",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by williamscxtt",
+ "uploader": "William Scott",
+ "uploader_id": "202493216",
+ "channel": "williamscxtt",
+ "upload_date": "20260527",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DY2JmUANPpl",
+ "like_count": 692485,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3932497,
+  "sha1": "071c0660f564e072abda6aa15445681788b9f499"
+ },
+ "drive_file": {
+  "id": "1MdNaPNQ3XP68BL8XO89RehKH-Z8wTrtz",
+  "name": "SW-0100.mp4",
+  "bytes": 3932497,
+  "link": "https://drive.google.com/file/d/1MdNaPNQ3XP68BL8XO89RehKH-Z8wTrtz/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}

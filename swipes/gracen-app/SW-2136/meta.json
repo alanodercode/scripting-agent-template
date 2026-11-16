@@ -1,0 +1,20 @@
+{
+ "id": "SW-2136",
+ "original_url": "https://youtube.com/shorts/l9ScGT5WIBc",
+ "fetched_at": "2026-11-16T15:53:49+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/shorts/l9ScGT5WIBc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "The Penguin That Left Its Group and Walked Toward the Mountains",
+ "uploader": "VidXiv",
+ "uploader_id": "@VidXiv",
+ "channel": "VidXiv",
+ "duration": 22,
+ "upload_date": "20260121",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=l9ScGT5WIBc",
+ "view_count": 785930,
+ "like_count": 15216,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] l9ScGT5WIBc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

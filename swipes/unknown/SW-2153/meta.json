@@ -1,0 +1,20 @@
+{
+ "id": "SW-2153",
+ "original_url": "https://youtube.com/watch?v=9kWeAhMponc",
+ "fetched_at": "2026-11-16T15:53:52+09:00",
+ "http_status": 200,
+ "final_url": "https://www.youtube.com/watch?v=9kWeAhMponc",
+ "content_type": "text/html; charset=utf-8",
+ "title": "Google can't tell real websites from scams anymore 😂",
+ "uploader": "Louis Rossmann",
+ "uploader_id": "@rossmanngroup",
+ "channel": "Louis Rossmann",
+ "duration": 818,
+ "upload_date": "20260305",
+ "extractor": "youtube",
+ "webpage_url": "https://www.youtube.com/watch?v=9kWeAhMponc",
+ "view_count": 182076,
+ "like_count": 14291,
+ "library_status": "LOGIN_WALL",
+ "library_note": "yt-dlp needs login/cookies: ERROR: [youtube] 9kWeAhMponc: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  http"
+}

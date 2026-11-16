@@ -1,0 +1,29 @@
+{
+ "id": "SW-0099",
+ "original_url": "https://instagram.com/reel/DOzdrn8DwU3",
+ "fetched_at": "2026-11-16T15:47:24+09:00",
+ "http_status": 200,
+ "final_url": "https://www.instagram.com/reel/DOzdrn8DwU3",
+ "content_type": "text/html; charset=\"utf-8\"",
+ "title": "Video by creatorstrategies",
+ "uploader": "Creator Strategies",
+ "uploader_id": "72908272924",
+ "channel": "creatorstrategies",
+ "upload_date": "20250920",
+ "extractor": "Instagram",
+ "webpage_url": "https://instagram.com/reel/DOzdrn8DwU3",
+ "like_count": 8750,
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 3578223,
+  "sha1": "5269bc72bb9ae3fc523fb1403cd5615b9f911751"
+ },
+ "drive_file": {
+  "id": "1QrBeE7AXBhbXLqp_A_2-bFyavQsDgaEO",
+  "name": "SW-0099.mp4",
+  "bytes": 3578223,
+  "link": "https://drive.google.com/file/d/1QrBeE7AXBhbXLqp_A_2-bFyavQsDgaEO/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive"
+}
