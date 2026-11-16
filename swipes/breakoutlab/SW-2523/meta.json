@@ -17,6 +17,6 @@
   "link": "https://drive.google.com/file/d/1DCq-qcfqVz8OVX0N7tlp5xMr1qbjoc3d/view",
   "note": "H.264 re-encode of local original (original >100MB upload limit)"
  },
- "library_status": "LINK_ONLY",
- "library_note": "downloaded locally but not uploaded (over 100MB UploadFile limit)"
+ "library_status": "CACHED",
+ "library_note": "cached in Drive (H.264 re-encode: original >100MB upload limit)"
 }

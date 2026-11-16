@@ -10,6 +10,13 @@
   "bytes": 142989419,
   "sha1": "ec9db195ded014e5888443fbbc43f06bdc4302fb"
  },
- "library_status": "LINK_ONLY",
- "library_note": "downloaded locally but not uploaded (over 100MB UploadFile limit)"
+ "drive_file": {
+  "id": "1A7bkZcwWeHThNVhJC3JOg3snSty4od-B",
+  "name": "SW-2533.mp4",
+  "bytes": 56571951,
+  "link": "https://drive.google.com/file/d/1A7bkZcwWeHThNVhJC3JOg3snSty4od-B/view",
+  "note": "H.264 re-encode of local original (original >100MB upload limit)"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive (H.264 re-encode: original >100MB upload limit)"
 }

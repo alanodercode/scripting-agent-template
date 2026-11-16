@@ -10,6 +10,13 @@
   "bytes": 118223846,
   "sha1": "3c3ad4410f28a17ac0deae0107b151b8c5a54b75"
  },
- "library_status": "LINK_ONLY",
- "library_note": "downloaded locally but not uploaded (over 100MB UploadFile limit)"
+ "drive_file": {
+  "id": "1H5KAIFy6EU_GfORinmv8buE7A0KPL20r",
+  "name": "SW-2525.mp4",
+  "bytes": 75960618,
+  "link": "https://drive.google.com/file/d/1H5KAIFy6EU_GfORinmv8buE7A0KPL20r/view",
+  "note": "H.264 re-encode of local original (original >100MB upload limit)"
+ },
+ "library_status": "CACHED",
+ "library_note": "cached in Drive (H.264 re-encode: original >100MB upload limit)"
 }
