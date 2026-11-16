@@ -5,6 +5,12 @@
  "http_status": 200,
  "final_url": "https://app.milanote.com/1UZVip1eSk99dG/ads-swipe-file?p=2iUGKYGWGdQ",
  "content_type": "text/html; charset=utf-8",
- "library_status": "LOGIN_WALL",
- "library_note": "milanote not downloadable without login"
+ "drive_file": {
+  "id": "1rwP4STedcWmKmLGkPU7sn8lzet9bbII_",
+  "name": "SW-0317.json",
+  "bytes": 16089,
+  "link": "https://drive.google.com/file/d/1rwP4STedcWmKmLGkPU7sn8lzet9bbII_/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "board rendered logged out 2026-11-16 16:43 JST (Read only); card list cached as SW-0317.json; 48 videos ingested as SW-2642–SW-2689"
 }

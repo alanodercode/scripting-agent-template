@@ -637,22 +637,28 @@ Same rules: no cookies, no logins, no Trello/Slack/Airtable writes, no messages 
 | Downloaded but no frames extracted | 2 |
 | Instagram story expired, malformed Facebook URL, SSL, yt-dlp non-video output, other one-offs | remainder |
 
-## Cache + merged database (2026-11-16 15:41–16:40 JST)
+## Cache + merged database (2026-11-16 15:41–17:05 JST)
 
-- **Database:** Airtable table "Inspo Library" in the Aditor base: https://airtable.com/appP65kN7D9LjbXb0/tblYp3jm9hBQnOf9p. It has 2641 records, one per swipe_id. The fields are swipe_id, client, source_type, original_url, cached_file_link, thumbnail, concept_primary, concept_secondary, status, date and notes. `swipes/inspo_library.csv` holds the same rows.
-- **Drive cache:** "Aditor Inspo Library/<client-slug>/<swipe_id>.<ext>" (root folder `1IaVkvk04v5yo-iPhBWDT7m1gZyPSowfH`). It holds 1160 files totalling 14.86 GB.
-  - 15 videos were over the 100 MB connector upload limit. Drive holds an H.264 re-encode of each (≤95 MB); the originals stay local only. Those rows are noted in Airtable and in meta.json.
-- **Per-row archive:** `swipes/<client>/<id>/meta.json` covers all 2641 rows. It holds the URL, fetched_at (JST), HTTP status, final URL and content type. It also holds the yt-dlp title, uploader, duration and upload date when yt-dlp returned them, plus the local file sha1 and the Drive file id/link.
+- **Database:** Airtable table "Inspo Library" in the Aditor base: https://airtable.com/appP65kN7D9LjbXb0/tblYp3jm9hBQnOf9p. It has 2689 records, one per swipe_id. The fields are swipe_id, client, source_type, original_url, cached_file_link, thumbnail, concept_primary, concept_secondary, status, date and notes. `swipes/inspo_library.csv` holds the same rows.
+- **Drive cache:** "Aditor Inspo Library/<client-slug>/<swipe_id>.<ext>" (root folder `1IaVkvk04v5yo-iPhBWDT7m1gZyPSowfH`). It holds 1209 files totalling 15.42 GB.
+  - 15 videos were over the 100 MB connector upload limit. Drive holds an H.264 re-encode of each (≤95 MB); the originals stay local only.
+- **Per-row archive:** `swipes/<client>/<id>/meta.json` covers all 2689 rows. It holds the URL, fetched_at (JST), HTTP status, final URL and content type. It also holds the yt-dlp title, uploader, duration and upload date when yt-dlp returned them, plus the local file sha1 and the Drive file id/link.
 - **Status:**
 
   | Status | Rows | Meaning |
   |---|---|---|
-  | CACHED | 1160 | file in Drive |
-  | LOGIN_WALL | 945 | Meta Ad Library, Atria, MagicBrief, Foreplay, Frame.io, Hookd, Swipekit, TopAds, Trendtrack, Milanote, Google sign-in/ACL, YouTube/IG/FB bot or cookie checks |
+  | CACHED | 1209 | file in Drive |
+  | LOGIN_WALL | 944 | Meta Ad Library, Atria, MagicBrief, Foreplay, Frame.io, Hookd, Swipekit, TopAds, Trendtrack, Google sign-in/ACL, YouTube/IG/FB bot or cookie checks |
   | LINK_ONLY | 526 | profile, folder or channel URLs, unsupported URLs, timeouts, files over the cap, audio-only, named references |
   | DEAD | 10 | removed or 404 |
 
 - **Thumbnails:** frame 01.jpg from this public repo, fetched once by Airtable.
+- **Milanote Breakoutlab board (SW-0317):** https://app.milanote.com/1UZVip1eSk99dG/ads-swipe-file?p=2iUGKYGWGdQ rendered logged out ("Read only") at 16:43 JST.
+  - It has 50 cards: 48 videos and 2 text cards. The card list is in `swipes/breakoutlab/SW-0317/milanote-board.json`.
+  - All 48 media.milanote.com files were fetched with plain curl (HTTP 200, no cookies) and added as **SW-2642–SW-2689**, totalling 562 MB.
+  - Each row has client Breakoutlab, source_type milanote, and the same sender and date as SW-0317. The card title is in why_client_sent_it/notes.
+  - Concepts are tagged only where the title or frames make the concept clear (17 rows); the other 31 are UNCLEAR.
+  - The board author's disclaimer card says they did not make or run these ads and that there is no performance data.
 
 ## What is not in this library
 

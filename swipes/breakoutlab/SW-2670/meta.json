@@ -1,0 +1,22 @@
+{
+ "id": "SW-2670",
+ "original_url": "https://media.milanote.com/p/files/1UZVzv1eSk99dW/1BJ/%F0%9F%94%97%20Link%20in%20Bio%20%21.mp4",
+ "fetched_at": "2026-11-16T16:54:11+09:00",
+ "http_status": 200,
+ "final_url": "https://media.milanote.com/p/files/1UZVzv1eSk99dW/1BJ/%F0%9F%94%97%20Link%20in%20Bio%20%21.mp4",
+ "content_type": "video/mp4",
+ "title": "🔗 Link in Bio !",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11841948,
+  "sha1": "853d566de46b0e8835268dc5a127943269a7eda6"
+ },
+ "drive_file": {
+  "id": "1u8yB31hwDgkMgsHhLJg7WOopCFR_9uC-",
+  "name": "SW-2670.mp4",
+  "bytes": 11841948,
+  "link": "https://drive.google.com/file/d/1u8yB31hwDgkMgsHhLJg7WOopCFR_9uC-/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "Milanote board https://app.milanote.com/1UZVip1eSk99dG/ads-swipe-file?p=2iUGKYGWGdQ — card title: 🔗 Link in Bio !"
+}

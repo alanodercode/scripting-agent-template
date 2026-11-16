@@ -1,0 +1,22 @@
+{
+ "id": "SW-2666",
+ "original_url": "https://media.milanote.com/p/files/1UZVvb1eSk99dS/R20/get%20%281%29.mp4",
+ "fetched_at": "2026-11-16T16:54:08+09:00",
+ "http_status": 200,
+ "final_url": "https://media.milanote.com/p/files/1UZVvb1eSk99dS/R20/get%20%281%29.mp4",
+ "content_type": "video/mp4",
+ "title": "get (1)",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 6619236,
+  "sha1": "fada3aa0bed2e991c05c03b5c4a529173f113301"
+ },
+ "drive_file": {
+  "id": "1q1yvkiBKUxJIQ0n7C7qHh_2rPqMhfPwy",
+  "name": "SW-2666.mp4",
+  "bytes": 6619236,
+  "link": "https://drive.google.com/file/d/1q1yvkiBKUxJIQ0n7C7qHh_2rPqMhfPwy/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "Milanote board https://app.milanote.com/1UZVip1eSk99dG/ads-swipe-file?p=2iUGKYGWGdQ — card title: get (1)"
+}

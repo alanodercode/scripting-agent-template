@@ -1,0 +1,22 @@
+{
+ "id": "SW-2664",
+ "original_url": "https://media.milanote.com/p/files/1UZVtQ1eSk99dQ/ptH/Was%20it%20dirtier%20than%20you%20thought%20it%20would%20be.mp4",
+ "fetched_at": "2026-11-16T16:54:05+09:00",
+ "http_status": 200,
+ "final_url": "https://media.milanote.com/p/files/1UZVtQ1eSk99dQ/ptH/Was%20it%20dirtier%20than%20you%20thought%20it%20would%20be.mp4",
+ "content_type": "video/mp4",
+ "title": "Was it dirtier than you thought it would be",
+ "local_file": {
+  "name": "video.mp4",
+  "bytes": 11879925,
+  "sha1": "fdf56265f643f8874da3e34721de11a9271f7a8b"
+ },
+ "drive_file": {
+  "id": "1tPt646zEANAoM3Cg2J1aMHOf6yEc1QbD",
+  "name": "SW-2664.mp4",
+  "bytes": 11879925,
+  "link": "https://drive.google.com/file/d/1tPt646zEANAoM3Cg2J1aMHOf6yEc1QbD/view"
+ },
+ "library_status": "CACHED",
+ "library_note": "Milanote board https://app.milanote.com/1UZVip1eSk99dG/ads-swipe-file?p=2iUGKYGWGdQ — card title: Was it dirtier than you thought it would be"
+}
